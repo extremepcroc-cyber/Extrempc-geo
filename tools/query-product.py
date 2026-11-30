@@ -141,6 +141,24 @@ def brand_map(brand_ids):
     return {b["id"]: b["name"] for b in (d or {}).get("data", [])}
 
 
+_EVACACHE_SKUS = None
+
+
+def in_today_cache(sku):
+    """Is this SKU in today's EVAcache by-sku.json? The cache only holds OH>0
+    products, so a miss means "not sellable today" (not merely "low stock")."""
+    global _EVACACHE_SKUS
+    if _EVACACHE_SKUS is None:
+        try:
+            base = pathlib.Path.home() / "AppData/Local/hermes/profiles/exie-web/workspace/EVAcache"
+            d = base / (base / "latest.txt").read_text().strip()
+            data = json.loads((d / "by-sku.json").read_text(encoding="utf-8"))
+            _EVACACHE_SKUS = {k.upper() for k in data}
+        except Exception:
+            _EVACACHE_SKUS = set()
+    return sku.upper() in _EVACACHE_SKUS
+
+
 def render(p, brands):
     name = p.get("name", "?")
     sku = p.get("sku", "?")
@@ -176,6 +194,13 @@ def render(p, brands):
     else:
         lines.append(f"价格:  NZD ${price_gst:.2f} (incl. GST)")
     lines.append(f"库存:  Onehunga {stock_phrase(oh)}")
+    # 2026-11-30: OH=0 AND absent from today's cache = not sellable today
+    # (sold out long-term, or a CSV-import ghost whose page 404s). Say "we don't
+    # have this model" rather than "out of stock" so customers don't wait on a
+    # restock that may never arrive.
+    if not in_today_cache(sku) and oh == 0:
+        lines.append("🔴 不在今日缓存 + OH=0 → 不可卖（长期缺货 / CSV 导入幽灵产品）")
+        lines.append("   → 对客说「我们目前没有这款」，不要说「有但缺货」")
     if warranty:
         lines.append(f"保修:  {warranty}")
     for e in extras:
