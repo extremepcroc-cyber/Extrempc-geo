@@ -229,3 +229,15 @@
 
 **英文话术**：
 > "We don't offer WINZ quotes, sorry — that's not something we do. But I can definitely help you pick the right machine for your course, and you'll get a normal retail invoice from us that you can use on your side."
+
+## Q: 整机的 32GB 内存默认是单条还是双条？
+
+**默认单条 32GB（1×32GB）**（店主 2026-12-03 确认）。
+
+- 客人问「你们默认/一般用几条」→ **直接答「默认单条 32GB」**（这是店铺政策，不是猜测）
+- 客人问「**这台具体是几条**」→ 读产品页 `description` 里的圆括号（`(2×16GB)` / `(1x32GB)`）确认这一批；个别 build 可能配 2×16GB
+- 客人把 2×16GB 双通道当成交条件 → 说明「默认是单条，2×16 需特别要求，价格/可行性找 09 849 4999 确认」
+- 以产品页/发票标注为准
+
+**英文话术**：
+> "By default our pre-builts ship with a **single 32GB module (1×32GB)**. If you specifically want 2×16GB for dual-channel, that's a special request — worth calling the store on 09 849 4999 to confirm price and availability for that batch."
