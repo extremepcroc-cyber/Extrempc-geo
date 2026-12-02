@@ -235,9 +235,9 @@
 **默认单条 32GB（1×32GB）**（店主 2026-12-03 确认）。
 
 - 客人问「你们默认/一般用几条」→ **直接答「默认单条 32GB」**（这是店铺政策，不是猜测）
-- 客人问「**这台具体是几条**」→ 读产品页 `description` 里的圆括号（`(2×16GB)` / `(1x32GB)`）确认这一批；个别 build 可能配 2×16GB
-- 客人把 2×16GB 双通道当成交条件 → 说明「默认是单条，2×16 需特别要求，价格/可行性找 09 849 4999 确认」
+- **客人想要 2×16GB 双通道 → 可以免费换（不额外收费）**，下单时告诉门店即可
+- 客人问「**这台具体是几条**」→ 读产品页 `description` 里的圆括号（`(2×16GB)` / `(1x32GB)`）确认这一批（有些 build 已经是 2×16，因为客人换过）
 - 以产品页/发票标注为准
 
 **英文话术**：
-> "By default our pre-builts ship with a **single 32GB module (1×32GB)**. If you specifically want 2×16GB for dual-channel, that's a special request — worth calling the store on 09 849 4999 to confirm price and availability for that batch."
+> "By default our pre-builts ship with a **single 32GB module (1×32GB)**. If you'd prefer 2×16GB for dual-channel, we can **swap it at no extra cost** — just tell the team when you order (09 849 4999)."
