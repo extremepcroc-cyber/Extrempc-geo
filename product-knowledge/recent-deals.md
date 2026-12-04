@@ -1,6 +1,6 @@
 # Recent Marketing Campaigns — ExtremePC NZ
 
-> Last updated: 2026-08-06
+> Last updated: 2026-12-05
 
 ---
 
@@ -99,15 +99,15 @@ Same list as 11-14 — **BNS001, BNS002, XPC11499, PKG656, XPC13799, XPC1111, XP
 ---
 
 <!-- AUTO-DEALS-START -->
-## Auto-Detected Campaigns (updated 2026-11-18)
+## Auto-Detected Campaigns (updated 2026-12-05)
 
 ### Deal Statistics
 
 - **Total on-sale items**: 40
-- **Biggest single saving**: NZD $3600
+- **Biggest single saving**: NZD $889
 - **Category breakdown**:
-  - Gaming PC / Workstation: 37 items
-  - Other: 3 items
+  - Gaming PC / Workstation: 35 items
+  - Other: 5 items
 
 <!-- AUTO-DEALS-END -->
 

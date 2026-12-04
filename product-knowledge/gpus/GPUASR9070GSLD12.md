@@ -1,10 +1,10 @@
 # ASRock Steel Legend Dark Radeon RX 9070 GRE 12GB GDDR6 OC Graphics Card
 
-**Price:** NZD $1,207.50 (incl. GST, on sale from $1,219.00) — new sale, BC API verified 2026-11-04
+**Price:** NZD $1,150.00 (incl. GST, on sale from $1,160.00) — BC API verified 2026-12-05 (was $1,207.50 sale on 11-04; $1,138.50 sale on 11-18)
 **SKU:** GPUASR9070GSLD12
 **MPN:** RX9070GRE SLD 12GO
 **URL:** https://www.extremepc.co.nz/amd-radeon/asrock-steel-legend-dark-radeon-rx-9070-gre-12gb-gddr6-oc-graphics-card/
-**Stock:** In Stock — plenty (OH=20, BC API verified 2026-11-09; was OH=20 on 11-07; OH=25 on 11-06)
+**Stock:** In Stock — plenty (OH=13, BC API verified 2026-12-05; was OH=20 on 11-09, OH=20 on 11-07; OH=25 on 11-06)
 
 ## Quick Specs
 - GPU: AMD Radeon RX 9070 GRE (RDNA 4 — the cut-down "GRE" variant of the RX 9070 XT)

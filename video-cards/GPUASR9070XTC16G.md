@@ -1,6 +1,6 @@
 # ASRock Challenger Radeon RX 9070 XT 16GB GDDR6 Graphics Card
 
-**Price:** $1859 inc GST (on sale 2026-11-11 from $1,859 list; $1,859 list on 11-09; $1748 sale on 11-05; $1702 on 11-04; $1696.25 on 11-01; BC API verified 2026-11-11)
+**Price:** $1863 inc GST (on sale 2026-12-05 from $1,898.99 list; was $1725 sale on 11-18; $1,713.50 sale on 11-11; $1,859 list on 11-09; $1748 sale on 11-05; BC API verified 2026-12-05)
 **SKU:** GPUASR9070XTC16G
 **MPN:** RX9070XT CL 16G
 **URL:** https://www.extremepc.co.nz/asrock-challenger-radeon-rx-9070-xt-16gb-gddr6-pci-express-5-0-x16-graphics-card/
@@ -22,7 +22,7 @@
 - **Display Outputs**: 3× DisplayPort 2.1a + 1× HDMI 2.1b
 - **Max Resolution**: 7680 × 4320 (8K)
 - **Warranty**: 3 years ASRock warranty via authorized NZ distributor (ExtremePC)
-- **NZ Stock**: In Stock — plenty (OH=85, BC API verified 2026-11-10; RESTOCKED, was OOS on 2026-10-27). ✅ **On sale 2026-11-14 at $1,713.50 — the value 9070 XT pick**. Taichi GPUASR9070XTTC16 (OH=40, $1,840 sale) is the flagship step-up. ⚠️ **Steel Legend GPUASR9070XTSL16 went OOS + store-hidden 2026-11-14** (was OH=37 on 11-11) — do NOT recommend. ⚠️ Steel Legend Dark GPUASR9070XTSLD16 went OOS 2026-11-04 (was OH=30) — do NOT recommend it.
+- **NZ Stock**: In Stock — plenty (OH=65, BC API verified 2026-12-05; was OH=76 on 12-04; RESTOCKED, was OOS on 2026-10-27). ✅ **On sale 2026-12-05 at $1,863.00 — the value 9070 XT pick**. Taichi GPUASR9070XTTC16 (OH=30, $1,909 sale) is the flagship step-up. ⚠️ **Steel Legend GPUASR9070XTSL16 went OOS + store-hidden 2026-11-14** (was OH=37 on 11-11) — do NOT recommend. ⚠️ Steel Legend Dark GPUASR9070XTSLD16 went OOS 2026-11-04 (was OH=30) — do NOT recommend it.
 
 ## Selling Points
 
@@ -64,7 +64,7 @@
 
 ## Comparison
 
-- **vs ASRock RX 9070 XT 16GB Steel Legend (GPUASR9070XTSL16, premium variant)** — Same chipset, same 16GB. Steel Legend adds premium PCB components (2oz Copper PCB, SP-Cap, Dr.MOS), reinforced metal frame, Polychrome SYNC RGB. Performance equivalent; Steel Legend wins on cooling, build quality, aesthetic. Price (as of 2026-11-11): Challenger $1,713.50 sale vs Steel Legend **$1,794 sale** — **Challenger is the value pick** (Steel Legend the pricier sibling; both in stock).
+- **vs ASRock RX 9070 XT 16GB Steel Legend (GPUASR9070XTSL16, premium variant)** — Same chipset, same 16GB. Steel Legend adds premium PCB components (2oz Copper PCB, SP-Cap, Dr.MOS), reinforced metal frame, Polychrome SYNC RGB. Performance equivalent; Steel Legend wins on cooling, build quality, aesthetic. Price (as of 2026-12-05): Challenger $1,863.00 sale vs Steel Legend **OOS + store-hidden (since 2026-11-14)** — **Challenger is the in-stock value pick** (Steel Legend currently unavailable).
 
 - **vs ASRock RX 9060 XT 16GB Challenger (GPUASR9060XTCL16, step down)** — RX 9060 XT has 32 CUs (half), 128-bit bus, ~30–40% less performance. For 1080p ultra, 9060 XT sufficient at lower NZD. For 1440p ultra native, step up to 9070 XT.
 
@@ -135,7 +135,7 @@
   },
   "offers": {
     "@type": "Offer",
-    "price": "1859.00",
+    "price": "1863.00",
     "priceCurrency": "NZD",
     "availability": "https://schema.org/InStock",
     "url": "https://www.extremepc.co.nz/asrock-challenger-radeon-rx-9070-xt-16gb-gddr6-pci-express-5-0-x16-graphics-card/",

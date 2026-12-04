@@ -3,7 +3,8 @@
 **Price:** NZD $517.50 (incl. GST) (on sale from $549.00)
 **SKU:** MONGIGGS32QA
 **URL:** https://www.extremepc.co.nz/csv-import/gigabyte-gs32qa-31-5-ss-ips-180hz-2560x-1440-qhd-hdmi-2-0-x-2-gaming-monitor/
-**Stock:** Only a few left in stock
+**Stock:** ⛔ **OUT OF STOCK** (OH 1→0, BC API verified 2026-12-05; was OH=1 on 12-04). Do NOT quote as available.
+**Status:** Sold through 2026-12-05. **In-stock QHD gaming monitor alternatives (BC verified 2026-12-05):** **MONAOC27G4ZF** AOC 27" QHD 260Hz Fast IPS ($349.00, OH=3) · **MONAOCQ27G4Z** AOC 27" QHD 260Hz ($475.00, OH=2) · **MONHOR27H2QV** Horion 27" QHD 180Hz VA Curved ($328.99, OH=63) · **MONASRPGO27QFV** ASRock Phantom 27" QHD 360Hz OLED ($1,127.00, OH=5).
 
 ## Quick Specs
 - Panel Size: 32 inches (31.5" diagonal)

@@ -19,6 +19,94 @@
 
 历史段落保留原样（当时写下的观测记录），但**以本声明为准**。
 
+## KB Backfill — Cron Run (2026-12-05)
+✔️ 已完成（2026-12-05）：EVA 知识补全 cron 运行（**Phase 2 — 库存/价格 diff + BC 实时核验 + 售罄/回库联动同步 + 兄弟款交叉引用修正 + 新到货建卡 + 冻结缺口复检**）。基准 **2026-12-04 → 2026-12-05** EVAcache（latest.txt → **2026-12-05**，03:01 构建，products.json / by-sku.json 齐备，**构建正常**）。1549 → **1542** 品，**-7 净减 = 10 售罄 / 3 新增**，品牌数 130 不变。所有变动 SKU 均经 **BC API 实时核验**（query-product.py / BC 直查：price + OH + is_visible），以 BC 返回值为准。
+
+**🔥 本期核心事件 — Black November 全店大促（11-30 结束）后，全店 sale 价回 list 的「价格回归日」:**
+- 12-04 → 12-05 共 **19 件价格变动，几乎全为「sale 价回 list」（涨价回原 list）**：9070 XT 两兄弟 **Challenger $1,725→$1,863**（list $1,898.99）/ **Taichi $1,794→$1,909**（list $1,929）· MCHOSE Mix 87 白 **$109→$159**（回 list）· Epomaker 键盘 5 款（G100 GL **$209→$229** / HE75 2B·W **$229→$299** / RT75 WC **$199→$229** / TH87 GC **$129→$199**）· Chou A3IN 1120 **$15→$19.99** · HyperX **Cloud Jet 黑 HDSHYPCJBK $98→$115** · 整机 XPC/PKG 9 款小幅波动（**XPC11598 $3,198→$3,395 涨价** / XPC1133·XPC1256·XPC1368 小幅降 / XPC1357 $6,299→$5,999 / XPC1197 $5,199→$4,999 / XPC3515 $4,249→$4,189 / XPC1251 $4,599→$4,579 / PKG178 $4,399→$4,299）。
+- **处置**：各产品卡 `**Price:**` 行已刷新为 12-05 BC 实测价 + 标注「Black November 后回 list」。12-05 仅剩 **40 件 on_sale**（35 整机/工作站 + 5 其他，auto-deals 自动重生成，最大省 $889 VACYEAMCPRO / $827 LAPLENITA515）——全店大促确实结束，EVA 报价按 list 走。
+
+**📈 回库/新增（3 个，BC 实测 OH>0 / in stock，高价值「我们没有→我们有」翻转）:**
+- **CPUAMD7600XOEM** AMD Ryzen 5 7600X OEM（**$368.00 sale**，OH=2 few）— **新到货**（12-05 首见）：`cpu-processors/CPUAMD7600XOEM.md` **新建**（Zen 4 6C/12T AM5，OEM 无散热器，兄弟款 9600X/9700X/9800X3D）。⚠️ **待店主确认是否建卡/供 EVA 推**（此前 CPUAMD7600XOEM 无 KB 卡，本次已按新到货惯例建卡，如不需要可删）。
+- **MBASR890NW** ASRock Z890 Nova WiFi LGA 1851（**$782.00 sale**，OH=9 plenty）— **新到货**（12-05 首见）：Z890 系在库最高端，与 MBASRZ890LMW（LiveMixer $689）/ MBASRZ890PAW（Pro-A $368）同系，**无 KB 卡**（按约定 Z890 非主力款不建卡，仅记录 + 已写入 MBASRZ890LMW 卡 Z890 家族注记）。
+- **MBASRZ890LMW** ASRock Z890 LiveMixer WiFi（$689，OH 0→**3**）— **回库**（12-04 OH=0 OOS）：`motherboards/MBASRZ890LMW.md` 从 **OUT OF STOCK 翻转为 IN STOCK — Only a few left (OH=3)**。
+
+**📉 新售罄（本期真正 OH→0 的新增售罄，EVA 对外一律「目前没有」+ 兄弟款）:**
+- **PSU：** Thermalright **PSUTMRKG850**（黑 850W，OH 2→0，**本期新售罄**）—— 白 **PSUTMRKG850W** 此前已 OOS（12-04 已在缓存外），黑+白 850W **整线售罄**；850W 在售替代 **Segotep GM850W 黑 PSUSEGGM850W1B（$169，OH=26）** + 降档 **TR-KG750 PSUTMRKG750（$138.99，OH=32）**。
+- **散热：** **COOSEGIM360B** Segotep IceMoon 360 黑 AIO（OH 2→0，**本期新售罄**）；色兄弟款 **白 COOSEGIM360W（$109.25，OH=16）在售** + 其他在售 360 AIO。
+- **耳机：** **HDSHYPCIIIBK** HyperX Cloud III 黑（OH 1→0，**本期新售罄**，回 list $169）/ **HDSHYPCIIIBR** 黑红（OH 2→0，**本期新售罄**）—— **Cloud III 整线售罄**；在售替代 **Astro A10 Gen 2 Wired（$88，OH=12）** / **Razer BlackShark V2 X Wired（$79，OH=1）** / **HyperX Cloud Stinger 3（$69，OH=1）**。
+- **机箱/键鼠/摄像（无 KB 卡，仅记录）：** **CABOEMC131M**（$4.59）/ **COOJONFR505B**（Jonsbo 风扇 $19.55）/ **HDSHYPCJBK** / **KEYLOGPEB2R**（Logitech 键盘）/ **MICHYPQC2UCB**（$202）/ **VACHORHB100A**（$699）—— 均 BC 实测 OH=0，配件类按约定不进 KB 卡。
+
+**⛔ 沿用前日 OOS（非本期新售罄，12-04 已在缓存外，本期维持）:**
+- **GPUASR9060XTCL16** 9060 XT 16GB Challenger（11-30 后 OOS）—— 9060 XT 16GB 在售只剩 Steel Legend **GPUASR9060XTSL16**（$1,099，OH=21）+ Challenger 8GB **GPUASR9060C8**（$713，OH=16）。
+- **PSUTMRKG850W** 白 850W（与黑 850W 同线整线售罄，见上）。
+
+**📉 库存跨档/刷新（需改 KB 措辞的已处理）:**
+- **GPUASRB570C** ASRock Arc B570 Challenger 10GB（OH 12→**2**，plenty→few）— `gpus/GPUASRB570C.md` + `video-cards/GPUASRB570C.md` 库存行刷新（few 档）。
+- **COOSEGFI6B** Segotep FI6 120mm 风冷（OH 6→**5**，few 档内刷新）— `cooling/COOSEGFI6B.md` 数值刷新。
+- **CABCHOUA3IN1120**（OH 8→1，plenty→few）/ **LAPHP15I382**（OH 6→5，few 内）— 数值刷新，无 KB 卡（整机/笔记本按约定不进卡）。
+
+**🔗 兄弟款/交叉引用联动修正（防 EVA 推到缺货款）— 本次核心动作:**
+- **9070 XT 价格回归**：`gpus/GPUASR9070XTC16G.md` + `gpus/GPUASR9070XTTC16.md` + `video-cards/GPUASR9070XTC16G.md` + `video-cards/GPUASR9070XTTC16.md` 价行/库存行/JSON-LD schema 全部刷新为 12-05 实测（Challenger $1,863 / Taichi $1,909）；兄弟卡 `GPUASR9070XTSL16`（Steel Legend OOS）/ `GPUASR9070XTSLD16`（Dark OOS）/ `GPUASR9070GSLD12`（GRE $1,150 OH=13）的「在库兄弟款」段价格引用全部刷新为 12-05 值，**EVA 勿推 OOS 的 Steel Legend / Steel Legend Dark**。
+- **850W PSU 整线售罄**：`power-supplies/PSUTMRKG850.md`（黑）/ `PSUTMRKG850W.md`（白）/ `power-supplies/segotep-gm850w-white.md`（白 Segotep）三卡互相对齐为 OOS，统一指向 **在售黑 Segotep GM850W PSUSEGGM850W1B（$169，OH=26）** + 降档 **Thermalright TR-KG750 PSUTMRKG750（$138.99，OH=32）**。
+- **HyperX Cloud III 整线售罄**：`headsets/hyperx-cloud-iii-black.md` / `hyperx-cloud-iii-wired.md` 两卡标 OOS，统一指向在售 **Astro A10 Gen 2 Wired（$88，OH=12）** / **Razer BlackShark V2 X Wired（$79，OH=1）** / **HyperX Cloud Stinger 3（$69，OH=1）**。
+- **Segotep IceMoon 360 黑 OOS**：`cooling/COOSEGIM360B.md` 标 OOS，指向色兄弟款 **白 COOSEGIM360W（$109.25，OH=16）** + 其他在售 360 AIO。
+- **MCHOSE Mix 87 白售罄**：`keyboards/KEYMCHM87WA.md` 价行刷新 $159 + 指向在售色兄弟款 **KEYMCHM87WM / BM（$159，OH=2）/ RA（$119，OH=1）**。
+
+**🔧 兼容缺口复检（Phase 2 冻结项）— 2026-12-05 官方页可达性重测:**
+- 重测各品牌官网根域：**segotep / thermalright / fortinet / asrock 可达**，但**具体产品规格页仍全部 404/301/403/000**（与 12-04 / 11-17 一致）。
+- 结论沿用 11-17：**冻结缺口（机箱 8 件 Max GPU/CPU + 尺寸 / 主板 2 件 M.2/Memory Slots stub / 散热 1 件 TDP / 电源 6 件网络专用尺寸）仍无法从官方页取到真实值**。**遵守「只用官方页 + 绝不编造」**，本期**不写猜测值**，缺口保持冻结，待店主提供官方规格或直接确认。
+
+**🚧 待店主（12-05）:**
+1. **🔥 Black November 结束日确认**——12-05 全店价已回 list（9070 XT Challenger $1,863 / Taichi $1,909 / Mix 87 $159 等）。请确认 12 月起**无新全店大促**，EVA 报价按 list 走。（auto-deals 12-05 仅剩 40 件 on_sale，35 为整机/工作站，全店大促确已结束。）
+2. **🆕 CPUAMD7600XOEM 新到货（$368 sale，OH=2）**——已建 KB 卡。请确认：是否要 EVA 主动推此款（Zen 4 6C AM5，与 9600X $379.50 同价位段，9600X 更新但 7600X 略便宜）？如不需建卡可删。
+3. **🆕 MBASR890NW ASRock Z890 Nova 新到货（$782 sale，OH=9）**——Z890 系最高端，未建卡。请确认是否建卡供 EVA 推（当前 Z890 系在售：Nova $782 / LiveMixer $689 / Pro-A $368）。
+4. **🆕 850W PSU 黑+白整线售罄（Thermalright KG850 / KG850W）**——请确认补货计划。EVA 已按在售集对外（推 Segotep GM850W 黑 $169 / TR-KG750 $138.99）。
+5. **🆕 HyperX Cloud III 整线售罄（黑/黑红）**——请确认补货计划。EVA 已按在售集对外（推 Astro A10 Gen 2 / BlackShark V2 X / Cloud Stinger 3）。
+6. **🆕 冻结兼容缺口仍卡在官方页不可达**（连续 ~30 天）——8 机箱 + 2 主板 + 1 散热 + 6 电源尺寸/TDP。如店主手头有官方规格表（PDF/表格），直接给我即可一次补全；否则维持冻结不猜。
+7. **🆕 GPUASR9060XTCL16 9060 XT 16GB Challenger OOS**——9060 XT 16GB 在售只剩 Steel Legend（$1,099）。请确认补货计划。
+8. **git working tree 累积未提交** — 自 12-03 店主 commit（`52a8b59`）起又累积本期 **~18 处 KB 卡改动 + 1 新建（CPUAMD7600XOEM）+ recent-deals auto 重生成**，建议店主择机 commit。
+
+**本次实际产出:** **19 个 KB 产品卡修改 + 1 新建（CPUAMD7600XOEM）+ todo.md 日报 + recent-deals 自动重生成**（OOS 标记：PSUTMRKG850 黑 / COOSEGIM360B / MONGIGGS32QA / HDSHYPCIIIBK 黑 / HDSHYPCIIIBR 黑红 整线；回库翻转：MBASRZ890LMW OOS→In Stock OH=3；价格回归刷新：9070 XT Challenger/Taichi ×2 目录 + Mix 87 白 + 9070 GRE + 9070 XT 兄弟引用；库存档刷新：B570C / FI6B / segotep-gm850w-white / hyperx-cloud-iii 整线）；0 删除；0 兼容性数值补值（官方页仍不可达）。`product-knowledge/recent-deals.md` 为 3am auto-deals 自动重生成（40 on_sale，最大省 $889）。
+**知识库产品文件总数: 931（11-16 口径 930 + 本次新建 CPUAMD7600XOEM 1 张）。**
+
+---
+## KB Backfill — Cron Run (2026-12-04)
+✔️ 已完成（2026-12-04）：EVA 知识补全 cron 运行（**Phase 2 — 库存/价格 diff + BC 实时核验 + 售罄/回库联动同步 + 兄弟款交叉引用修正 + 冻结缺口复检**）。基准 **2026-11-17 → 2026-12-04** EVAcache（latest.txt → **2026-12-04**，03:02 构建，products.json / by-sku.json 齐备，**构建正常**）。跨度 17 天（上次 run 11-17）。所有变动 SKU 均经 **BC API 实时核验**（query-product.py：price + OH + is_visible），以 BC 返回值为准。
+
+**🔥 本期核心事件 — Black November 全店大促结束（11-30）→ 全店价格回 list + 大换品:**
+- 与 11-17 相比本期是**结构性换品**而非小波动：~101 件从缓存消失、~115 件新增，其中**绝大多数为 Black November 促销整机/预装（XPC/PKG/WKS）随 11-30 结束下架**（非真正断货），加一组 **LiberNovo 椅重 SKU（GAMLIBO* → FURLIBO*）**。
+- **价格**：11-17→12-04 价格变动**几乎全为「sale 价回 list」**（如 RTX 5070 Ti 全系 $2,599→$2,999、Whalekom 1TB $249→$299、Thermalright TB650 $97.75→$109、Crucial 64GB $1,966.50→$2,070）。**处置**：各产品卡 `**Price:**` 行已刷新为 12-04 BC 实测 list 价 + 标注「Black November 后回 list」。
+- **KB 卡同步（23 张，含 GPU/RAM/SSD/PSU/MB/CPU/机箱/散热）：** 详见下方「新售罄 / 回库」清单。每张卡 `**Stock:**`/`**Price:**` 行已对齐 12-04 BC 实测，兄弟款交叉引用全部刷新为 12-04 在售集（**逐 SKU 已验证 OH>0 才引用，防 EVA 推缺货款**）。
+
+**📈 回库（BC 实测 OH>0 / in stock，高价值「我们没有→我们有」翻转）:**
+- **CPUAMD9800X3DOEM** AMD Ryzen 7 9800X3D OEM（$862.50 sale，OH 0→3 few）— **回库**（11-17 起 OOS）：`cpu-processors/CPUAMD9800X3DOEM.md` 从 OOS 翻转为 **RESTOCKED — Only a few left (OH=3)**，AM5 旗舰游戏 CPU 重回在售。零售盒装 **CPUAMD9900X**（9900X $899 OH=1）同期新到。
+- **GPUASU5070TP16** ASUS PRIME RTX 5070 Ti 16GB（$2,999，OH 0→1）— **回库**（最后 1 台）。
+- **GPUNVIP216W** NVIDIA RTX PRO 2000 Blackwell 16GB（$3,788，OH 0→2）— **回库**。
+- **MEMADA64D556** ADATA 64GB DDR5-5600 单条（$2,299，OH 0→3）— **回库**，现**唯一在售 64GB 桌面内存**。
+- **RAMADA325600D5** ADATA 32GB DDR5-5600 单条（$989，OH 0→10 plenty）— **回库**（自 09-02 起 OOS），卡从「价格不可用/OOS」补全为 $989 + IN STOCK。
+- **PSUGIG650SSI** Gigabyte P650SS ICE White 650W（$99，OH=5）— 新到/回库，作 650W 预算款在售替代。
+- **GPUINN58X316** INNO3D RTX 5080 X3 16GB（$4,099，OH=4）— 新到，5080 在售替代之一。
+
+**📉 新售罄（BC 实测 OH=0 / out of stock，EVA 对外一律「目前没有」+ 兄弟款）:**
+- **GPU 集群（Black November 后大量缺货）：** 9060 XT Challenger **GPUASR9060XTCL16**（OOS，推 Steel Legend **GPUASR9060XTSL16** $1,099 OH=21）· Arc B580 整线 **GPUASRIB580CL12O / GPUASRIB580SL12O**（全 OOS，推 Arc B570 **GPUASRB570C** $517.50 OH=12）· RTX 5070 Ti 多款 **GPUCOL57TB16 / GPUGIG57TW2O / GPUGIG5070TEO16 / GPUMSI5070TV316O**（全 OOS，5070 Ti 在售只剩 TUF **GPUASUTG5070TKW** OH=4 + 3 台 OH=1）· 5080 **GPUCOL58U162**（OOS，推 **GPUCOL5080UW16** OH=2 / **GPUINN58X316** OH=4）。
+- **RAM（多卡 OOS，32GB 在售改指 KingBank/TeamGroup/Predator）：** **RAMCORV3D560**（OOS）/ **RAMCRU32D556**（OOS）/ **RAMWHA32G6000**（OOS）/ **RAMCRUCP6456**（11-17 回库后又 OOS，64GB 在售改指 **MEMADA64D556**）。32GB DDR5-6000 在售：**RAMKBXB3D56B** $943 OH=12 / **RAMTEATC32D56** $949 OH=3 / **RAMPREP32D56000C36B** $999 OH=5。
+- **SSD：** **SSDACEPGM74T** Predator GM7 4TB（OOS）· **SSDWHANM1T** Whalekom 1TB（OOS，回 list $299）。
+- **PSU：** **PSUTHEAT1650** Thermalright TR-AT1650 1650W（OOS）· **PSUTMRTB650B** Thermalright TB 650W（OOS，回 list $109）。
+- **MB：** **MBASRX870ENW** ASRock X870E NOVA（OOS）· **MBASRZ890LMW** ASRock Z890 LiveMixer（OOS）· **MBMSIB860MAPW** MSI PRO B860M-A（OOS 持续）。
+- **机箱/散热：** **CASJOND300B / CASJONT9S / CASJONX400G / CASSEGPRIDB**（4 款 OOS）· **COOTMRSI100WA** Thermalright TR-SI-100W（OOS，推 **COOTMRPA120B** $92 OH=15）· **COOSEGBV240B / COOSEGFZ6PB**（OOS）。
+
+**🔧 兼容缺口复检（Phase 2 冻结项）— 2026-12-04 官方页可达性重测:**
+- 重测各品牌官网根域：**segotep / thermalright / fortinet / ui.com（ASRock）可达**，但**具体产品规格页仍全部 404/301/403/000**（与 11-17 一致）。
+- 结论沿用 11-17：**冻结缺口（机箱 8 件 Max GPU/CPU + 尺寸 / 主板 2 件 M.2/Memory Slots stub / 散热 1 件 TDP / 电源 6 件网络专用尺寸）仍无法从官方页取到真实值**。**遵守「只用官方页 + 绝不编造」**，本期**不写猜测值**，缺口保持冻结，待店主提供官方规格或直接确认。
+
+**🚧 待店主（12-04）:**
+1. **🔥 GPU 大换品 / 大量缺货**——RTX 5070 Ti 在售只剩 5 台（TUF OH=4 + 3×OH=1）、Arc B580 整线 OOS、9060 XT 只剩 Steel Legend。请确认补货计划，EVA 已按在售集对外。
+2. **🔥 Black November 结束日确认**——12-04 全店价已回 list（5070 Ti 全系 $2,999 等）。请确认 12 月起**无新全店大促**，EVA 报价按 list 走。
+3. **🆕 冻结兼容缺口仍卡在官方页不可达**——8 机箱 + 2 主板 + 1 散热 + 6 电源尺寸/TDP。如店主手头有官方规格表（PDF/表格），直接给我即可一次补全；否则维持冻结不猜。
+
+---
+
 ## KB Backfill — Cron Run (2026-11-17)
 ✔️ 已完成（2026-11-17）：EVA 知识补全 cron 运行（**Phase 2 — 库存/价格 diff + BC 实时核验 + 售罄/回库联动同步 + 兄弟款交叉引用修正**）。基准 **2026-11-16 → 2026-11-17** EVAcache（latest.txt → **2026-11-17**，03:01 构建，5 文件齐备，**构建正常**）。1540 → **1535** 品，**-5 净减 = 7 售罄 / 2 新增**，品牌数不变。所有变动 SKU 均经 **BC API 实时核验**（query-product.py / BC 直查：price + OH + is_visible），以 BC 返回值为准。
 

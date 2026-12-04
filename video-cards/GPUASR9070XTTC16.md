@@ -1,6 +1,6 @@
 # ASRock AMD Radeon RX 9070 XT Taichi 16GB GDDR6 Graphics Card
 
-**Price:** $1959 inc GST
+**Price:** $1909 inc GST (on sale 2026-12-05 from $1,929.00 list; was $1794 on 12-04; $1771 sale on 11-18; BC API verified 2026-12-05)
 **SKU:** GPUASR9070XTTC16
 **MPN:** RX9070XT TC 16GO
 **URL:** https://www.extremepc.co.nz/asrock-amd-radeon-rx-9070-xt-taichi-16gb-gddr6-graphics-card/
@@ -76,7 +76,7 @@ vs NVIDIA GeForce RTX 5070 Ti 16GB (GPUASU5070TPO16) — the RTX 5070 Ti has 16G
   "category": "Video Cards > AMD Radeon",
   "offers": {
     "@type": "Offer",
-    "price": "1959.00",
+    "price": "1909.00",
     "priceCurrency": "NZD",
     "availability": "https://schema.org/InStock",
     "seller": {
