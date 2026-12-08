@@ -1,6 +1,6 @@
 # ASRock Challenger Radeon RX 9070 XT 16GB GDDR6 Graphics Card
 
-**Price:** $1863 inc GST (on sale 2026-12-05 from $1,898.99 list; was $1725 sale on 11-18; $1,713.50 sale on 11-11; $1,859 list on 11-09; $1748 sale on 11-05; BC API verified 2026-12-05)
+**Price:** $1,897.50 inc GST (on sale 2026-12-09, Christmas Sale, from $1,949.00 — BC API verified)
 **SKU:** GPUASR9070XTC16G
 **MPN:** RX9070XT CL 16G
 **URL:** https://www.extremepc.co.nz/asrock-challenger-radeon-rx-9070-xt-16gb-gddr6-pci-express-5-0-x16-graphics-card/

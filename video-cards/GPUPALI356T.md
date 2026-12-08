@@ -1,6 +1,6 @@
 # Palit Infinity 3 NVIDIA GeForce RTX 5060 Ti 16GB Graphics Card NE7506T019T1-GB2061S
 
-**Price:** $1759 inc GST
+**Price:** $1,707.75 inc GST (on sale 2026-12-09, Christmas Sale, from $1,789.00 — BC API verified)
 **SKU:** GPUPALI356T
 **MPN:** NE7506T019T1-GB2061S
 **URL:** https://www.extremepc.co.nz/rtx-50-series/palit-infinity-3-nvidia-geforce-rtx-5060-ti-16gb-graphics-card-ne7506t019t1-gb2061s/

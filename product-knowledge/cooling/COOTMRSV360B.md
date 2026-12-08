@@ -1,6 +1,6 @@
 # Thermalright Stream Vision 360 Black AIO Liquid CPU Cooler
 
-**Price:** NZD $299.00 (incl. GST)
+**Price:** NZD $281.75 (incl. GST, on sale 2026-12-09 from $299.00 — Christmas Sale, BC API verified)
 **SKU:** COOTMRSV360B
 **Stock:** Only a few left in stock (BC API verified 2026-10-23, Onehunga OH=4; was "plenty" OH=9 on 2026-08-31)
 

@@ -1,6 +1,6 @@
 # Thermalright TB 550W 80 PLUS Bronze NON Modular Power Supply Black
 
-**Price:** $89 inc GST
+**Price:** $89 inc GST (sale ended 2026-12-08, BC API verified; was $86.25 sale)
 **SKU:** PSUTMRTB550B
 **MPN:** TR-TB550S
 **URL:** https://www.extremepc.co.nz/thermalright-tb-550w-80-plus-bronze-non-modular-power-supply-black/

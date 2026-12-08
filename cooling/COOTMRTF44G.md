@@ -1,6 +1,6 @@
 # Thermalright TF4 Thermal Paste (4g)
 
-**Price:** $9 inc GST
+**Price:** $8.05 inc GST (on sale 2026-12-09, Christmas Sale, from $9.00 — BC API verified)
 **SKU:** COOTMRTF44G
 **MPN:** TF4 4g
 **URL:** https://www.extremepc.co.nz/cooling-accessories/thermalright-tf4-4g-thermal-paste-tf4-4g/

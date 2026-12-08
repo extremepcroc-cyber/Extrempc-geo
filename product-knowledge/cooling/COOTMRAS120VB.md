@@ -1,6 +1,6 @@
 # Thermalright Assassin Spirit 120 Vision ARGB CPU Air Cooler Black
 
-**Price:** NZD $46.00 (incl. GST)
+**Price:** NZD $69.00 (incl. GST, on sale 2026-12-09 from $89.00 — Christmas Sale, BC API verified)
 **SKU:** COOTMRAS120VB
 **Stock:** Plenty in stock (verified 2026-08-31, OH>0)
 

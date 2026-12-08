@@ -1,6 +1,6 @@
 # Gigabyte P650SS ICE White 650W ATX 3.1 ready 80 Plus Silver Power Supply
 
-**Price:** $99.00 inc GST
+**Price:** $109.00 inc GST (BC API verified 2026-12-09)
 **SKU:** PSUGIG650SSI
 **MPN:** GP-P650SS ICE
 **Model:** GP-P650SS ICE

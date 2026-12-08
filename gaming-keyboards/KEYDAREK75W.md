@@ -1,6 +1,6 @@
 # DAREU EK75 RGB Wired Gaming Keyboard - White, Linear Dream Switches, 81 keys EK75 White
 
-**Price:** $129 inc GST
+**Price:** $119 inc GST (BC API verified 2026-12-08; was $129)
 **SKU:** KEYDAREK75W
 **MPN:** EK75 White
 **URL:** https://www.extremepc.co.nz/wired-gaming-keyboards/dareu-ek75-rgb-hot-swappable-wired-gaming-keyboard-white-linear-dream-switches-81-keys/

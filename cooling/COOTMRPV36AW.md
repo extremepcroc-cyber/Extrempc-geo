@@ -1,10 +1,10 @@
 # Thermalright Peerless Vision 360 ARGB White AIO Liquid CPU Cooler
 
-**Price:** $189
+**Price:** $201.25 inc GST (on sale 2026-12-09, Christmas Sale, from $218.99 — BC API verified)
 **SKU:** COOTMRPV36AW
 **MPN:** Peerless Vision 360 ARGB White
-**URL:** https://www.extremepc.co.nz/cooling-devices/thermalright-peerless-vision-360-argb-aio-liquid-cpu-cooler-white-peerless-vision-360-argb-white/
-**Status:** OUT OF STOCK - last checked 2026-11-18
+**URL:** https://www.extremepc.co.nz/cooling-devices/thermalright-peerless-vision-360-argb-aio-liquid-cpu-cooler-white-peerless-vision-argb-white/
+**Status:** ✅ **IN STOCK — RESTOCKED 2026-12-09** (Onehunga OH=12, BC API verified; was OOS since 2026-11-18). White + black (COOTMRPV36AB) both in stock now.
 
 ## Quick Specs
 - Type: AIO Liquid Cooler (360mm radiator)
@@ -84,7 +84,7 @@ vs Thermalright Aqua Elite 360 White V3 ($139) — the Aqua Elite is $40 cheaper
     "@type": "Offer",
     "price": "189.00",
     "priceCurrency": "NZD",
-    "availability": "https://schema.org/OutOfStock",
+    "availability": "https://schema.org/InStock",
     "seller": {
       "@type": "Organization",
       "name": "ExtremePC",

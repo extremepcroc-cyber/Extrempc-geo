@@ -1,6 +1,6 @@
 # Thermalright Peerless Assassin 140 Digital White CPU Air Cooler
 
-**Price:** NZD $103.50 (incl. GST)
+**Price:** NZD $97.75 (incl. GST, on sale 2026-12-09 from $138.99 — Christmas Sale, BC API verified)
 **SKU:** COOTMRPA14DW
 **Stock:** Plenty in stock (verified 2026-08-31, OH>0)
 

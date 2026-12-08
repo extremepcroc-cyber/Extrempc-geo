@@ -4,6 +4,7 @@
 **SKU:** MICRAZSV3MNQ
 **MPN:** RZ19-05050200-R3M1
 **URL:** https://www.extremepc.co.nz/razer-seiren-v3-mini-ultra-compact-usb-microphone-quartz-edition-frml-packaging/
+**Status:** ⛔ **OUT OF STOCK** (not in 2026-12-08 cache, BC API verified; was in stock 12-07). Do NOT quote as available. **In-stock sibling: Seiren V3 Mini BLACK MICRAZSV3MNB ($69.00, only a few left — confirm before promising) / WHITE MICRAZSV3MNWH ($69.00, only 1 left).**
 
 ## Quick Specs
 - Type: USB Condenser Microphone

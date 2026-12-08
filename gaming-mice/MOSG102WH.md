@@ -1,10 +1,10 @@
 # Logitech G102 LIGHTSYNC RGB Wired Gaming Mouse — White
 
-**Price:** $45 inc GST
+**Price:** $45 inc GST (BC API verified 2026-12-09)
 **SKU:** MOSG102WH
 **MPN:** 910-005803
 **URL:** https://www.extremepc.co.nz/logitech-g102-lightsync-rgb-wired-gaming-mouse-white/
-**Status:** OUT OF STOCK - last checked 2026-10-05
+**Status:** ✅ **IN STOCK — RESTOCKED** (Onehunga OH=3, BC API verified 2026-12-09; was OOS since 2026-10-05). Only a few left.
 
 ## Quick Specs
 - **Connection:** Wired, USB (no battery to charge, no dongle to lose)

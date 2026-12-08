@@ -1,6 +1,6 @@
 # DAREU EK106 PRO RGB Hot-Swappable Wireless Gaming Keyboard - Haze Blue, Cloud Linear Switches, 104 keys EK106 PRO Blue
 
-**Price:** $169 inc GST
+**Price:** $149.01 inc GST (BC API verified 2026-12-08; was $169)
 **SKU:** KEYADR106PBU
 **MPN:** EK106 PRO Blue
 **URL:** https://www.extremepc.co.nz/wireless-gaming-keyboards/dareu-ek106-pro-rgb-hot-swappable-wireless-gaming-keyboard-haze-blue-cloud-linear-switches-104-keys-ek106-pro-blue/

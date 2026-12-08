@@ -1,9 +1,10 @@
 # Crucial Pro 64GB DDR5 5600MHz Desktop Memory CP64G56C46U5
 
-**Price:** NZD $2070.00 (incl. GST) — BC API verified 2026-11-17
+**Price:** NZD $2,070.00 (incl. GST) — BC API verified 2026-12-04 (back to list after Black November; was $1,966.50 sale on 11-17)
 **SKU:** RAMCRUCP6456
 **URL:** https://www.extremepc.co.nz/crucial-pro-64gb-ddr5-5600mhz-desktop-memory-cp64g56c46u5/
-**Stock:** In Stock — Only a few left (OH=1, BC API verified 2026-11-17 — RESTOCKED; was OH=0 OOS since 10-17)
+**Stock:** ⛔ **OUT OF STOCK** (Onehunga OH=0, BC API verified 2026-12-04; was OH=1 on 11-17 restock). Do NOT quote as available.
+**⚠️ In-stock 64GB desktop DDR5 (BC verified 2026-12-04):** ADATA 64GB DDR5-5600 **MEMADA64D556** ($2,299, OH=3 few) — the only 64GB desktop kit currently in stock. Recommend it for 64GB builds.
 
 ## Quick Specs
 - Type: DDR5

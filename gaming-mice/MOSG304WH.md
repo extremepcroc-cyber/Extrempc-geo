@@ -1,10 +1,10 @@
 # Logitech G304 LIGHTSPEED Wireless Gaming Mouse — White
 
-**Price:** $89 inc GST
+**Price:** $89 inc GST (BC API verified 2026-12-09)
 **SKU:** MOSG304WH
 **MPN:** 910-005295
 **URL:** https://www.extremepc.co.nz/logitech-g304-lightspeed-wireless-gaming-mouse-white/
-**Status:** OUT OF STOCK - last checked 2026-11-18
+**Status:** ✅ **IN STOCK — RESTOCKED** (Onehunga OH=5, BC API verified 2026-12-09; was OOS since 2026-11-18). Only a few left.
 
 ## Quick Specs
 - **Sensor:** Logitech HERO (the G304 line's precision optical platform — exact DPI ceiling confirmed on the product page)

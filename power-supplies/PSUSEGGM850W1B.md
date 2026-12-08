@@ -1,6 +1,6 @@
 # Segotep GM850W ATX3.1 80 Plus Gold Full Modular Power Supply Black
 
-**Price:** $169.00 inc GST
+**Price:** $143.75 inc GST (on sale 2026-12-09, Christmas Sale, from $169.00 — BC API verified)
 **SKU:** PSUSEGGM850W1B
 **MPN:** GM-850W
 **URL:** https://www.extremepc.co.nz/segotep-gm-850w-atx3-1-80-plus-gold-full-modular-power-supply-black/

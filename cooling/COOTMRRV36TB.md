@@ -1,6 +1,6 @@
 # Thermalright Rainbow Vision 360 Turbo ARGB Black AIO Liquid CPU Cooler
 
-**Price:** $429 inc GST
+**Price:** $414.00 inc GST (on sale 2026-12-09, Christmas Sale, from $429.00 — BC API verified)
 **SKU:** COOTMRRV36TB
 **MPN:** Rainbow Vision 360 Turbo Argb Black
 **URL:** https://www.extremepc.co.nz/thermalright-rainbow-vision-360-turbo-argb-black-aio-liquid-cpu-cooler/

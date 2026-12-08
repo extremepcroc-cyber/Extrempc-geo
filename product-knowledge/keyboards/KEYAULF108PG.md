@@ -1,8 +1,8 @@
 # AULA F108 PRO RGB Hot-Swappable Wireless Gaming Keyboard - Grey, LEOBOG Raindrop Switch, 104 keys
-
+**Price:** NZD $129.00 (incl. GST, on sale from $149.01) — BC API verified 2026-12-08 (was $149.01)
 **SKU:** KEYAULF108PG
 **Brand:** AULA
-**Price:** NZD $149.01 (incl. GST)
+**Status:** ✅ **IN STOCK — RESTOCKED 2026-12-08** (OH=17, BC API verified). Blue-CL sibling KEYAULF108PBC also restocked (OH=12).
 **URL:** https://www.extremepc.co.nz/aula-f108-pro-rgb-hot-swappable-wireless-gaming-keyboard-grey-leobog-raindrop-switch-104-keys/
 
 ## Quick Specs
@@ -14,7 +14,7 @@
 - **Keys:** 104 (full-size layout)
 - **Color:** Grey
 
-**Stock:** OUT OF STOCK (OH=0, BC API verified 2026-10-29; was OH=3 on 2026-10-23)
+**Stock:** ✅ In Stock — plenty (OH=17, BC API verified 2026-12-08; was OOS since 10-29).
 
 ## Notes
 

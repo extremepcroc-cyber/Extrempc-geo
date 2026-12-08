@@ -1,6 +1,6 @@
 # Gigabyte GP-P650SS 650W 80Plus Silver Power Supply
 
-**Price:** $103.99 inc GST
+**Price:** $109.00 inc GST (BC API verified 2026-12-09)
 **SKU:** PSUGIGP650SS
 **MPN:** GP-P650SS
 **URL:** https://www.extremepc.co.nz/gigabyte-gp-p650ss-650w-80plus-silver-power-supply/

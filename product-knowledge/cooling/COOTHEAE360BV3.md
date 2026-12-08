@@ -2,7 +2,7 @@
 
 **Price:** NZD $109.25 (incl. GST)
 **SKU:** COOTHEAE360BV3
-**Stock:** Plenty in stock (verified 2026-08-31, OH>0)
+**Stock:** Only a few left (OH=5, BC API verified 2026-12-07; was OH=6 on 12-06, "plenty" before that)
 
 ## Quick Specs
 - Type: AIO Liquid Cooler (360mm)

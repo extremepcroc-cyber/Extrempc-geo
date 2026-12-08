@@ -1,6 +1,6 @@
 # Thermalright TF8 Thermal Paste (2g)
 
-**Price:** $15 inc GST
+**Price:** $12.65 inc GST (on sale 2026-12-09, Christmas Sale, from $15.00 — BC API verified)
 **SKU:** COOTMRTF82G
 **MPN:** TF8 2g
 **URL:** https://www.extremepc.co.nz/shop-all/thermalright-tf8-thermal-paste-2g/

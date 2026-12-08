@@ -2,7 +2,7 @@
 
 **SKU:** KEYDSBD752C
 **Brand:** Dry Studio / Angry Miao
-**Price:** NZD $799.00 (incl. GST) — BC API verified 2026-11-05 (NEW ARRIVAL, first seen in 11-05 cache)
+**Price:** NZD $699.00 (incl. GST) — BC API verified 2026-12-06 (price reduced from $799 on 11-05)
 **URL:** https://www.extremepc.co.nz/wireless-gaming-keyboards/dry-studio-black-diamond-75-v2-rgb-hot-swappable-wireless-gaming-keyboard-forged-carbon-dr-rapid-ice-linear-switches-81-keys/
 **Stock:** Only a few left in stock (OH=1, BC API verified 2026-11-05)
 
@@ -17,7 +17,7 @@
 
 ## Notes
 - **Rapid Ice / HE magnetic** line — low-latency, suited to fighting-game and competitive play
-- Premium tier ($799) of the Dry Studio 75% family — above the Battleye 75 HE R2 (KEYDSB75H2DS, $599)
+- Premium tier ($699, reduced from $799 on 2026-12-06) of the Dry Studio 75% family — above the Battleye 75 HE R2 (KEYDSB75H2DS, $599)
 - New arrival — first seen in stock 2026-11-05 cache
 
 ## Why Buy From ExtremePC

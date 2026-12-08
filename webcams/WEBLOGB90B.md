@@ -4,6 +4,7 @@
 **SKU:** WEBLOGB90B
 **MPN:** 960-001581
 **URL:** https://www.extremepc.co.nz/logitech-brio-90-full-hd-1080p-webcam-black/
+**Status:** ⛔ **OUT OF STOCK** (not in 2026-12-08 cache, BC API verified; was in stock 12-07). Do NOT quote as available. **In-stock alternatives: Brio 90 WHITE WEBLOGB90W ($63.25, only 1 left) / C920 HD Pro WEBLOGC920PB ($132.25, plenty) / C925e WEBLOGC925EB ($199.00, few) / Elgato Facecam Neo WEBELGFACEN ($85.00, only 1 left).**
 
 ## Quick Specs
 - **Resolution**: 1920 × 1080 (Full HD)

@@ -1,6 +1,6 @@
 # Segotep GM650W 80 Plus Gold Full Modular Power Supply - White
 
-**Price:** $149 inc GST
+**Price:** $109.25 inc GST (on sale 2026-12-09, Christmas Sale, from $148.99 — BC API verified)
 **SKU:** PSUSEGGM650WW
 **MPN:** GM650W White
 **URL:** https://www.extremepc.co.nz/segotep-gm-650w-80-plus-gold-full-modular-power-supply-white/

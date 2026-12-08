@@ -1,6 +1,6 @@
 # Thermalright Royal Knight 120 Digital Black CPU Air Cooler
 
-**Price:** NZD $80.50 (incl. GST)
+**Price:** NZD $74.75 (incl. GST, on sale 2026-12-09 from $118.99 — Christmas Sale, BC API verified)
 **SKU:** COOTMRRK12DB
 **Stock:** Plenty in stock (verified 2026-08-31, OH>0)
 

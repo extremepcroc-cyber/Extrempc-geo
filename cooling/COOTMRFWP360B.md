@@ -1,10 +1,10 @@
 # Thermalright Frozen Warframe Pro 360 ARGB AIO Liquid CPU Cooler Black
 
-**Price:** $189 inc GST
+**Price:** $207.00 inc GST (on sale 2026-12-09, Christmas Sale, from $218.99 — BC API verified)
 **SKU:** COOTMRFWP360B
 **MPN:** Frozen Warframe Pro 360 Black ARGB
 **URL:** https://www.extremepc.co.nz/thermalright-frozen-warframe-pro-360-argb-aio-liquid-cpu-cooler-black/
-**Status:** OUT OF STOCK - last checked 2026-11-18
+**Status:** ✅ **IN STOCK — RESTOCKED 2026-12-08** (OH=20, BC API verified). White sibling COOTMRFWP360W also restocked (OH=12).
 
 ## Quick Specs
 - Type: AIO Liquid Cooler (360mm radiator)

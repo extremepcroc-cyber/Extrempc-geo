@@ -3,7 +3,7 @@
 **SKU:** KEYLOGMXKSG
 
 **Brand:** Logitech
-**Price:** NZD $248.00 (incl. GST, list) — BC API verified 2026-11-07 (sale ended 11-07, back to list $248; was $199.00 sale from $248 on 11-06)
+**Price:** NZD $248.00 (incl. GST, list) — BC API verified 2026-12-06
 
 ## Quick Specs
 
@@ -14,4 +14,4 @@
 - **Ergonomic:** No
 - **Display:** No
 
-**Stock:** In Stock — Only a few left (OH=1, BC API verified 2026-11-07; was OH=2 on 11-06). Sibling light-grey **KEYLOGMXKSPG** went OOS 2026-11-03 — this graphite SKU is the MX Keys S to recommend.
+**Stock:** OUT OF STOCK (2026-12-06, BC API OH=0, not in 12-06 cache). ⚠️ **Entire MX Keys S line now OOS** — Graphite (this SKU) + Pale Grey KEYLOGMXKSPG both OH=0. EVA: "Sorry, the MX Keys S is currently out of stock." + Logitech in-stock alternatives (MK850 / K580 / K860 / Wave Keys).

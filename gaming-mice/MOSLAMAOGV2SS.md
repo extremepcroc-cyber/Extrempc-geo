@@ -1,6 +1,6 @@
 # Lamzu Atlantis OG V2 Mouse Sapphire Skates
 
-**Price:** $49 inc GST
+**Price:** $58.99 inc GST (BC API verified 2026-12-09)
 **SKU:** MOSLAMAOGV2SS
 **MPN:** Atlantis OG V2 Sapphire Skate
 **URL:** https://www.extremepc.co.nz/lamzu-atlantis-og-v2-mouse-sapphire-skates/

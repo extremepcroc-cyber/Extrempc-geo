@@ -1,9 +1,10 @@
 # Thermalright Stream Vision 360 Black AIO Liquid CPU Cooler
 
-**Price:** $299 inc GST
+**Price:** $281.75 inc GST (on sale 2026-12-09, Christmas Sale, from $299.00 — BC API verified)
 **SKU:** COOTMRSV360B
 **MPN:** Stream Vision 360 Black
 **URL:** https://www.extremepc.co.nz/thermalright-stream-vision-360-black-aio-liquid-cpu-cooler/
+**Status:** In Stock — plenty (OH=23, BC API verified 2026-12-08; was OH=3 on 12-07). White sibling COOTMRSV360W in stock (OH=21).
 
 ## Quick Specs
 - Type: AIO Liquid Cooler (360mm radiator)

@@ -1,6 +1,6 @@
 # Palit NVIDIA GeForce RTX 5060 Ti Dual 8GB Graphics Card NE7506T019P1-GB2062D
 
-**Price:** $1039 inc GST
+**Price:** $1,012.00 inc GST (on sale 2026-12-09, Christmas Sale, from $1,039.00 — BC API verified)
 **SKU:** GPUPAL56TD8
 **MPN:** NE7506T019P1-GB2062D
 **URL:** https://www.extremepc.co.nz/csv-import/palit-nvidia-geforce-rtx-5060-ti-dual-8gb-graphics-card-2-slot-1x-8-pin-power-minimum-600w-psu/

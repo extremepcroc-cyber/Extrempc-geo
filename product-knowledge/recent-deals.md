@@ -1,6 +1,6 @@
 # Recent Marketing Campaigns — ExtremePC NZ
 
-> Last updated: 2026-12-05
+> Last updated: 2026-12-09
 
 ---
 
@@ -44,7 +44,7 @@
 
 **Gaming mice (all now `on_sale`):**
 - **MOSRAZDAV3HS** DeathAdder V3 HyperSpeed — $138.00 (was $188.00, list $208)
-- **MOSRAZNV2HS** Naga V2 HyperSpeed — $138.00 (was $179.00)
+- **MOSRAZNV2HS** Naga V2 HyperSpeed — **OOS (2026-12-06, was $138.00 sale from $179.00)**
 - **MOSRAZVV3HS** Viper V3 HyperSpeed — $97.75 (was $109.25)
 - **MOSRAZBASV3X** Basilisk V3 X HyperSpeed — $94.30 (was $127.99)
 - **MOSLOGG502HB** Logitech G502 Hero — $64.40 (was $86.25)
@@ -99,15 +99,15 @@ Same list as 11-14 — **BNS001, BNS002, XPC11499, PKG656, XPC13799, XPC1111, XP
 ---
 
 <!-- AUTO-DEALS-START -->
-## Auto-Detected Campaigns (updated 2026-12-05)
+## Auto-Detected Campaigns (updated 2026-12-09)
 
 ### Deal Statistics
 
 - **Total on-sale items**: 40
 - **Biggest single saving**: NZD $889
 - **Category breakdown**:
-  - Gaming PC / Workstation: 35 items
-  - Other: 5 items
+  - Gaming PC / Workstation: 34 items
+  - Other: 6 items
 
 <!-- AUTO-DEALS-END -->
 

@@ -1,10 +1,10 @@
 # ASRock Intel Arc B580 Challenger OC 12GB GDDR6 PCIe 4.0 Graphics Card
 
-**Price:** NZD $649.00 (incl. GST) — sale ended, back to list (was $626.75 sale from $649.00). BC API verified 2026-11-04
+**Price:** NZD $669.00 (incl. GST) — BC API verified 2026-12-04 (back to list after Black November; was $649.00 on 11-17)
 **SKU:** GPUASRIB580CL12O
 **URL:** https://www.extremepc.co.nz/shop-all/asrock-intel-arc-b580-challenger-oc-12gb-gddr6-pcie-4-0-graphics-card/
-**Stock:** ⛔ **OUT OF STOCK** (Onehunga OH=0, BC API verified 2026-11-18; was OH=2 on 11-17). Do NOT quote as available.
-**⚠️ Arc B580 line now fully OOS (2026-11-18):** Challenger **this SKU** (OOS) + Steel Legend **GPUASRIB580SL12O** (OOS 2026-11-18, was OH=6 on 11-17). Recommend an equivalent AMD/NVIDIA in-stock GPU instead (e.g. RX 9060 XT 16GB GPUASR9060XTSL16 $1,035, or Arc B570 GPUASRB570C $494.50 for budget Intel). Do NOT recommend any B580 variant.
+**Stock:** ⛔ **OUT OF STOCK** (Onehunga OH=0, BC API verified 2026-12-04; was OH=2 on 11-17). Do NOT quote as available.
+**⚠️ ENTIRE INTEL ARC LINE FULLY OOS (2026-12-07):** B580 Challenger **this SKU** (OOS) + Steel Legend **GPUASRIB580SL12O** (OOS, $669) + B570 Challenger **GPUASRB570C** (OOS 12-07, was OH=2 on 12-05). Do NOT recommend any Arc B570/B580 variant. For 1440p recommend the RX 9060 XT 16GB **GPUASR9060XTSL16** ($1,099) or the RX 9060 **GPUASR9060C8** instead.
 
 ## Quick Specs
 - GPU: Intel Arc B580 (Battlemage)

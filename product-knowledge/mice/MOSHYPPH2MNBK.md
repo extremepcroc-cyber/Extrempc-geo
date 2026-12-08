@@ -14,4 +14,4 @@
 - **Gaming:** Yes
 - **Color:** Black
 
-**Status:** In Stock
+**Status:** ❌ OUT OF STOCK (OH=0, BC API verified 2026-12-07; was in stock on 12-06). Do NOT recommend.

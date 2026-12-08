@@ -2,7 +2,7 @@
 
 **Price:** NZD $58.99 (incl. GST)
 **SKU:** COOSEGFZ6PB
-**Stock:** Only a few left in stock (verified 2026-08-31, OH>0)
+**Stock:** ⛔ **OUT OF STOCK** (Onehunga OH=0, BC API verified 2026-12-04; was OH=3 on 11-17). Do NOT quote as available. In-stock dual-tower air coolers in our catalogue — call 09 849 4999 for current picks.
 
 ## Quick Specs
 - Type: Air Cooler

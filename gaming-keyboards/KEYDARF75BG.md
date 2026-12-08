@@ -1,6 +1,6 @@
 # DAREU Flex 75 RGB Hot-Swappable Wireless Gaming Keyboard - Black Grey, Pegasus Switches, 79 keys Flex 75 Black Grey
 
-**Price:** $169 inc GST
+**Price:** $159 inc GST (BC API verified 2026-12-08; was $169)
 **SKU:** KEYDARF75BG
 **MPN:** Flex 75 Black Grey
 **URL:** https://www.extremepc.co.nz/wireless-gaming-keyboards/dareu-flex-75-rgb-hot-swappable-wireless-gaming-keyboard-black-grey-pegasus-switches-79-keys-flex-75-black-grey/

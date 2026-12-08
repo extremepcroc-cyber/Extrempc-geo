@@ -4,6 +4,7 @@
 **SKU:** KEYLEOH75PBP
 **MPN:** Hi75c PRO BP
 **URL:** https://www.extremepc.co.nz/csv-import/leobog-hi75c-pro-75-tri-mode-mechanical-keyboard-black-pink-aluminium-alloy-cover-seiya-linear-switch-rgb-side-printed-pbt-keycaps-hot-swappable-gasket-mount/
+**Status:** ⛔ **OUT OF STOCK** (not in 2026-12-08 cache, BC API verified; had OH=1 on 12-07 — sold through). Do NOT quote as available. **In-stock same-family alternatives: LEOBOG Hi75c PRO (green) KEYLEOH75PV ($92.00 sale from $109, few left) / LEOBOG Hi75c Wired KEYLEOH75WO ($80.50 sale from $99, few+).**
 
 ## What It Is
 

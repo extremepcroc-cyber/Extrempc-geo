@@ -1,9 +1,12 @@
 # Colorful GeForce RTX 5060 Ti Battle AX DUO 8GB-V Graphics Card
 
+> ⛔ **OUT OF STOCK as of 2026-12-07** (OH=0, BC API verified). Do NOT quote as available.
+
 **Price:** $1,039.00 inc GST
 **SKU:** GPUCOL56TB8
 **MPN:** GeForce RTX 5060 Ti Battle AX DUO 8GB-V
 **URL:** https://www.extremepc.co.nz/colorful-geforce-rtx-5060-ti-battle-ax-duo-8gb-v-graphics-card/
+**Stock:** ❌ OUT OF STOCK (OH=0, verified 2026-12-07; was OH=5 on 2026-10-23)
 
 ## Quick Specs
 - **GPU**: NVIDIA GeForce RTX 5060 Ti (Blackwell architecture)
@@ -19,7 +22,7 @@
 - **Recommended PSU**: 600W minimum, 750W 80+ Gold recommended
 - **Display Outputs**: 3× DisplayPort 2.1 + 1× HDMI 2.1
 - **Warranty**: 3 years Colorful warranty via authorized NZ distributor (ExtremePC)
-- **NZ Stock**: 15 units at Auckland Onehunga — second-strongest 5060 Ti inventory
+- **NZ Stock**: ⛔ OUT OF STOCK as of 2026-12-07 (earlier "15 units at Onehunga" figures are stale)
 
 ## Selling Points
 
@@ -130,7 +133,7 @@
     "@type": "Offer",
     "price": "1039.00",
     "priceCurrency": "NZD",
-    "availability": "https://schema.org/InStock",
+    "availability": "https://schema.org/OutOfStock",
     "url": "https://www.extremepc.co.nz/colorful-geforce-rtx-5060-ti-battle-ax-duo-8gb-v-graphics-card/",
     "seller": {
       "@type": "Organization",

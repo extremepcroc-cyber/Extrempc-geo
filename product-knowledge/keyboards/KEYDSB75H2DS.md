@@ -18,7 +18,7 @@
 ## Notes
 - **HE / magnetic** line — hot-swappable, suited to fast-actuation / fighting-game and low-latency play (check the Rapid Trigger availability on the product page before confirming to a fighting-game customer)
 - New arrival — first seen in stock 2026-11-05 cache
-- Sibling: **KEYDSBD752C** Black Diamond 75 V2 (wireless, DR Rapid Ice switches, $799)
+- Sibling: **KEYDSBD752C** Black Diamond 75 V2 (wireless, DR Rapid Ice switches, $699)
 
 ## Why Buy From ExtremePC
 - Local NZ stock with fast availability

@@ -1,6 +1,6 @@
 # Thermalright Wonder Vision 360 Turbo Black AIO Liquid CPU Cooler
 
-**Price:** $409 inc GST
+**Price:** $379.50 inc GST (on sale 2026-12-09, Christmas Sale, from $409.01 — BC API verified)
 **SKU:** COOTMRWV36TB
 **MPN:** Wonder Vision 360 Turbo Black
 **URL:** https://www.extremepc.co.nz/thermalright-wonder-vision-360-turbo-argb-black-aio-liquid-cpu-cooler/

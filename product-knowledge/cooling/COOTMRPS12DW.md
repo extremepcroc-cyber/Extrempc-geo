@@ -1,6 +1,6 @@
 # Thermalright Phantom Spirit 120 Digital SNOW CPU Air Cooler
 
-**Price:** NZD $149.01 (incl. GST)
+**Price:** NZD $115.00 (incl. GST, on sale 2026-12-09 from $149.01 — Christmas Sale, BC API verified)
 **SKU:** COOTMRPS12DW
 **Stock:** Plenty in stock (verified 2026-08-31, OH>0)
 

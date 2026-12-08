@@ -1,9 +1,10 @@
 # MSI GeForce RTX 5070 Ti VENTUS 3X OC PLUS 16GB Graphics Card
 
-**Price:** NZD $2,599.00 (incl. GST) — BC API verified 2026-10-28 (RTX 5070 Ti channel price up from $2,519.01)
+**Price:** NZD $2,999.00 (incl. GST) — BC API verified 2026-12-04 (RTX 5070 Ti channel price reverted to list after Black November; was $2,599 on 11-17)
 **SKU:** GPUMSI5070TV316O
 **URL:** https://www.extremepc.co.nz/msi-geforce-rtx-5070-ti-ventus-3x-oc-plus-16gb-graphics-card/
-**Stock:** Only a few left in stock
+**Stock:** ⛔ **OUT OF STOCK** (Onehunga OH=0, BC API verified 2026-12-04; was OH=1 on 11-17). Do NOT quote as available.
+**⚠️ RTX 5070 Ti in-stock siblings (BC verified 2026-12-09, all $2,999):** ASUS TUF **GPUASUTG5070TKW** (OH=4, best stock — recommend) / ASUS PRIME OC **GPUASU5070TPO16** (OH=1) / Gigabyte WINDFORCE OC SFF **GPUGIG5070TWFOC16** (OH=1). ⛔ Do NOT quote: **GPUASU5070TP16** (PRIME, OOS 12-09) / **GPUGIG5070TEO16** (EAGLE, OOS) / **GPUGIG57TW2O** (WINDFORCE OC V2, OOS) / **this MSI VENTUS** (OOS) / **GPUCOL57TB16** (Colorful, OOS). Recommend the TUF (best stock).
 
 ## Quick Specs
 - GPU: NVIDIA GeForce RTX 5070 Ti (Blackwell)

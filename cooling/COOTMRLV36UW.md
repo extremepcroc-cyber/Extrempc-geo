@@ -1,6 +1,6 @@
 # Thermalright Levita Vision 360 UB White AIO Liquid CPU Cooler
 
-**Price:** $379.01 inc GST
+**Price:** $362.25 inc GST (on sale 2026-12-09, Christmas Sale, from $379.01 — BC API verified)
 **SKU:** COOTMRLV36UW
 **MPN:** Levita Vision 360 UB White
 **URL:** https://www.extremepc.co.nz/thermalright-levita-vision-360-ub-argb-white-aio-liquid-cpu-cooler/

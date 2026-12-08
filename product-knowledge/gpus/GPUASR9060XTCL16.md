@@ -1,9 +1,10 @@
 # ASRock Radeon RX 9060 XT 16GB Challenger OC GDDR6 Graphics Card
 
-**Price:** NZD $1,058.99 (incl. GST) — sale ended, back to list (was $989.00 sale from $1,058.99 on 11-03; $971.75 on 10-29; $920.00 on 10-23). BC API verified 2026-11-04
+**Price:** NZD $1,099.00 (incl. GST) — BC API verified 2026-12-04 (back to list after Black November; was $1,058.99 on 11-17)
 **SKU:** GPUASR9060XTCL16
 **URL:** https://www.extremepc.co.nz/asrock-radeon-rx-9060-xt-16gb-challenger-oc-graphics-card/
-**Stock:** We have plenty in stock (OH=12, BC API verified 2026-11-14; was OH=9 on 11-13 — restocked +2)
+**Stock:** ⛔ **OUT OF STOCK** (Onehunga OH=0, BC API verified 2026-12-04; was OH=11 on 11-17). Do NOT quote as available.
+**⚠️ In-stock RX 9060 XT 16GB sibling (BC verified 2026-12-04):** ASRock Steel Legend **GPUASR9060XTSL16** ($1,099, OH=21 plenty) — recommend this one instead. Budget RX 9060 8GB **GPUASR9060C8** ($713.00 sale from $759, OH=16) also in stock.
 
 ## Quick Specs
 - GPU: AMD Radeon RX 9060 XT (RDNA 4)

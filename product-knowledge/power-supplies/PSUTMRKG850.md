@@ -1,10 +1,10 @@
 # Thermalright TR-KG850 850W ATX3.1 80 Plus Gold Fully Modular Power Supply
 
-**Price:** NZD $169.00 (incl. GST)
+**Price:** NZD $161.00 (incl. GST, on sale 2026-12-09 from $188.99 — Christmas Sale, BC API verified)
 **SKU:** PSUTMRKG850
 **URL:** https://www.extremepc.co.nz/thermalright-tr-kg850-850w-atx3-1-80-plus-gold-fully-modular-power-supply/
-**Stock:** ⛔ **OUT OF STOCK** (OH 5→0, BC API verified 2026-12-05; was OH=5 on 11-18, OH=13 on 11-17). Do NOT quote as available.
-**Status:** Sold through 2026-12-05 (Black/white 850W Thermalright both OOS). **In-stock 850W alternative: Segotep GM850W Black — PSUSEGGM850W1B ($169.00, OH=26).** Step-down 750W: **PSUTMRKG750** Thermalright TR-KG750 ($138.99, OH=32).
+**Stock:** We have plenty in stock (OH=112, BC API verified 2026-12-08)
+**Status:** ✅ **IN STOCK — RESTOCKED 2026-12-08** (was OOS since 12-05). Full TR-KG line back in stock (650W/750W/850W black + white).
 
 ## Quick Specs
 - Wattage: 850W

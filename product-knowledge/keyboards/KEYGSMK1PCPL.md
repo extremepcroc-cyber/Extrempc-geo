@@ -3,7 +3,7 @@
 **Price:** NZD $399.00 (incl. GST) — BC API verified 2026-09-18 ($346.96 ex-GST × 1.15; was $349.00 in KB)
 **SKU:** KEYGSMK1PCPL
 **URL:** https://www.extremepc.co.nz/gravastar-mercury-k1-pro-rgb-hot-swappable-wireless-gaming-keyboard-cyberpunk-linear-switch-79-keys/
-**Stock:** OUT OF STOCK (verified 2026-09-18, BC API inv=0, OH=0; last seen OH=1 in 2026-09-17 cache)
+**Stock:** ✅ **IN STOCK — RESTOCKED 2026-12-09** (Onehunga OH=2, BC API verified; was OOS since 2026-09-18). Only a few left.
 
 ## Quick Specs
 - Connection: Wireless (2.4GHz + Bluetooth)

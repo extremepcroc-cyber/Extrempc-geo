@@ -16,4 +16,4 @@
 - **Display:** No
 - **Color:** Black
 
-**Status:** **OUT OF STOCK** (2026-10-16 batch, BC API OH=0, not in 2026-10-15 cache). Sibling V2 F87 PRO in stock: Black KEYAULF87P2B $119.00 (OH=3) / Gradient KEYAULF87P2G $149.01 (OH=1). ⚠️ White V2 KEYAULF87P2WS 已于 2026-10-26 售罄。
+**Status:** **OUT OF STOCK** (2026-10-16 batch, BC API OH=0, not in cache). ⚠️ **Entire F87 family now OOS (2026-12-06)** — V2 Black KEYAULF87P2B / Gradient KEYAULF87P2G / White KEYAULF87P2WS / v1 White KEYAULF87PW all OH=0. EVA: "Sorry, the F87 line is currently out of stock."

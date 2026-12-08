@@ -1,6 +1,6 @@
 # ASRock Radeon RX 9060 XT 16GB Steel Legend GDDR6 Graphics Card
 
-**Price:** $1,058.99 inc GST
+**Price:** $1,115.50 inc GST (on sale 2026-12-09, Christmas Sale, from $1,149.00 — BC API verified)
 **SKU:** GPUASR9060XTSL16
 **MPN:** RX9060XT SL 16GO
 **URL:** https://www.extremepc.co.nz/asrock-radeon-rx-9060-xt-16gb-steel-legend-graphics-card/

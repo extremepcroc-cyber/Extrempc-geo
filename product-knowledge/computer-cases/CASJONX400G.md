@@ -1,8 +1,8 @@
 # Jonsbo X400 Gray ATX Sea View Mid Tower Computer Case
 
-**Price:** NZD $201.25 (incl. GST, on sale)
+**Price:** NZD $201.25 (incl. GST, on sale) — BC API verified 2026-12-04
 **SKU:** CASJONX400G
-**Stock:** Only a few left in stock (verified 2026-08-31, OH>0)
+**Stock:** ⛔ **OUT OF STOCK** (Onehunga OH=0, BC API verified 2026-12-04; was OH=2 on 11-17). Do NOT quote as available. In-stock ATX mid-tower cases in our catalogue — call 09 849 4999 for current picks.
 
 ## Quick Specs
 - Form Factor: Micro ATX / Mini ITX

@@ -1,6 +1,6 @@
 # DAREU EK60 HE RGB Wired Gaming Keyboard - White, Fire Magnetic Switches, 61 keys EK60 HE White
 
-**Price:** $149 inc GST
+**Price:** $139 inc GST (BC API verified 2026-12-08; was $149.01)
 **SKU:** KEYDAREK60HW
 **MPN:** EK60 HE White
 **URL:** https://www.extremepc.co.nz/wired-gaming-keyboards/dareu-ek60-he-rgb-wired-gaming-keyboard-white-fire-magnetic-switches-61-keys-ek60-he-white/

@@ -2,8 +2,8 @@
 
 **SKU:** SSDACEPGM74T
 **Brand:** Predator (Acer)
-**Price:** NZD $1,495.00 (incl. GST)
-**Status:** In Stock
+**Price:** NZD $1,495.00 (incl. GST) — BC API verified 2026-12-04
+**Status:** ⛔ **OUT OF STOCK** (Onehunga OH=0, BC API verified 2026-12-04; was OH=1 on 11-17). Do NOT quote as available. In-stock NVMe options in our catalogue — call 09 849 4999 for current 4TB picks.
 
 ## Quick Specs
 

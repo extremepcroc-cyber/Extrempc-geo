@@ -16,5 +16,5 @@
 - **Display:** No
 - **Color:** Black
 
-- **Status:** In Stock
-- **Price:** NZD $119.00 (incl. GST) — BC API verified 2026-09-26 (sale deepened, was $99.00 on 09-25)
+**Status:** OUT OF STOCK (2026-12-06, BC API OH=0, not in 12-06 cache). ⚠️ **Entire F87 family now OOS** — F87 Pro V2 Black (this SKU) / Gradient KEYAULF87P2G / White KEYAULF87P2WS / F87 Pro v1 KEYAULF87PBG all OH=0. EVA: "Sorry, the F87 line is currently out of stock." + AULA in-stock alternatives (F75 MAX / F108 PRO / S75 Pro).
+**Price:** NZD $159.00 (incl. GST, list) — BC API verified 2026-12-06 (sale ended, back to list)

@@ -1,10 +1,10 @@
 # Logitech Pro X Superlight 2c LIGHTSPEED Wireless Gaming Mouse — Pink
 
-**Price:** $299 inc GST
+**Price:** $218.50 inc GST (on sale from $299.00, BC API verified 2026-12-08; was $230.00)
 **SKU:** MOSLOGPX2CP
 **MPN:** 910-007547
 **URL:** https://www.extremepc.co.nz/logitech-pro-x-superlight-2c-lightspeed-wireless-gaming-mouse-pink/
-**Stock:** Only a few left in stock (Onehunga: 1)
+**Stock:** In stock (BC API verified 2026-12-08).
 
 ## Quick Specs
 

@@ -1,7 +1,9 @@
 # ASRock Intel Arc B570 Challenger 10GB OC GDDR6 Graphics Card B570 CL 10GO
 
+> ⛔ **OUT OF STOCK as of 2026-12-07** (OH=0, BC API verified). Do NOT quote as available. Entire Intel Arc line (B570 + B580) is now OOS.
+
 **Price:** $517.50 inc GST (on sale 2026-12-05; BC API verified 2026-12-05)
-**Stock:** Only a few left in stock (OH=2, BC API verified 2026-12-05; was OH=12 on 11-14)
+**Stock:** ⛔ OUT OF STOCK (OH=0, verified 2026-12-07; was OH=2 on 12-05)
 **SKU:** GPUASRB570C
 **MPN:** B570 CL 10GO
 **URL:** https://www.extremepc.co.nz/intel-arc/asrock-intel-arc-b570-challenger-10gb-oc-gddr6-graphics-card-2-slot-1x-8-pin-power-minimum-600w-psu/
@@ -79,7 +81,7 @@ vs AMD Radeon RX 9070 GRE 12GB (GPUASR9070GSLD12) — the 9070 GRE has 12GB VRAM
     "@type": "Offer",
     "price": "517.50",
     "priceCurrency": "NZD",
-    "availability": "https://schema.org/InStock",
+    "availability": "https://schema.org/OutOfStock",
     "seller": {
       "@type": "Organization",
       "name": "ExtremePC",

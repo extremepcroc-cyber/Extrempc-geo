@@ -1,6 +1,6 @@
 # DAREU Ultra 75 RGB Hot-Swappable Wireless Gaming Keyboard - Black, Luban Hi-Fi Magnetic Switches, 79 keys Ultra 75 Black
 
-**Price:** $699 inc GST
+**Price:** $599 inc GST (BC API verified 2026-12-08; was $699)
 **SKU:** KEYDARU75BM
 **MPN:** Ultra 75 Black
 **URL:** https://www.extremepc.co.nz/wireless-gaming-keyboards/dareu-ultra-75-rgb-hot-swappable-wireless-gaming-keyboard-black-luban-hi-fi-magnetic-switches-79-keys-ultra-75-black/

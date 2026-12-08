@@ -3,7 +3,7 @@
 **Price:** NZD $230.00 (incl. GST) (on sale from $299.00)
 **SKU:** CASJONT9S
 **URL:** https://www.extremepc.co.nz/jonsbo-t9-full-aluminum-alloy-sff-mini-itx-case-silver/
-**Stock:** Only a few left
+**Stock:** ⛔ **OUT OF STOCK** (Onehunga OH=0, BC API verified 2026-12-04; was OH=1 on 11-17). Do NOT quote as available. In-stock SFF / Mini-ITX cases in our catalogue — call 09 849 4999 for current picks.
 
 ## Quick Specs
 - Form Factor: SFF / Nano-ITX — per product name

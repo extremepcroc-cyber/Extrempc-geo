@@ -1,9 +1,9 @@
 # Palit Infinity 3 NVIDIA GeForce RTX 5060 Ti 16GB Graphics Card
 
-**Price:** NZD $1,758.99 (incl. GST) — BC API verified 2026-11-07 (channel-wide 5060 Ti 16GB increase; was $1,499.00 on 11-06)
+**Price:** NZD $1,707.75 (incl. GST, on sale 2026-12-09 from $1,789.00 — Christmas Sale, BC API verified)
 **SKU:** GPUPALI356T
 **URL:** https://extremepc.co.nz/rtx-50-series/palit-infinity-3-nvidia-geforce-rtx-5060-ti-16gb-graphics-card-ne7506t019t1-gb2061s/
-**Stock:** Only a few left in stock (OH=1, BC API verified 2026-11-07)
+**Stock:** We have plenty in stock (OH=21, BC API verified 2026-12-09; was OH=1 on 2026-11-07). RESTOCKED.
 
 ## Quick Specs
 - GPU: NVIDIA GeForce RTX 5060 Ti 16GB (Blackwell)

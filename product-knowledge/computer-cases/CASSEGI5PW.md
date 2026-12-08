@@ -3,7 +3,8 @@
 **Price:** NZD $159.00 (incl. GST)
 **SKU:** CASSEGI5PW
 **URL:** https://www.extremepc.co.nz/segotep-infinite-5-pro-white-atx-gaming-case/
-**Status:** ⛔ **OUT OF STOCK** (Onehunga OH=0, BC API verified 2026-11-18; was OH=1 on 11-17 — last unit sold). Sibling **Infinite 5 Pro black CASSEGI5PB in stock (OH=17, BC verified 2026-11-18)** — recommend the black colourway instead. Do NOT quote this white SKU as available.
+**Status:** ✅ **IN STOCK — restocked 2026-12-07** (Onehunga OH=1, BC API verified; was OOS since 11-18). Only a few left (OH=1). Quote as available but note low stock.
+**⚠️ Sibling (BC verified 2026-12-04):** Infinite 5 Pro **black CASSEGI5PB** ($159, OH=15 plenty) — both colourways now in stock; white is the low-stock one.
 
 ## Quick Specs
 - Form Factor: ATX Tower — per product name

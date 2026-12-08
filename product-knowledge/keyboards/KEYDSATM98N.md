@@ -2,7 +2,7 @@
 
 **SKU:** KEYDSATM98N
 **Brand:** Dry Studio / Angry Miao
-**Price:** NZD $799.00 (incl. GST) — BC API verified 2026-11-05 (NEW ARRIVAL, first seen in 11-05 cache)
+**Price:** NZD $699.00 (incl. GST) — BC API verified 2026-12-06 (price reduced from $799 on 11-05)
 **URL:** https://www.extremepc.co.nz/wireless-gaming-keyboards/angry-miao-atm-98-rgb-hot-swappable-wired-gaming-keyboard-night-ink-bsun-light-sakura-silent-linear-switches-98-keys/
 **Stock:** Only a few left in stock (OH=2, BC API verified 2026-11-05)
 
@@ -17,7 +17,7 @@
 
 ## Notes
 - The **full-size** option in the Dry Studio HE / magnetic family — for customers who want a number pad and fast-actuation switches
-- Premium tier ($799)
+- Premium tier ($699, reduced from $799 on 2026-12-06)
 - New arrival — first seen in stock 2026-11-05 cache
 
 ## Why Buy From ExtremePC

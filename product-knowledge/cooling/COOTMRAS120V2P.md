@@ -1,6 +1,6 @@
 # Thermalright Assassin Spirit 120 V2 Plus CPU Air Cooler
 
-**Price:** NZD $49.00 (incl. GST)
+**Price:** NZD $51.75 (incl. GST, on sale 2026-12-09 from $58.99 — Christmas Sale, BC API verified)
 **SKU:** COOTMRAS120V2P
 **URL:** https://www.extremepc.co.nz/thermalright-assassin-spirit-120-v2-plus-cpu-air-cooler/
 **Stock:** We have plenty in stock

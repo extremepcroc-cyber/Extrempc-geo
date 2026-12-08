@@ -1,6 +1,6 @@
 # Lamzu Atlantis Mini Mouse Sapphire Skates
 
-**Price:** $49 inc GST
+**Price:** $58.99 inc GST (BC API verified 2026-12-09)
 **SKU:** MOSLAMAMSS
 **MPN:** Atlantis Mini Sapphire Skate
 **URL:** https://www.extremepc.co.nz/lamzu-atlantis-mini-mouse-sapphire-skates/

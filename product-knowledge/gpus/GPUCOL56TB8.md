@@ -3,7 +3,7 @@
 **Price:** NZD $1,039.00 (incl. GST)
 **SKU:** GPUCOL56TB8
 **URL:** https://www.extremepc.co.nz/colorful-geforce-rtx-5060-ti-battle-ax-duo-8gb-v-graphics-card/
-**Stock:** Only a few left in stock (BC API verified 2026-10-23, Onehunga OH=5; was OH=6 on 2026-10-22)
+**Stock:** ❌ OUT OF STOCK (OH=0, BC API verified 2026-12-07; was OH=5 on 2026-10-23). Do NOT recommend. Sibling 5060 Ti 8GB cards: GPUCOL56TD8 / GPUCOL56TUW8 / GPUCOL5060TUW8 / GPUMSI56T8V2 / GPUGIG5060TWFO8 (check live stock before quoting).
 
 ## Quick Specs
 - GPU: NVIDIA GeForce RTX 5060 Ti (Blackwell)

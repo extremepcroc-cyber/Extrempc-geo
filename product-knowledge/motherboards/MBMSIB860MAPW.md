@@ -3,7 +3,7 @@
 **Price:** NZD $406.00 (incl. GST) — BC API verified 2026-10-05 (list, no sale; 旧 KB 标 $319 为陈旧价，已校准)
 **SKU:** MBMSIB860MAPW
 **URL:** https://www.extremepc.co.nz/intel-motherboards/msi-pro-b860m-a-wifi-intel-lga-1851-micro-atx-motherboard/
-**Stock:** OUT OF STOCK (verified 2026-09-10, BC API inventory=0; Onehunga not available online)
+**Stock:** ⛔ **OUT OF STOCK** (Onehunga OH=0, BC API verified 2026-12-04). Do NOT quote as available. In-stock B860/Micro-ATX Intel LGA 1851 boards in our catalogue — call 09 849 4999 for current picks.
 
 ## Quick Specs
 - Socket: Intel LGA1851 (per product name)

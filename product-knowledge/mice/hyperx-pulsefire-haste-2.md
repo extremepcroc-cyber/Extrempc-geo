@@ -6,7 +6,7 @@ price_nzd_ex_gst: 95.0
 price_nzd_incl_gst: 109.00
 url: https://www.extremepc.co.nz/hyperx-pulsefire-haste-2-gaming-mouse-black/
 category: Mice
-status: In Stock (BC API verified 2026-09-29: OH=1, sale ended — back to $109.00 list; was $97.75 on sale on 09-28)
+status: "OUT OF STOCK (OH=0, BC API verified 2026-12-07; was OH=1 on 09-29). Entire Haste 2 line OOS (Black/White/Mini all OH=0). Do NOT recommend."
 ---
 
 # HyperX Pulsefire Haste 2 Gaming Mouse - Black
@@ -23,5 +23,5 @@ status: In Stock (BC API verified 2026-09-29: OH=1, sale ended — back to $109.
 
 - Gaming mouse from HyperX
 - Wireless gaming mouse
-- Price: NZD $109.00 (incl. GST) list — BC API verified 2026-09-29, sale ended (was $97.75 on sale on 09-28, $75.00 on sale on 09-23, $109.00 list before that). Stock: only a few left (OH=1). White sibling MOSHYPPH2CWH now OOS (2026-11-12, OH=0), Mini Haste 2 MOSHYPPH2MNBK in stock (OH=2, $103.50 on sale)
+- Price: NZD $109.00 (incl. GST) list — BC API verified 2026-09-29, sale ended (was $97.75 on sale on 09-28, $75.00 on sale on 09-23, $109.00 list before that). **OOS 2026-12-07 (OH=0).** White sibling MOSHYPPH2CWH OOS (2026-11-12). Mini Haste 2 MOSHYPPH2MNBK also OOS (2026-12-07). **Entire Haste 2 line OOS.**
 

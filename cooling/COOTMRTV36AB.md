@@ -1,6 +1,6 @@
 # Thermalright Trofeo Vision 360 ARGB Black AIO Liquid CPU Cooler
 
-**Price:** $345 inc GST
+**Price:** $304.75 inc GST (on sale 2026-12-09, Christmas Sale, from $329.00 — BC API verified)
 **SKU:** COOTMRTV36AB
 **MPN:** Trofeo Vision 360 Argb Black
 **URL:** https://www.extremepc.co.nz/thermalright-trofeo-vision-360-argb-black-aio-liquid-cpu-cooler/

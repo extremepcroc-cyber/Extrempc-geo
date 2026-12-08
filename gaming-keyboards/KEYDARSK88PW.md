@@ -1,6 +1,6 @@
 # Darmoshark SK88 Pro RGB Hot-Swappable Wireless Mechanical Gaming Keyboard - White, Huano Switch, 88 keys
 
-**Price:** $139 inc GST
+**Price:** $129 inc GST (BC API verified 2026-12-08; was $109)
 **SKU:** KEYDARSK88PW
 **MPN:** SK88 Pro White
 **URL:** https://www.extremepc.co.nz/wireless-gaming-keyboards/darmoshark-sk88-pro-rgb-hot-swappable-wireless-mechanical-gaming-keyboard-white-huano-switch-88-keys/

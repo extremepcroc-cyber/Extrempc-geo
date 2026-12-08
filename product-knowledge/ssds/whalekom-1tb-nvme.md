@@ -2,8 +2,8 @@
 
 **SKU:** SSDWHANM1T
 **Brand:** Whalekom
-**Price:** NZD $249.00 (incl. GST) — on sale from NZD $299.00 (verified 2026-09-09)
-**Status:** In Stock
+**Price:** NZD $299.00 (incl. GST) — back to list after Black November (was $249.00 sale, BC API verified 2026-12-04)
+**Status:** ⛔ **OUT OF STOCK** (Onehunga OH=0, BC API verified 2026-12-04; was OH=7 on 11-17). Do NOT quote as available. In-stock 1TB NVMe options in our catalogue — call 09 849 4999 for current picks.
 
 ## Quick Specs
 

@@ -3,8 +3,8 @@
 **SKU:** KEYAULF108PBC
 
 **Brand:** AULA
-**Price:** NZD $149.01 (incl. GST) — BC API verified 2026-09-22 (sale ended, back to list $129.57 ex-GST × 1.15)
-**Status:** OUT OF STOCK (BC API verified 2026-09-30, OH=0; was in stock 09-22 through 09-29)
+**Price:** NZD $129.00 (incl. GST, on sale from $149.01) — BC API verified 2026-12-08 (was $149.01)
+**Status:** ✅ **IN STOCK — RESTOCKED 2026-12-08** (OH=12, BC API verified; was OOS since 09-30). Grey-CL sibling KEYAULF108PG also restocked (OH=17).
 
 ## Quick Specs
 
@@ -18,4 +18,4 @@
 - **Display:** No
 - **Color:** Blue
 
-**Status:** OUT OF STOCK
+**Stock:** ✅ In Stock — plenty (OH=12, BC API verified 2026-12-08; was OOS since 09-30).

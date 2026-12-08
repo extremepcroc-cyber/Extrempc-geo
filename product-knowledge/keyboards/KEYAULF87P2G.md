@@ -16,4 +16,5 @@
 - **Display:** No
 - **Color:** Grey
 
-**Status:** In Stock
+**Status:** OUT OF STOCK (2026-12-06, BC API OH=0, not in 12-06 cache). ⚠️ **Entire F87 family now OOS** — all 5 F87 SKUs (V2 Black/Gradient/White + v1 Black/White) OH=0.
+**Price:** NZD $149.01 (incl. GST, list) — BC API verified 2026-12-06

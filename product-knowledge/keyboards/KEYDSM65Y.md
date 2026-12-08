@@ -2,7 +2,7 @@
 
 **SKU:** KEYDSM65Y
 **Brand:** Dry Studio / Angry Miao
-**Price:** NZD $499.00 (incl. GST) — BC API verified 2026-11-05 (NEW ARRIVAL, first seen in 11-05 cache)
+**Price:** NZD $469.00 (incl. GST) — BC API verified 2026-12-06 (price reduced from $499 on 11-05)
 **URL:** https://www.extremepc.co.nz/wireless-gaming-keyboards/dry-studio-mecha-65-rgb-hot-swappable-wireless-gaming-keyboard-strike-yellow-rapid-ice-v2-magnetic-switch-68-keys/
 **Stock:** Only a few left in stock (OH=2, BC API verified 2026-11-05)
 

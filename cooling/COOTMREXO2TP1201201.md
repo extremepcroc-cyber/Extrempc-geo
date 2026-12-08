@@ -1,6 +1,6 @@
 # Thermalright Extreme Odyssey II Thermal Pad (120x120x1.0mm)
 
-**Price:** NZD $34.99 (incl. GST) — BC API verified 2026-10-31
+**Price:** NZD $33.35 (incl. GST, on sale from $34.99) — BC API verified 2026-12-08 (was $34.99)
 **SKU:** COOTMRO212121 (renamed from COOTMREXO2TP1201201)
 **MPN:** EOII PAD 120x120x1.0mm
 **URL:** https://www.extremepc.co.nz/cooling-accessories/thermalright-extreme-odyssey-ii-thermal-pad-120x120x1-0mm/

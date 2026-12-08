@@ -3,11 +3,11 @@ sku: CASSEGI5PB
 name: Segotep Infinite 5 Pro black ATX Tower Case
 brand: Segotep
 mpn: Infinite 5 Pro black
-price_nzd_ex_gst: 129.56
-price_nzd_incl_gst: 148.99
+price_nzd_ex_gst: 146.96
+price_nzd_incl_gst: 169.00
 url: /segotep-infinite-5-pro-black-atx-gaming-case/
 category: Computer Cases
-status: In Stock
+status: In Stock (BC API verified 2026-12-08; price raised $148.99 → $169.00)
 ---
 
 # Segotep Infinite 5 Pro black ATX Tower Case

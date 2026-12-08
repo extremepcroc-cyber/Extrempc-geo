@@ -4,8 +4,8 @@
 **SKU:** GPUASRB570C
 **Brand:** ASRock
 **URL:** https://www.extremepc.co.nz/intel-arc/asrock-intel-arc-b570-challenger-10gb-oc-gddr6-graphics-card-2-slot-1x-8-pin-power-minimum-600w-psu/
-**Stock:** Only a few left in stock (OH=2, BC API verified 2026-12-05; was OH=12 on 11-14)
-**Status:** NEW ARRIVAL 2026-11-05 (first seen in 11-05 cache)
+**Stock:** ⛔ **OUT OF STOCK** (OH=0, BC API verified 2026-12-07; was OH=2 on 12-05, OH=12 on 11-14). Do NOT quote as available. **Entire Intel Arc line now OOS** — B580 Challenger + Steel Legend also OH=0.
+**Status:** NEW ARRIVAL 2026-11-05 (first seen in 11-05 cache) → SOLD OUT 2026-12-07
 
 ## Quick Specs
 - GPU: Intel Arc B570 (Battlemage)

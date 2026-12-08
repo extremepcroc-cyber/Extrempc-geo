@@ -1,10 +1,10 @@
 # Thermalright TR-KG850W 850W ATX3.1 80 Plus Gold Fully Modular Power Supply White
 
-**Price:** $179.00 inc GST
+**Price:** $179.00 inc GST (BC API verified 2026-12-09)
 **SKU:** PSUTMRKG850W
 **MPN:** TR-KG850W
 **URL:** https://www.extremepc.co.nz/thermalright-tr-kg850w-850w-atx3-1-80-plus-gold-fully-modular-power-supply-white/
-**Status:** OUT OF STOCK — last checked 2026-07-27
+**Status:** ✅ **IN STOCK — RESTOCKED 2026-12-08** (OH=10, BC API verified). Full TR-KG line back in stock (650W/750W/850W black + white).
 
 ## Quick Specs
 - **Wattage**: 850W continuous output
@@ -58,11 +58,11 @@
 
 ## Comparison
 
-- **vs Segotep GM850W Black (PSUSEGGM850W1B, same spec at lower NZD in black, 68 units)** — GM850W is On Sale at lower NZD with 68 retail units — objectively better value if black suits your build. TR-KG850W White is the choice only when white colourway is required. The premium over GM850W is purely aesthetic.
+- **vs Segotep GM850W Black (PSUSEGGM850W1B, same spec at lower NZD in black)** — GM850W Black is **OH=25 ($169.00)** as of 2026-12-08 — objectively better value if black suits your build. TR-KG850W White is the choice only when white colourway is required. The premium over GM850W is purely aesthetic.
 
-- **vs Thermalright TR-KG650W White (PSUTMRKG650W, 200W less at lower NZD)** — KG650W for RTX 4070 / RTX 5070 white builds. KG850W when GPU TDP requires 850W (RTX 4070 Ti Super, RTX 4080, RTX 5080). ⚠️ Status 2026-11-04: the white KG650W went **OOS 2026-11-04**; for a white 650W the in-stock option is **Segotep GM650W White (PSUSEGGM650WW, OH=10)**.
+- **vs Thermalright TR-KG650W White (PSUTMRKG650W, 200W less at lower NZD)** — KG650W for RTX 4070 / RTX 5070 white builds. KG850W when GPU TDP requires 850W (RTX 4070 Ti Super, RTX 4080, RTX 5080). ⚠️ Status 2026-12-08: the white KG650W is **still OOS** (not in 12-08 cache); for a white 650W the in-stock option is **Segotep GM650W White (PSUSEGGM650WW, $148.99, OH=8)**.
 
-- **vs Thermalright TR-KG750W White (OOS currently)** — KG750W white is currently out of stock. KG850W is the available white PSU option at 850W.
+- **vs Thermalright TR-KG750W White (PSUTMRKG750W)** — ✅ **now IN STOCK, restocked 2026-12-08 ($155.25, OH=30)** — the 750W white is back, so for white builds needing 750W, TR-KG750W White is the in-stock option; TR-KG850W White for 850W.
 
 ## FAQ
 

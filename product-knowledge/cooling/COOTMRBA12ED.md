@@ -1,6 +1,6 @@
 # Thermalright Burst Assassin 120 EVO Dark CPU Air Cooler
 
-**Price:** NZD $63.25 (incl. GST)
+**Price:** NZD $74.75 (incl. GST, on sale 2026-12-09 from $89.00 — Christmas Sale, BC API verified)
 **SKU:** COOTMRBA12ED
 **Stock:** Plenty in stock (verified 2026-08-31, OH>0)
 

@@ -1,6 +1,6 @@
 # DAREU AE6 Pro 8K Wireless Tri-mode Gaming Mouse with Charging Dock Magenta AE6 PRO Magenta
 
-**Price:** $169 inc GST
+**Price:** $159 inc GST (BC API verified 2026-12-08; was $169)
 **SKU:** MOSDARAE6PM
 **MPN:** AE6 PRO Magenta
 **URL:** https://www.extremepc.co.nz/wireless-gaming-mice/dareu-ae6-pro-8k-wireless-tri-mode-gaming-mouse-with-charging-dock-magenta-ae6-pro-magenta/

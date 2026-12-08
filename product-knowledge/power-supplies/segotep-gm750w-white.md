@@ -3,7 +3,7 @@
 **SKU:** PSUSEGGM750W3W
 **Brand:** Segotep
 **Price:** NZD $168.99 (incl. GST)
-**Status:** ❌ OUT OF STOCK (OH=0, BC API verified 2026-11-11; was OH=1 on 11-10). Do NOT recommend. In-stock 750W alternatives: **PSUTMRKG750** Thermalright TR-KG750 ($138.99, plenty) / **PSUASRSL750G** ASRock SL-750G ($209, few) / **PSUGIGUD75V2** Gigabyte UD750GM PG5 V2 ($189, few). White-PSU note: only white PSU in stock is Segotep GM650W White **PSUSEGGM650WW** ($148.99, few).
+**Status:** ❌ OUT OF STOCK (OH=0, BC API verified 2026-11-11; was OH=1 on 11-10; still absent from 12-08 cache). Do NOT recommend. In-stock 750W alternatives: **PSUTMRKG750** Thermalright TR-KG750 ($138.00 sale, OH=79) / **PSUTMRKG750W** Thermalright TR-KG750W White ($155.25, OH=30, restocked 12-08). White-PSU note: Thermalright TR-KG650W/750W/850W white all restocked 2026-12-08.
 
 ## Quick Specs
 

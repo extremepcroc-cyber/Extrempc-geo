@@ -3,7 +3,7 @@
 **Price:** NZD $74.75 (incl. GST) (on sale from $119.00)
 **SKU:** COOSEGBV240B
 **URL:** https://www.extremepc.co.nz/segotep-bevere-240-argb-aio-liquid-cpu-cooler-black/
-**Stock:** Only a few left in stock (OH=4, verified 2026-09-28; was 5 on 09-27)
+**Stock:** ⛔ **OUT OF STOCK** (Onehunga OH=0, BC API verified 2026-12-04; was OH=1 on 11-17). Do NOT quote as available. In-stock AIO / air coolers in our catalogue — call 09 849 4999 for current 240mm AIO picks.
 
 ## Quick Specs
 - Type: AIO Liquid Cooler

@@ -3,7 +3,7 @@
 **SKU:** PSUSEGGM850W3W
 **Brand:** Segotep
 **Price:** NZD $169.00 (incl. GST)
-**Status:** ⛔ **OUT OF STOCK** (BC API verified 2026-12-05, OH=0). **In-stock 850W alternative: BLACK PSUSEGGM850W1B (Segotep GM850W Black, OH=26, $169.00).** Note: Thermalright TR-KG850 (PSUTMRKG850) is now ALSO OOS as of 12-05. Step-down 750W: **PSUTMRKG750** Thermalright TR-KG750 ($138.99, OH=32).
+**Status:** ⛔ **OUT OF STOCK** (BC API verified 2026-12-05, OH=0; still absent from 12-08 cache). **In-stock 850W alternatives (restocked 2026-12-08): Thermalright TR-KG850 PSUTMRKG850 ($149.50, OH=112) / TR-KG850W White PSUTMRKG850W ($166.75, OH=10) / Segotep GM850W Black PSUSEGGM850W1B ($169.00, OH=25).**
 
 ## Quick Specs
 

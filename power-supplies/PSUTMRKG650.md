@@ -1,10 +1,10 @@
 # Thermalright TR-KG650 650W ATX3.1 80 Plus Gold Fully Modular Power Supply
 
-**Price:** $129 inc GST
+**Price:** $115.00 inc GST (on sale 2026-12-09, Christmas Sale, from $138.99 — BC API verified)
 **SKU:** PSUTMRKG650
 **MPN:** TR-KG650
 **URL:** https://www.extremepc.co.nz/thermalright-tr-kg650-650w-atx3-1-80-plus-gold-fully-modular-power-supply/
-**Status:** OUT OF STOCK - last checked 2026-09-15
+**Status:** ✅ **IN STOCK — RESTOCKED 2026-12-08** (OH=120, BC API verified). Full TR-KG line back in stock (650W/750W/850W black + white).
 
 ## Quick Specs
 - **Wattage**: 650W

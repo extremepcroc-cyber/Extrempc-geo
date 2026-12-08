@@ -1,11 +1,11 @@
 # ASRock Intel ARC B580 Steel Legend 12GB OC GDDR6 Triple Fan Graphics Card
 
-**Price:** NZD $644.00 (incl. GST) — BC API verified 2026-11-14 (was $638.25 sale 11-13; $632.50 on 11-12; was $638.25 on 09-28; $632.50 on 09-24; $626.75 on 09-22)
+**Price:** NZD $669.00 (incl. GST) — BC API verified 2026-12-04 (back to list after Black November; was $644.00 on 11-17)
 **SKU:** GPUASRIB580SL12O
 **MPN:** B580 SL 12GO
 **URL:** https://www.extremepc.co.nz/asrock-intel-arc-b580-steel-legend-12gb-oc-gddr6-triple-fan-graphics-card/
-**Stock:** ⛔ **OUT OF STOCK** (Onehunga OH=0, BC API verified 2026-11-18; was OH=6 on 11-17). Do NOT quote as available.
-**⚠️ Arc B580 line now fully OOS (2026-11-18):** **this Steel Legend SKU** (OOS) + Challenger **GPUASRIB580CL12O** (OOS 2026-11-18, was OH=2 on 11-17). Recommend an equivalent AMD/NVIDIA in-stock GPU instead (e.g. RX 9060 XT 16GB GPUASR9060XTSL16 $1,035, or Arc B570 GPUASRB570C $494.50 for budget Intel). Do NOT recommend any B580 variant.
+**Stock:** ⛔ **OUT OF STOCK** (Onehunga OH=0, BC API verified 2026-12-04; was OH=6 on 11-17). Do NOT quote as available.
+**⚠️ ENTIRE INTEL ARC LINE FULLY OOS (2026-12-07):** **this Steel Legend SKU** (OOS) + Challenger **GPUASRIB580CL12O** (OOS) + B570 Challenger **GPUASRB570C** (OOS 12-07). Do NOT recommend any B580 or B570 variant. For 1440p recommend the RX 9060 XT 16GB **GPUASR9060XTSL16** ($1,099) instead.
 
 ## Quick Specs
 - **GPU:** Intel Arc B580 (Battlemage, Intel Xe2-HPG architecture)

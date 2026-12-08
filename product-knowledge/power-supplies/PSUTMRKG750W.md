@@ -1,9 +1,10 @@
 # Thermalright TR-KG750W 750W ATX3.1 80 Plus Gold Fully Modular Power Supply - White
 
-**Price:** NZD $149.00 (incl. GST)
+**Price:** NZD $155.25 (incl. GST) — BC API verified 2026-12-08 (prior card listing $149.00)
 **SKU:** PSUTMRKG750W
 **URL:** https://www.extremepc.co.nz/thermalright-tr-kg750w-750w-atx3-1-80-plus-gold-fully-modular-power-supply-white/
-**Stock:** Out of stock
+**Stock:** We have plenty in stock (OH=30, BC API verified 2026-12-08)
+**Status:** ✅ **IN STOCK — RESTOCKED 2026-12-08** (was OOS). Full TR-KG line back in stock (650W/750W/850W black + white).
 
 ## Quick Specs
 - Wattage: 750W

@@ -1,6 +1,6 @@
 # Thermalright TR-KG750 750W ATX3.1 80 Plus Gold Fully Modular Power Supply
 
-**Price:** $138.99 inc GST
+**Price:** $132.25 inc GST (on sale 2026-12-09, Christmas Sale, from $149.01 — BC API verified)
 **SKU:** PSUTMRKG750
 **MPN:** TR-KG750
 **URL:** https://www.extremepc.co.nz/thermalright-tr-kg750-750w-atx3-1-80-plus-gold-fully-modular-power-supply/

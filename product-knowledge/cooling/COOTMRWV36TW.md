@@ -1,6 +1,6 @@
 # Thermalright Wonder Vision 360 Turbo ARGB White AIO Liquid CPU Cooler
 
-**Price:** NZD $419.00 (incl. GST)
+**Price:** NZD $442.75 (incl. GST, on sale 2026-12-09 from $459.00 — Christmas Sale, BC API verified)
 **SKU:** COOTMRWV36TW
 **Stock:** Only a few left in stock (verified 2026-08-31, OH>0)
 

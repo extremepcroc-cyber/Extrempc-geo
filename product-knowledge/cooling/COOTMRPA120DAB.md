@@ -1,6 +1,6 @@
 # Thermalright Peerless Assassin 120 Digital ARGB Black CPU Air Cooler
 
-**Price:** NZD $99.00 (incl. GST)
+**Price:** NZD $126.50 (incl. GST, on sale 2026-12-09 from $159.00 — Christmas Sale, BC API verified)
 **SKU:** COOTMRPA120DAB
 **Stock:** Only a few left in stock (verified 2026-08-31, OH>0)
 

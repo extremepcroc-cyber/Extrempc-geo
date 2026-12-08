@@ -2,7 +2,8 @@
 
 **Price:** NZD $74.75 (incl. GST)
 **SKU:** COOTMRSI100WA
-**Stock:** Only a few left in stock (OH=4, BC API verified 2026-11-06; was OH=9 on 11-05). ⚠️ Black sibling COOTMRSI100B went OOS 2026-11-06 — this White is the in-stock TR-SI-100.
+**Stock:** ⛔ **OUT OF STOCK** (Onehunga OH=0, BC API verified 2026-12-04; was OH=2 on 11-17). Do NOT quote as available.
+**⚠️ In-stock Thermalright air coolers (BC verified 2026-12-04):** PA120 non-SE **COOTMRPA120B** ($92.00, OH=15 plenty) — recommend this instead. Phantom Spirit / Assassin Spirit line in our catalogue — call 09 849 4999 for current picks.
 
 ## Quick Specs
 - Type: Air Cooler

@@ -19,6 +19,188 @@
 
 历史段落保留原样（当时写下的观测记录），但**以本声明为准**。
 
+## KB Backfill — Cron Run (2026-12-09)
+✔️ 已完成（2026-12-09）：EVA 知识补全 cron 运行（**Phase 2 — 库存/价格 diff + BC 实时核验 + 售罄/回库联动同步 + 兄弟款交叉引用修正 + 价格刷新**）。基准 **2026-12-08 → 2026-12-09** EVAcache（latest.txt → **2026-12-09**，products.json / by-sku.json 齐备，**构建正常**）。1539 → **1579** 品，**+40 净增 = 46 回库/新增 / 6 售罄/下架**，在架品价格变动 **69**，on_sale **40 → 844**。所有变动 SKU 均经 **BC API 实时核验**（query-product.py：price + OH + is_visible），以 BC 返回值为准。
+
+**🎄 本期核心事件 — Christmas Sale 全店上线（on_sale 40→844）+ Thermalright 1200W+ 电源 & AIO 大批回库:**
+- **Christmas Sale 全店上线**：on_sale 由 40 暴涨至 **844**（约 54% 目录在促）。这是**全店促销**，非单 SKU 变动 → 按既有约定，全店 sale 价**不逐卡重写**（1,400+ 卡），改由 EVA 实时从 BC 页面 / EVAcache 取价；本 run 仅对**实际回库/售罄/价差 SKU** 做卡片状态与价格行刷新。
+- **Thermalright 1200W+ 电源线回库**（圣诞主力，均 OH≈20 plenty）：
+  - **PSUTMRKG1000** TR-KG1000 1000W（**$207.00** from $249）/ **PSUTMRKG1200** TR-KG1200 1200W（**$270.25** from $299）— `power-supplies/` 新建/刷新卡，IN STOCK。
+  - **PSUTMRSP750W** TR-SP750W 750W 白金（**$189.75** from $215）/ **PSUTMRSP1000** TR-SP1000（**$218.50**）/ **PSUTMRTG1200** TR-TG1200 1200W（**$218.50** from $269）/ **PSUTMRTG1350W**（**$414.00**）/ **PSUTMRTG1650W**（**$460.00**）。
+  - **PSUTHEAT1650** TR-AT1650 1650W 钛金（**$667.00** from $699，OH=10）— 由 **OOS 翻转为 IN STOCK**（`product-knowledge/power-supplies/PSUTHEAT1650.md` + `power-supplies/PSUTHEAT1650.md` 占位卡同步改 IN STOCK）。
+- **Thermalright AIO 回库**（圣诞）：
+  - **COOTMRPV36AW** Peerless Vision 360 白（**$201.25** from $218.99，OH=12）— 由 **OOS 翻转为 IN STOCK**（`cooling/COOTMRPV36AW.md` 状态 + schema availability 均改 InStock）；兄弟 **COOTMRPV36AB** 黑卡同步改注「白款也已回库」。
+  - **COOSEGIM360B** Segotep IceMoon 360 黑（**$97.75** from $159，OH=1 last unit）— 由 **OOS 翻转为 IN STOCK（只剩 1 件）**（`product-knowledge/cooling/COOSEGIM360B.md`）。
+  - **COOTMRGV360W / HV360W / HV36UB / HV36UW / PS120SEA / PV24AB / PV24AW / AE36B6 / AX12BA / AXP120WA / V95515 / L17BG / L17BV2** 等 TR AIO 全线回库（OH 12–100，均 sale 价）。
+  - **COOTMRLV36UW** Levita Vision 360 白：OH 5→**1（last unit）**，卡改注「只剩 1 件」；**COOTMRRV36TB** Rainbow Vision 360 黑：OH 5→**3**，卡改注「只剩 3 件」。
+  - **GPUPALI356T** Palit Infinity 3 RTX 5060 Ti 16GB：OH 1→**21（回库）**，卡改「plenty」。
+- **键鼠回库**：**KEYGSMK1PCPL** GravaStar Mercury K1 Pro（**$399**，OH=2）OOS→IN STOCK；**KEYAULH68HBM** AULA HERO 68（$119，OH=10）；**MOSAULSC620B** AULA SC620（$58.99，OH=30）；**KEYMCHJ75WTK** MCHOSE Jet 75（$189，OH=1）；**MOSG102WH** Logitech G102 白（$45，OH=3）与 **MOSG304WH** G304 白（$89，OH=5）OOS→IN STOCK（`gaming-mice/`）；**MOSLOGLIFTW** Logitech Lift（$138，OH=3）；**MOSLAMAMSS / MOSLAMAOGV2SS** Lamzu Atlantis（$58.99，OH=2）。
+- **电源回库**：**PSUGIG650SSI** Gigabyte P650SS ICE 白（**$109**，OH=5）OOS→IN STOCK（`product-knowledge/power-supplies/PSUGIG650SSI.md`）；**PSUTMRKG850** 根占位卡由 **TOMBSTONE 改 IN STOCK**（`power-supplies/PSUTMRKG850.md`，OH=112）。
+- **整机/工作站**：**WKS51119**（$2,499 from $2,599）/ **WKS51379**（$3,799 from $4,599）/ **XPC13849**（$3,799 from $4,399）新增（按约定整机/工作站**不建卡**，仅记录）。
+- **📉 售罄 / 下架（6 品，多 last-unit）：**
+  - **GPUASU5070TP16** ASUS 5070 Ti PRIME（OH 1→0，**最后一件售罄**）— 卡翻转为 **OUT OF STOCK**，并改注在库兄弟：**GPUASUTG5070TKW** TUF（OH=4，首选）/ **GPUASU5070TPO16** PRIME OC（OH=1）/ **GPUGIG5070TWFOC16** WINDFORCE OC SFF（OH=2）（均 $2,999）。同步清理 **GPUCOL57TB16 / GPUGIG5070TEO16 / GPUGIG57TW2O / GPUMSI5070TV316O** 4 张兄弟卡中「TP16 在库」的过期引用。
+  - **KEYELGSDMK2W** Elgato（OH=1）/ **MOSDELMS116W**（OH=1）售罄；**WKS51159**（OH=10）下架；**GPCi712732G1TRTX5060TI16W11P / …W11PP**（2 条，5060 Ti 16G 整机）下架。
+- **价格刷新**：69 个在架品 price 变动 + 46 个新增 SKU 的 sale/list 价均按 BC 返回值写入对应卡 Price 行（`**Price:** NZD $X (incl. GST, on sale 2026-12-09 from $Y — Christmas Sale, BC API verified)` 格式）。
+
+**⏳ 遗留 / 待办（12-09）:**
+- [ ] **全店 Christmas Sale**：844 品在促，卡上未逐一写 sale 价（按约定走 BC 实时价）。若 EVA 需「推荐」话术，优先引用本 run 已刷新价的 TR 1200W+ 电源、TR AIO、GravaStar/AULA 键鼠这几条主线。
+- [ ] **last-unit 监控**：COOSEGIM360B（OH=1）、COOTMRLV36UW（OH=1）、KEYMCHJ75WTK（OH=1）、MOSLAMAMSS/OGV2SS（OH=2）、KEYGSMK1PCPL（OH=2）— 下次 run 重点盯是否售罄。
+- [ ] **新增 TR AIO/PSU 卡**：GV360W / HV360W / HV36UB / HV36UW / PS120SEA / PV24AB / PV24AW / AE36B6 / AX12BA / AXP120WA / V95515 等回库品，若尚无独立卡，后续可按需建卡（本 run 仅刷新已有卡 + 关键状态）。
+
+## KB Backfill — Cron Run (2026-12-08)
+✔️ 已完成（2026-12-08）：EVA 知识补全 cron 运行（**Phase 2 — 库存/价格 diff + BC 实时核验 + 售罄/回库联动同步 + 兄弟款交叉引用修正**）。基准 **2026-12-07 → 2026-12-08** EVAcache（latest.txt → **2026-12-08**，products.json / by-sku.json 齐备，**构建正常**）。1533 → **1539** 品，**+6 净增 = 14 回库/新增 / 8 售罄/下架**。所有变动 SKU 均经 **BC API 实时核验**（query-product.py：price + OH + is_visible），以 BC 返回值为准。
+
+**🔥 本期核心事件 — Thermalright TR-KG 电源整线回库（黑+白，650/750/850W 全齐）:**
+- 12-05 起 TR-KG750 / TR-KG850 等曾整线 OOS（当时 Segotep GM 白卡还标「TR-KG850 也 OOS」）。**12-08 TR-KG 整线 4 SKU 全部回库且库存充足**，EVA 对外恢复可推：
+  - **PSUTMRKG650** TR-KG650 650W 黑（**$126.50**，OH=120 plenty）— `power-supplies/PSUTMRKG650.md` + `product-knowledge/power-supplies/PSUTMRKG650.md` 从 **OOS 翻转为 IN STOCK（plenty）** + 价格刷新。
+  - **PSUTMRKG750W** TR-KG750W 750W 白（**$155.25**，OH=30 plenty）— `product-knowledge/power-supplies/PSUTMRKG750W.md` 从 **OOS 翻转为 IN STOCK**。
+  - **PSUTMRKG850** TR-KG850 850W 黑（**$149.50**，OH=112 plenty）— `product-knowledge/power-supplies/PSUTMRKG850.md` 从 **OOS 翻转为 IN STOCK** + 清除「12-05 也 OOS」残留断言。
+  - **PSUTMRKG850W** TR-KG850W 850W 白（**$166.75**，OH=10 few）— `power-supplies/PSUTMRKG850W.md` + `product-knowledge/power-supplies/PSUTMRKG850W.md` 从 **OOS 翻转为 IN STOCK**。
+- **🔗 交叉引用联动修正（关键）:** `product-knowledge/power-supplies/segotep-gm850w-white.md`（原「TR-KG850 也 OOS」）+ `segotep-gm750w-white.md`（原 750W 备选仅 TR-KG750 $138.99 / ASRock / Gigabyte）全部改写为「TR-KG 黑/白 650/750/850W 整线在库」，EVA 推 750W/850W 白电源时不再误指缺货款。
+
+**📈 回库/新增（14 个，BC 实测 OH>0 / in stock）:**
+- **Thermalright 散热器 8 SKU 整线回库（AIO + 风冷）:**
+  - **COOTMRFWP360B / COOTMRFWP360W** Frozen Warframe Pro 360 ARGB 黑/白（**$189**，OH=20 / 12）— `cooling/COOTMRFWP360B.md` + `cooling/COOTMRFWP360W.md` + `product-knowledge/cooling/COOTMRFWP360B.md` 从 **OOS 翻转为 IN STOCK**。
+  - **COOTMRGV360B** Grand Vision 360 ARGB（**$299**，OH=16）— 新增到货（无既有卡，按约定仅记录）。
+  - **COOTMRHV360B** Hyper Vision 360 ARGB（**$249**，OH=16）— 新增到货（无既有卡，仅记录）。
+  - **COOTMRPA120SE / COOTMRPA120SEA** Peerless Assassin 120 SE 黑/ARGB（**$78.99 / $89**，OH=64 / 120）— `product-knowledge/cooling/thermalright-pa120-se.md` + `thermalright-pa120-se-argb.md` 从 **OOS 翻转为 IN STOCK（plenty）**。
+  - **COOTMRPS120SEB / COOTMRPS120SEA** Phantom Spirit 120 SE 黑/ARGB（**$99 / $80.50 sale from $99**，OH=24 / 120）— `cooling/COOTMRPS120SEB.md` + `cooling/COOTMRPS120SEA.md` + `product-knowledge/cooling/thermalright-ps120-se-argb.md` 从 **OOS 翻转为 IN STOCK（plenty）**。
+  - **COOTMRPV36AB** Peerless Vision 360 ARGB 黑（**$179**，OH=32）— `cooling/COOTMRPV36AB.md` + `product-knowledge/cooling/COOTMRPV36AB.md` 从 **OOS 翻转为 IN STOCK**。**⚠️ 白兄弟款 COOTMRPV36AW 仍 OOS（未回库）**，卡内已注明勿混推。
+- **AULA F108 PRO 2 色回库 + 降价 sale:** **KEYAULF108PBC / KEYAULF108PG** 蓝/灰 CL（**$129 sale from $149.01**，OH=12 / 17）— `gaming-keyboards/KEYAULF108PBC.md` + `product-knowledge/keyboards/KEYAULF108PBC.md` + `KEYAULF108PG.md` 从 **OOS 翻转为 IN STOCK** + 价格刷新 $149.01→$129 sale。
+- **整机 2 台（按约定不进 KB，仅记录）:** **GPCi712732G1TRTX5060TI16W11P / ...11PP**（Ultra 7 270K Plus + RTX 5060 Ti 16GB 游戏本/整机，**$3,799**，OH=2 / 10）— 整机不建卡。
+
+**📉 新售罄（8 个，全部 BC 实测从缓存消失 / OH=0，EVA 对外一律「目前没有」+ 兄弟款）:**
+- **CPUAMD7500FOEM** AMD Ryzen 5 7500F 6 核 AM5（**$264.50**，OH 6→**0**）— `cpu-processors/CPUAMD7500FOEM.md` 标 **OUT OF STOCK**。**在售替代：CPUAMD9500FOEM 9500F（$333.50 OH=13）/ CPUAMD9600XOEM 9600X（$379.50 OH=18）/ CPUAMD7600XOEM 7600X（$368 OH=2）**。
+- **CPUAMDR9950XOEM** AMD Ryzen 9 9950X 16 核 AM5（**$1,138.99**，OH 1→**0**）— `cpu-processors/CPUAMDR99950XOEM.md` 标 **OUT OF STOCK**（12-07 刚回库 1 只即售罄）。在售替代：CPUAMD9500FOEM / 9600X。
+- **HDPGSSIRPLU** GravaStar Sirius Plus ANC 真无线耳机（**$119**，OH 1→**0**）— 无独立 KB 卡，仅记录。
+- **KEYLEOH75PBP** LEOBOG Hi75c PRO 黑粉（**$109**，OH 1→**0**）— `gaming-keyboards/KEYLEOH75PBP.md` + `product-knowledge/keyboards/KEYLEOH75PBP.md` 标 **OUT OF STOCK**。**在售替代：KEYLEOH75PV Hi75c PRO 绿（$92 sale from $109 OH=6）/ KEYLEOH75WO Hi75c 有线（$80.50 sale from $99 OH=9）**。
+- **MICRAZSV3MNQ** Razer Seiren V3 Mini 石英（**$69**，OH 1→**0**）— `microphones/MICRAZSV3MNQ.md` 标 **OUT OF STOCK**。**在售兄弟款：Seiren V3 Mini 黑 MICRAZSV3MNB（$69 OH=5）/ 白 MICRAZSV3MNWH（$69 OH=1）**。
+- **MOSMCHA72UPR** MCHOSE A7 V2 Ultra+ 玫瑰红（**$129**，OH 1→**0**）— `gaming-mice/MOSMCHA72UPR.md` 标 **OUT OF STOCK**。**⚠️ 整线联动：A7 V2 Ultra 黑 MOSMCHA72UPB / 粉 MOSMCHA72UPP 现全 OOS（A7 系在库=0）**，`MOSMCHA72UPB.md` + `MOSMCHA72UPP.md` 同步标 OOS。在售 MCHOSE 鼠：G3 V2 MOSMCHG3V2BK（$55 OH=21）/ Ace 68 系 / K99 系键盘。
+- **WEBLOGB90B** Logitech Brio 90 1080p 网络摄像头 黑（**$66.70**，OH 2→**0**）— `webcams/WEBLOGB90B.md` 标 **OUT OF STOCK**。
+- **WKS51119** 工作站 Intel Ultra 5 225F 10 核（**$2,499**，OH 10→**0**）— 整机/工作站，按约定不进 KB，仅记录。
+
+**💰 价格变动（32 项缓存 diff；其中 22 项有 KB 卡已同步，其余 10 项为整机 XPC*/PKG*/GPC*，按约定不进 KB，仅记录）:**
+- **🔻 PSU 2 项:** **PSUTMRKG750** TR-KG750 750W 黑（$138.99→**$138 sale** from $149.01，OH=79）/ **PSUTMRTB550B** TR-TB550B 550W（$86.25→回 list **$89 sale 结束**，OH=2 few）— 2 卡价行刷新。
+- **🔻 散热/机箱 2 项:** **COOTMRO212121** Thermalright Extreme Odyssey II 导热垫 120×120（$34.99→**$33.35 sale** from $34.99，OH=72）/ **CASSEGI5PB** Segotep Infinite 5 Pro 黑机箱（$148.99→**$169↑ list 上调**，OH=15）— 2 卡价行刷新。
+- **🔻 DAREU / Darmoshark 键盘 8 项（集体 list 降价）:** **KEYADR106PBK / KEYADR106PBU** EK106 PRO 黑/蓝（$169→**$149.01**）/ **KEYDAREK60HB / KEYDAREK60HW** EK60 HE 黑/白（$149→**$139**）/ **KEYDAREK75W** EK75 白（$129→**$119**）/ **KEYDARF75BG / KEYDARF75WB / KEYDARF75WS** Flex 75 黑灰/白黑/白影（$169→**$159**）/ **KEYDARU75BM** Ultra 75 黑（$699→**$599**）— 9 KB 卡价行刷新。**KEYDARSK88PW** Darmoshark SK88 Pro 白（$109→**$129↑ list 上调**，OH=1 few）价行刷新。
+- **🔻 DAREU 鼠标 5 项（集体 list 降价）:** **MOSDAR980PMB / MOSDAR980PMW** A980 PRO MAX 黑/白（$169→**$159**）/ **MOSDARAE6PB / MOSDARAE6PM / MOSDARAE6PW** AE6 PRO 黑/品红/白（$169→**$159**）— 5 KB 卡价行刷新。
+- **🔻 鼠标 1 项:** **MOSLOGPX2CP** Logitech Pro X Superlight 2c 粉（$230→**$218.50 sale** from $299，OH=2 few）— `gaming-mice/MOSLOGPX2CP.md` 价行 + stock 刷新（黑 MOSLOGPX2CB 仍 OOS）。
+- **🔻 整机 10 项（XPC*/PKG*/GPC*，按约定不进 KB）:** XPC11629 / XPC11649 / XPC1181 / XPC11959 / XPC12859 / XPC3111 / PKG145 / PKG223 / PKG536 / PKG678 — 整机价格随促销节奏每日波动，EVA 推整机一律以当日 BC 页面为准。
+
+**🔗 兄弟款/交叉引用联动修正（防 EVA 推到缺货款）— 本次核心动作:**
+- **TR-KG 整线回库**：Segotep GM850W/GM750W 白 2 卡内「TR-KG850 也 OOS / 仅 TR-KG750 在库」残留指引全部改写为「TR-KG 黑/白 650/750/850W 整线在库 + 具体 SKU/价/库存」。
+- **MCHOSE A7 V2 Ultra 整线 OOS**：玫瑰红自卡 + 黑/粉 2 兄弟卡对齐 OOS，指向 MCHOSE G3 V2 / Ace 68 在售款。
+- **Seiren V3 Mini 石英 OOS**：指向在售黑/白兄弟款。
+- **LEOBOG Hi75c 黑粉 OOS**：指向在售绿/有线款。
+- **7500F / 9950X OOS**：指向在售 9500F / 9600X / 7600X。
+- **AULA F108 蓝/灰回库**：两卡对齐 IN STOCK + $129 sale。
+
+**🚧 待店主（本期新增）:**
+1. **🆕 MCHOSE A7 V2 Ultra 整线（黑/粉/玫瑰红）现全 OOS** —— 请确认补货计划。EVA 已按整线售罄对外，MCHOSE 鼠改推 G3 V2 / Ace 68 在售款。
+2. **🆕 AMD 7500F（$264.50）+ 9950X（$1,138.99）双双售罄** —— 9950X 12-07 刚回库 1 只即售罄，请确认补货；EVA 改推 9500F / 9600X / 7600X。
+3. **🆕 Razer Seiren V3 Mini 石英售罄** —— 黑/白兄弟款在库（$69），请确认石英色补货。
+4. **🆕 LEOBOG Hi75c 黑粉售罄** —— 绿/有线款在库，请确认补货。
+5. **🆕 Logitech Brio 90 网络摄像头售罄** —— 请确认补货。
+6. **🆕 Thermalright Peerless Vision 360 白（COOTMRPV36AW）仍 OOS**（黑 COOTMRPV36AB 已回库）—— 请确认白色补货；EVA 已注明勿混推黑白。
+7. **🔥 冻结兼容缺口仍卡在官方页不可达（连续 ~33 天）** —— 8 机箱 + 2 主板 + 1 散热 + 6 电源尺寸/TDP。如店主手头有官方规格表（PDF/表格），直接给我即可一次补全；否则维持冻结不猜。
+8. **🔥 git working tree 累积未提交** —— 自 12-03 店主 commit（`52a8b59`）起又累积本期 **~30 处 KB 卡改动**，建议店主择机 commit。
+
+**本次实际产出:** **~30 个 KB 文件修改**（TR-KG 电源 4 SKU 回库翻转 6 卡 + Segotep GM 白 2 卡交叉引用改写 + Thermalright 散热器 8 SKU 回库翻转 ~10 卡 + AULA F108 蓝/灰 2 色回库翻转 4 卡 + 6 品标 OOS：7500F / 9950X / Hi75c 黑粉 / Seiren 石英 / Brio 90 / MCHOSE A7 玫瑰红 + 3 整线联动卡：A7 黑 / A7 粉 + 22 卡价格刷新：PSU 2 / 散热 1 / 机箱 1 / DAREU·Darmoshark 键盘 9 / DAREU 鼠标 5 / Logitech Pro X 1）；0 新建（GV360B / HV360B 散热器 + 2 整机 + WKS51119 按约定不建卡）；0 删除；0 兼容性数值补值（官方页仍不可达）。
+**知识库产品文件总数: 931（沿用 12-06 口径，本次 0 新建 / 0 删除）。**
+
+---
+## KB Backfill — Cron Run (2026-12-07)
+✔️ 已完成（2026-12-07）：EVA 知识补全 cron 运行（**Phase 2 — 库存/价格 diff + BC 实时核验 + 售罄/回库联动同步 + 兄弟款交叉引用修正**）。基准 **2026-12-06 → 2026-12-07** EVAcache（latest.txt → **2026-12-07**，products.json / by-sku.json 齐备，**构建正常**）。1542 → **1542** 品（净 0：6 售罄 / 2 回库）。所有变动 SKU 均经 **BC API 实时核验**（query-product.py：price + OH + is_visible），以 BC 返回值为准。
+
+**🔥 本期核心事件 — Intel Arc 整线售罄（B570 是最后一只，今天归零）:**
+- 此前 12-04 run 已标 **Arc B580 整线 OOS**（Challenger GPUASRIB580CL12O / Steel Legend GPUASRIB580SL12O），当时 B570 **GPUASRB570C** 还是「在库 Intel Arc 预算款」（$517.50，OH=2）。**12-07 B570 也归零（OH=0）** → **Intel Arc B570 + B580 全家族现全 OOS**。EVA 对外一律「目前没有」，Intel Arc 预算/中端推在售替代 **RX 9060 GPUASR9060C8 / RX 9060 XT 16GB GPUASR9060XTSL16** 等。
+
+**📉 新售罄（6 个有 KB 卡的品从缓存消失，全部 BC 实测 OH=0 / out of stock）:**
+- **GPUASRB570C** ASRock Intel Arc B570 Challenger 10GB（$517.50，OH 2→**0**）— `product-knowledge/gpus/GPUASRB570C.md` + `video-cards/GPUASRB570C.md` 标 **OUT OF STOCK** + schema `InStock→OutOfStock`。**⚠️ 整线联动：Arc B570+B580 全 OOS**，B580 两卡（`GPUASRIB580CL12O` / `GPUASRIB580SL12O`）「在库 Intel Arc 预算款 B570」残留指引已清除，统一指向 RX 9060 / 9060 XT。
+- **GPUCOL56TB8** Colorful RTX 5060 Ti Battle AX DUO 8GB（$1,039，OH 5→**0**）— `product-knowledge/gpus/GPUCOL56TB8.md` + `video-cards/GPUCOL56TB8.md` 标 **OUT OF STOCK** + schema `InStock→OutOfStock` + 清除「15 units at Onehunga」残留断言。5060 Ti 8GB 在售替代 **GPUCOL56TD8 / GPUCOL56TUW8 / GPUCOL5060TUW8 / GPUMSI56T8V2 / GPUGIG5060TWFO8**（推前查实时库存）。
+- **MICHYPQC2UCF** HyperX QuadCast 2 Frost 麦克风（12-06 还 $202 OH=1，12-07 归零）— `microphones/MICHYPQC2UCF.md` 标 **OOS 再确认**。**⚠️ 整线联动：QuadCast 2 黑 MICHYPQC2UCB 也 OH=0 → QuadCast 2 整线 OOS**。`microphones/MICHYPQC2UCB.md` 同步标 OOS。在售替代 **Elgato Wave:3 MICELGW3USBB（$230 sale OH=2）/ Razer Seiren V3 Mini MICRAZSV3MNB（$69 sale OH=5）**。
+- **MONAOCCG42ZE** AOC C32G42ZE 32" 260Hz 曲面（12-06 在库，12-07 归零）— `monitors/MONAOCCG42ZE.md` + `product-knowledge/monitors/aoc-c32g42ze-32-fhd-260hz-curved.md` 标 **OUT OF STOCK**。在售曲面 AOC **MONAOCC27G4Z C27G4Z 27" 280Hz（$339 OH=1）**。
+- **MOSHYPPH2B** HyperX Pulsefire Haste 2 黑（$109，OH→**0**）— `gaming-mice/MOSHYPPH2B.md` + `product-knowledge/mice/hyperx-pulsefire-haste-2.md` 标 **OOS**。**⚠️ 整线联动：Haste 2 黑/白(MOSHYPPH2CWH,11-12 OOS)/Mini(MOSHYPPH2MNBK) 全 OOS**。`gaming-mice/MOSHYPPH2MNBK.md` + `product-knowledge/mice/MOSHYPPH2MNBK.md` 同步标 OOS。在售电竞鼠 **Razer Viper V3 HyperSpeed MOSRAZVV3HS（$97.75 sale OH=4）** 等。
+
+**📈 回库/新增（2 个，BC 实测 OH>0 / in stock）:**
+- **CASSEGI5PW** Segotep Infinite 5 Pro 白（$159，OH 0→**1**）— `product-knowledge/computer-cases/CASSEGI5PW.md` 从 **OOS 翻转为 IN STOCK — Only a few left (OH=1)**。黑兄弟款 **CASSEGI5PB（$159 OH=15 plenty）也在库**，两色均在售。
+- **CPUAMDR99950XOEM** AMD Ryzen 9 9950X 16 核 AM5 OEM（**$1,138.99**，OH 0→**1**）— `cpu-processors/CPUAMDR99950XOEM.md` 从 **OOS 翻转为 IN STOCK — Only a few left (OH=1)**，清除「6 units」残留断言。
+
+**💰 价格变动（11 项缓存 diff，全为整机 XPC*/PKG*，按约定不进 KB，仅记录）:**
+- PKG178 $4,299→$4,399 / PKG657 $3,599→$3,699 / XPC1132 $3,599→$3,699 / XPC1133 $4,099→$4,198.99 / XPC1144 $3,899→$3,999 / XPC1157 $3,699→$3,799 / XPC1185 $4,399→$4,499 / XPC1248 $3,999→$4,099 / XPC1256 $4,198.99→$4,279 / **XPC3315 $4,799→$4,599（↓唯一降价）** / XPC3515 $4,189→$4,249 — 整机价格随促销节奏每日波动，EVA 推整机一律以当日 BC 页面为准。
+
+**📉 库存跨档/刷新（2 个）:**
+- **COOTHEAE360BV3** Thermalright Aqua Elite 360 黑 AIO（OH 6→**5**，few 档内）— `cooling/COOTHEAE360BV3.md` + `product-knowledge/cooling/COOTHEAE360BV3.md` 刷新（few 档 + sale $109.25 from $129）。
+- **CPUAMD7500FOEM** AMD Ryzen 5 7500F（OH 4→**6**）— `cpu-processors/CPUAMD7500FOEM.md` 数值刷新（仍 plenty）。
+
+**🔗 兄弟款/交叉引用联动修正（防 EVA 推到缺货款）— 本次核心动作:**
+- **Intel Arc 整线 OOS**：B570 自卡 2 处 + B580 两卡残留「在库 B570」指引全部清除，统一指向 RX 9060 / 9060 XT 16GB。
+- **QuadCast 2 整线 OOS**：Frost + Black 两卡对齐 OOS，指向 Elgato Wave:3 / Razer Seiren V3 Mini。
+- **Haste 2 整线 OOS**：黑/白/Mini 3 SKU 4 卡对齐 OOS，指向 Razer Viper V3 HS 等在售电竞鼠。
+- **5060 Ti Battle AX OOS**：自卡 2 处标 OOS，指向 5 只在售 5060 Ti 8GB 兄弟款。
+- **AOC 曲面 32" OOS**：指向在售 C27G4Z 27"。
+
+**🚧 待店主（本期新增）:**
+1. **🔥 Intel Arc 整线（B570 + B580 全家族）现全 OOS** —— 请确认补货计划。EVA 已按整线售罄对外，Intel 系改用 RX 9060 / 9060 XT 等在售款。
+2. **🆕 Colorful RTX 5060 Ti Battle AX 8GB OOS（$1,039）** —— 请确认补货；EVA 改推其他 5 只 5060 Ti 8GB 在售款。
+3. **🆕 HyperX QuadCast 2 整线（Frost + Black）OOS** —— 请确认补货；EVA 改推 Elgato Wave:3 / Razer Seiren V3 Mini。
+4. **🆕 HyperX Haste 2 整线（黑/白/Mini）OOS** —— 请确认补货；EVA 改推 Razer Viper V3 HS 等。
+5. **🆕 AOC C32G42ZE 32" 260Hz 曲面 OOS** —— 请确认补货；EVA 改推 C27G4Z 27"。
+6. **🆕 CPUAMD7600XOEM 新到货建卡**（沿用 12-05）——是否要 EVA 主动推？如不需要可删卡。
+7. **🆕 MBASR890NW ASRock Z890 Nova 新到货**（沿用 12-05）——是否建卡供 EVA 推？
+8. **🔥 冻结兼容缺口仍卡在官方页不可达**（连续 ~32 天）——8 机箱 + 2 主板 + 1 散热 + 6 电源尺寸/TDP。如店主手头有官方规格表（PDF/表格），直接给我即可一次补全；否则维持冻结不猜。
+9. **🔥 git working tree 累积未提交** —— 自 12-03 店主 commit（`52a8b59`）起又累积本期 **~16 处 KB 卡改动**，建议店主择机 commit。
+
+**本次实际产出:** **~16 个 KB 文件修改**（6 个品标 OOS：B570C / 56TB8 / QuadCast2-Frost / C32G42ZE / Haste2-Black / Haste2-Mini + 3 个整线联动卡：B580CL / B580SL / QuadCast2-Black + 2 个品回库翻转：CASSEGI5PW / CPUAMDR99950XOEM + 2 个数值刷新：COOTHEAE360BV3 / CPUAMD7500FOEM）；0 新建（2 回库品均已有卡，按约定不建整机/新卡）；0 删除；0 兼容性数值补值（官方页仍不可达）。
+**知识库产品文件总数: 931（沿用 12-06 口径，本次 0 新建 / 0 删除）。**
+
+---
+## KB Backfill — Cron Run (2026-12-06)
+✔️ 已完成（2026-12-06）：EVA 知识补全 cron 运行（**Phase 2 — 库存/价格 diff + BC 实时核验 + 售罄/下架联动同步 + 兄弟款交叉引用修正 + 价格回落同步 + 冻结缺口复检**）。基准 **2026-12-05 → 2026-12-06** EVAcache（latest.txt → **2026-12-06**，03:0x 构建，products.json / by-sku.json 齐备，**构建正常**）。1542 → **1537** 品，**-5 净减 = 6 售罄/下架 / 1 新增**（新增 XPC11719 为整机，按约定不建卡）。所有变动 SKU 均经 **BC API 实时核验**（query-product.py：price + OH + is_visible），以 BC 返回值为准。
+
+**📉 新售罄（4 个有 KB 卡的品从缓存消失，全部 BC 实测 OH=0 / out of stock，EVA 对外一律「目前没有」+ 兄弟款）:**
+- **KEYAULF87P2B** AULA F87 PRO V2 黑（sale $119→回 list **$159.00**，OH 0）— `keyboards/KEYAULF87P2B.md` 标 **OUT OF STOCK**。**⚠️ 整线联动：F87 全家族现全 OOS** —— V2 黑（本款）/ 渐变 KEYAULF87P2G（$149.01）/ 白 KEYAULF87P2WS（10-26 起 OOS）/ v1 黑 KEYAULF87PBG / v1 白 KEYAULF87PW 全 OH=0（F87 在库数=0）。**4 张卡已互相对齐为整线 OOS**，EVA 推 AULA 键盘改用在售 **F75 MAX / F108 PRO / S75 Pro** 等。
+- **KEYLOGMXKSG** Logitech MX Keys S 石墨（$248.00 list，OH 0）— `keyboards/KEYLOGMXKSG.md` 标 **OUT OF STOCK**。**⚠️ 整线联动：MX Keys S 石墨 + 浅灰 KEYLOGMXKSPG（11-03 起 OOS）现全 OOS**，两卡互相对齐。EVA 推 Logitech 键盘改用在售 **MK850 / K580 / K860 / Wave Keys**。
+- **MOSRAZNV2HS** Razer Naga V2 HyperSpeed（sale $138→回 list **$199.00**，OH 0）— `mice/MOSRAZNV2HS.md` 标 **OUT OF STOCK** + 指向 Razer 在售 **Basilisk V3 X HS / DeathAdder V3 HS / Viper V3 HS / Basilisk V3 Pro**。
+- **MICHYPSC2UC** HyperX SoloCast 2 USB 麦克风（$118.00 list，OH 0）— `microphones/MICHYPSC2UC.md` 标 **OUT OF STOCK** + schema `InStock→OutOfStock`。**⚠️ 该 SKU URL 含 `/csv-import/`**（ghost 产品风险，门店页可能 404，切勿对外发链）。EVA 推麦克风改用在售 **HyperX QuadCast 2 Frost MICHYPQC2UCF / Razer Seiren V3 Mini MICRAZSV3MNB / Elgato Wave:3 MICELGW3USBB**。
+
+**🗑️ 下架（2 个整机，BC 实测从缓存消失，按约定不建卡，仅记录）:**
+- **XPC1281 / XPC1369**（XPC 系整机）— 12-06 缓存消失。整机不进 KB。⚠️ 此前 11-04 run 记录中 265KF 系整机 **XPC11719** 曾 OOS，**12-06 回库新增**（整机，不建卡）。
+
+**💰 价格变动（18 项缓存 diff；其中 4 项有 KB 卡已同步，其余 14 项为整机 XPC*/PKG*，按约定不进 KB）:**
+- **🔻 Dry Studio / Angry Miao 磁轴系集体降价（3 项，list 价下调，非 sale）:** **KEYDSATM98N** ATM 98 全尺寸（$799→**$699**）/ **KEYDSBD752C** Black Diamond 75 V2（$799→**$699**）/ **KEYDSM65Y** Mecha 65（$499→**$469**）— 3 KB 卡价行 + Notes 段「premium tier $799」断言全部刷新为 $699（Mecha 65 $469）；兄弟卡 `KEYDSB75H2DS`（Battleye 75 HE R2 $599）内 Black Diamond 75 V2 引用 $799→$699。**EVA 推磁轴/电竞键盘时 Dry Studio 系性价比进一步提升。**
+- **🔻 GPU 1 项:** **GPUASRR9700CT32** ASRock Radeon AI PRO R9700 Creator 32GB（$3,864→**$3,737.50 sale** from $3,999）— `gpus/GPUASRR9700CT32.md` 价行刷新（OH 仍 plenty，11-11 回库后持续在库）。
+- **🔻 整机 14 项（XPC*/PKG*，按约定不进 KB）:** XPC1119 $3,499→$2,899 / XPC11219 $3,799→$3,399 / XPC1122 $4,299→$2,399 / XPC1239 $5,799→$5,749 / XPC1242 $7,099→$7,249↑ / XPC1262 $8,499→$8,299 / XPC13299 $5,348.99→$5,499↑ / XPC31149 $3,099→$2,999 / XPC32159 $3,899→$3,699 / XPC3311 $5,299→$3,799 / XPC3316 $5,389→$5,549↑ / XPC3412 $5,799→$5,699 / PKG695 $2,499→$2,395 / PKG879 $7,199→$6,995 — 整机价格随促销节奏每日波动，EVA 推整机一律以当日 BC 页面为准。
+
+**🔗 兄弟款/交叉引用联动修正（防 EVA 推到缺货款）— 本次核心动作:**
+- **F87 全家族 OOS**：`keyboards/` 下 F87P2B / F87P2G / F87P2WS / F87PBG 4 卡互相对齐为「整线售罄」，清除各自「兄弟款在库」残留指引（原指向 V2 黑 $119 / 渐变 $149.01 的在库断言全部失效），统一指向 AULA 在售 F75 MAX / F108 PRO / S75 Pro。
+- **MX Keys S 整线 OOS**：`keyboards/KEYLOGMXKSG.md`（石墨）+ `keyboards/KEYLOGMXKSPG.md`（浅灰）两卡对齐，清除「石墨在库」残留，统一指向 Logitech 在售 MK850 / K580 / K860 / Wave Keys。
+- **Naga V2 HS OOS**：`mice/MOSRAZNV2HS.md` 自卡标 OOS；`recent-deals.md` Black November 鼠标清单内 Naga V2 HS 行改标「OOS (2026-12-06, was $138 sale)」（保留历史 sale 价记录 + OOS 注记）。
+- **Dry Studio 磁轴系降价**：3 自卡价行/Notes + `KEYDSB75H2DS` 兄弟引用全部刷新为 12-06 实测（ATM98 $699 / Black Diamond 75 V2 $699 / Mecha 65 $469 / Battleye 75 HE R2 $599）。
+- **GPUASRR9700CT32 降价**：`gpus/GPUASRR9700CT32.md` 价行刷新 $3,864→$3,737.50 sale（OH 不变，plenty）。
+
+**🔧 兼容缺口补全（Phase 2）:** 0 个新值 — 冻结缺口（机箱 8 + 主板 2 stub 数值规格 / 散热 1 TDP / 电源 6 件网络专用电源尺寸）沿用 12-05 结论。今日官方页可达性沿用 12-05 重测（segotep / thermalright / fortinet / asrock 根域可达，但具体产品规格页仍全部 404/301/403/000）。**遵守「只用官方页 + 绝不编造」**，本期不写猜测值，缺口保持冻结，待店主提供官方规格或直接确认。
+
+**🚧 待店主（沿用 12-05 + 本次更新）:**
+1. **🔥 AULA F87 全家族（V2 黑/渐变/白 + v1 黑/白 5 款）现全 OOS** —— 请确认补货计划。EVA 已按整线售罄对外，改用 AULA F75 MAX / F108 PRO / S75 Pro 等在售款。
+2. **🆕 Logitech MX Keys S 整线（石墨 + 浅灰）全 OOS** —— 请确认补货计划。EVA 已按整线售罄对外，改用 Logitech MK850 / K580 / K860 / Wave Keys。
+3. **🆕 Razer Naga V2 HyperSpeed OOS（回 list $199）** —— 请确认补货计划。EVA 改用 Razer Basilisk V3 X HS / DeathAdder V3 HS / Viper V3 HS / Basilisk V3 Pro。
+4. **🆕 HyperX SoloCast 2 麦克风 OOS（$118）** —— ⚠️ 该 SKU URL 含 `/csv-import/`（ghost 风险，门店页可能 404），请店主确认是否正式下架/清理；EVA 改用 HyperX QuadCast 2 Frost / Razer Seiren V3 Mini / Elgato Wave:3。
+5. **🆕 Dry Studio / Angry Miao 磁轴系集体降价（ATM98 $799→$699 / Black Diamond 75 V2 $799→$699 / Mecha 65 $499→$469）** —— 请确认是否为长期调价或促销（list 价下调，非 on_sale）。EVA 报价已按 12-06 新价走。
+6. **🆕 GPUASRR9700CT32 R9700 Creator 32GB 降至 $3,737.50 sale（from $3,999）** —— 高端专业卡促销，请确认促销起止。
+7. **🔥 冻结兼容缺口仍卡在官方页不可达**（连续 ~31 天）——8 机箱 + 2 主板 + 1 散热 + 6 电源尺寸/TDP。如店主手头有官方规格表（PDF/表格），直接给我即可一次补全；否则维持冻结不猜。
+8. **🔥 Black November 结束日确认**（沿用 12-05）——12-06 全店价维持 list 档（仅 40 件 on_sale，多为整机），请确认 12 月无新全店大促，EVA 报价按 list 走。
+9. **🆕 CPUAMD7600XOEM 新到货建卡**（沿用 12-05）——是否要 EVA 主动推？如不需要可删卡。
+10. **🆕 MBASR890NW ASRock Z890 Nova 新到货**（沿用 12-05）——是否建卡供 EVA 推？
+11. **🆕 850W PSU / HyperX Cloud III 整线售罄**（沿用 12-05）——补货计划待确认，EVA 已按在售集对外。
+12. **🆕 GPUASR9060XTCL16 9060 XT 16GB Challenger OOS**（沿用 12-05）——补货计划待确认。
+13. **🆕 warranty-policy.md 阻塞**（沿用 12-05/11-16）——需店主逐项确认各品类保修年限（含 ProArt X870E-CREATOR「3-year」嫌疑项）。
+14. **git working tree 累积未提交** —— 自 12-03 店主 commit（`52a8b59`）起又累积本期 **~14 处 KB 卡改动 + recent-deals auto 重生成**（F87 系 4 + MX Keys S 2 + Naga + SoloCast + Dry Studio 3 + Battleye 引用 + R9700 + recent-deals），建议店主择机 commit。
+
+**本次实际产出:** **14 个 KB 文件修改**（4 个品标 OOS：F87P2B / MXKSG / NagaV2HS / SoloCast2 + 1 个整线 F87 家族联动（F87P2G / F87P2WS / F87PBG 3 卡）+ 1 个整线 MX Keys S 联动（MXKSPG）+ Dry Studio 磁轴系 3 卡降价 + Battleye 75 兄弟引用 + R9700 GPU 降价 + SoloCast schema InStock→OutOfStock + recent-deals Naga OOS 注记）；0 新建（6 售罄/下架品中 4 个有 KB 卡已全部标 OOS，2 个整机按约定不建卡；1 新增 XPC11719 整机按约定不建卡）；0 删除；0 兼容性数值补值（官方页仍不可达）。`product-knowledge/recent-deals.md` 为 3am auto-deals 自动重生成（40 on_sale，最大省 $889）。
+**知识库产品文件总数: 931（沿用 12-05 口径，本次 0 新建 / 0 删除）。**
+
+---
 ## KB Backfill — Cron Run (2026-12-05)
 ✔️ 已完成（2026-12-05）：EVA 知识补全 cron 运行（**Phase 2 — 库存/价格 diff + BC 实时核验 + 售罄/回库联动同步 + 兄弟款交叉引用修正 + 新到货建卡 + 冻结缺口复检**）。基准 **2026-12-04 → 2026-12-05** EVAcache（latest.txt → **2026-12-05**，03:01 构建，products.json / by-sku.json 齐备，**构建正常**）。1549 → **1542** 品，**-7 净减 = 10 售罄 / 3 新增**，品牌数 130 不变。所有变动 SKU 均经 **BC API 实时核验**（query-product.py / BC 直查：price + OH + is_visible），以 BC 返回值为准。
 

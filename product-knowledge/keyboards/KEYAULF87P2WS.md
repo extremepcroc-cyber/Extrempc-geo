@@ -17,4 +17,4 @@
 - **Color:** White
 
 **Price:** NZD $129.00 (incl. GST, on sale from $149.01)
-**Status:** OUT OF STOCK (2026-10-26, BC API is_visible=false / not in cache). ⚠️ Sibling V2 F87 PRO still in stock: Black KEYAULF87P2B $119.00 (OH=3) / Gradient KEYAULF87P2G $149.01 (OH=1) — EVA 推 F87 Pro V2 改用黑/渐变，勿推白色。
+**Status:** OUT OF STOCK (2026-10-26, BC API is_visible=false / not in cache). ⚠️ **Entire F87 family now OOS (2026-12-06)** — Black KEYAULF87P2B / Gradient KEYAULF87P2G also OH=0. EVA: "Sorry, the F87 line is currently out of stock."

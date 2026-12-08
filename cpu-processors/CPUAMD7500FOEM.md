@@ -1,9 +1,10 @@
 # AMD Ryzen 5 7500F — 6 Core / 12 Thread AM5 OEM (no cooler, no integrated graphics)
 
-**Price:** NZD $264.50 (incl. GST, on sale from $269.00) — BC API verified 2026-11-09 (was $258.75 sale on 11-06; $269 list before)
+**Price:** NZD $264.50 (incl. GST, on sale from $269.00) — last verified 2026-11-09
 **SKU:** CPUAMD7500FOEM
 **MPN:** 100-000000597
 **URL:** https://www.extremepc.co.nz/amd-ryzen-5-7500f-cpu-6-core-12-thread-am5-socket-oem-without-cooler/
+**Status:** ⛔ **OUT OF STOCK** (not in 2026-12-08 cache, BC API verified; was in stock 12-07). Do NOT quote as available. **In-stock AM5 6-core alternatives: Ryzen 5 9500F CPUAMD9500FOEM ($333.50, plenty) / Ryzen 5 9600X CPUAMD9600XOEM ($379.50, plenty).**
 
 ## Quick Specs
 - **Architecture**: Zen 4, 5nm TSMC process
@@ -18,7 +19,7 @@
 - **PCIe**: PCIe 5.0 for GPU and storage
 - **AM5 platform features**: AMD EXPO, Precision Boost Overdrive, Curve Optimizer, AMD Ryzen Master
 - **Warranty**: 3 years AMD warranty via authorized NZ distributor (ExtremePC)
-- **NZ Stock**: We have plenty in stock (OH=40, BC API verified 2026-11-06; restocked, was OH=16 on 11-05)
+- **NZ Stock**: We have plenty in stock (OH=6, BC API verified 2026-12-07; was OH=4 on 12-06, OH=40 on 11-06)
 
 ## Selling Points
 

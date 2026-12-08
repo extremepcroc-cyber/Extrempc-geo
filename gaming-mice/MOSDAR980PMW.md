@@ -1,6 +1,6 @@
 # DAREU A980 PRO MAX 8K+4K Wireless Tri-mode Gaming Mouse White A980 PRO MAX White
 
-**Price:** $169 inc GST
+**Price:** $159 inc GST (BC API verified 2026-12-08; was $169)
 **SKU:** MOSDAR980PMW
 **MPN:** A980 PRO MAX White
 **URL:** https://www.extremepc.co.nz/wireless-gaming-mice/dareu-a980-pro-max-8k-4k-wireless-tri-mode-gaming-mouse-white-a980-pro-max-white/

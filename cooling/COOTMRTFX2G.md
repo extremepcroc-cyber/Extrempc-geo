@@ -1,6 +1,6 @@
 # Thermalright TFX Thermal Paste (2g)
 
-**Price:** $25 inc GST
+**Price:** $20.70 inc GST (on sale 2026-12-09, Christmas Sale, from $25.00 — BC API verified)
 **SKU:** COOTMRTFX2G
 **MPN:** TFX 2g
 **URL:** https://www.extremepc.co.nz/thermalright-tfxthermal-paste-2g/

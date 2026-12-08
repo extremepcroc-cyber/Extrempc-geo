@@ -1,6 +1,6 @@
 # Thermalright TL-M12RW-S (120mm ARGB Reverse Case Fan, White)
 
-**Price:** $19 inc GST
+**Price:** $17.25 inc GST (on sale 2026-12-09, Christmas Sale, from $19.00 — BC API verified)
 **SKU:** COOTMRTLM12RWS
 **MPN:** TL-M12RW-S
 **URL:** https://www.extremepc.co.nz/thermalright-tl-m12rw-s-120mm-argb-reverse-case-fan-white/

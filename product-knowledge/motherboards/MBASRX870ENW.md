@@ -1,9 +1,9 @@
 # ASRock X870E NOVA WIFI AM5 AMD ATX Motherboard
 
-**Price:** NZD $799.00 (incl. GST) — BC API verified 2026-11-03 (was $770.50 sale on 10-30; back to list)
+**Price:** NZD $799.00 (incl. GST) — BC API verified 2026-12-04 (list, no sale)
 **SKU:** MBASRX870ENW
 **URL:** https://www.extremepc.co.nz/asrock-x870e-nova-wifi-am5-amd-atx-motherboard/
-**Stock:** Only a few left in stock (OH=2, BC API verified 2026-11-03; was plenty on 11-01)
+**Stock:** ⛔ **OUT OF STOCK** (Onehunga OH=0, BC API verified 2026-12-04; was OH=2 on 11-17). Do NOT quote as available. In-stock AM5 X870/B850 boards in our catalogue — call 09 849 4999 for current picks.
 
 ## Quick Specs
 - CPU Socket: AM5

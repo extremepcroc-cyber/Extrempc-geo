@@ -1,6 +1,7 @@
 # HyperX SoloCast 2 USB-C Standalone Microphone Clear Sound with Built-in Shock Mount & Pop Filter AR0A0AA
 
-**Price:** $118 inc GST
+**Price:** NZD $118.00 (incl. GST, list) — BC API verified 2026-12-06
+**Status:** OUT OF STOCK (2026-12-06, BC API OH=0, not in 12-06 cache). ⚠️ URL contains `/csv-import/` — storefront page may 404. EVA: "Sorry, the SoloCast 2 is currently out of stock." + in-stock alternatives (HyperX QuadCast 2 Frost MICHYPQC2UCF / Razer Seiren V3 Mini MICRAZSV3MNB / Elgato Wave:3 MICELGW3USBB).
 **SKU:** MICHYPSC2UC
 **MPN:** AR0A0AA
 **URL:** https://www.extremepc.co.nz/csv-import/hyperx-solocast-2-usb-standalone-microphone-clear-sound-with-built-in-shock-mount-pop-filter/
@@ -82,7 +83,7 @@ vs HyperX QuadCast S (if in stock) — the QuadCast S is a full-size USB microph
     "@type": "Offer",
     "price": "118.00",
     "priceCurrency": "NZD",
-    "availability": "https://schema.org/InStock",
+    "availability": "https://schema.org/OutOfStock",
     "seller": {
       "@type": "Organization",
       "name": "ExtremePC",

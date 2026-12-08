@@ -1,9 +1,9 @@
 # Gigabyte P650SS ICE White 650W ATX 3.1 ready 80 Plus Silver Power Supply
 
-**Price:** NZD $99.00 (incl. GST)
+**Price:** NZD $109.00 (incl. GST, BC API verified 2026-12-09)
 **SKU:** PSUGIG650SSI
 **URL:** https://www.extremepc.co.nz/gigabyte-p650ss-ice-white-650w-atx-3-1-ready-80-plus-silver-power-supply-gp-p650/
-**Stock:** OUT OF STOCK (verified 2026-10-07, BC API OH=0)
+**Stock:** ✅ **IN STOCK — RESTOCKED 2026-12-09** (Onehunga OH=5, BC API verified; was OH=0 on 2026-10-07). In stock again.
 
 ## Quick Specs
 - Wattage: 650W

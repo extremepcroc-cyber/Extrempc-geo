@@ -1,6 +1,6 @@
 # DAREU Flex 75 RGB Hot-Swappable Wireless Gaming Keyboard - White Shadowfold, Pegasus Switches, 79 keys Flex 75 White Shadowfold
 
-**Price:** $169 inc GST
+**Price:** $159 inc GST (BC API verified 2026-12-08; was $169)
 **SKU:** KEYDARF75WS
 **MPN:** Flex 75 White Shadowfold
 **URL:** https://www.extremepc.co.nz/wireless-gaming-keyboards/dareu-flex-75-rgb-hot-swappable-wireless-gaming-keyboard-white-shadowfold-pegasus-switches-79-keys-flex-75-white-shadowfold/

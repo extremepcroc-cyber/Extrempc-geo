@@ -2,10 +2,10 @@
 
 **SKU:** MEMADA64D556
 **Brand:** ADATA
-**Price:** NZD $2,299.00 (incl. GST) — BC API verified 2026-11-05 (NEW ARRIVAL, first seen in 11-05 cache)
+**Price:** NZD $2,299.00 (incl. GST) — BC API verified 2026-12-04
 **URL:** https://www.extremepc.co.nz/csv-import/adata-64gb-ddr5-5600mt-s-udimm-for-desktop/
-**Stock:** ⛔ **OUT OF STOCK** (OH=0, BC API verified 2026-11-07; was OH=4 on 11-06). Do NOT recommend — was the last of this 64GB SKU.
-**⚠️ In-stock 64GB / high-cap DDR5 (11-07):** No 64GB desktop kit in cache as of 11-07 (all OOS). For 32GB DDR5-6000 kits see KingBank KRXB **RAMKBXB3D56B** ($943, OH=18) / TeamGroup T-CREATE **RAMTEATC32D56** ($829, OH=3) / Predator PALLAS II **RAMPREP32D56000C36B** ($859, OH=5) — quote current price before promising.
+**Stock:** ✅ **RESTOCKED — Only a few left (OH=3, BC API verified 2026-12-04).** Back in stock.
+**⚠️ In-stock 64GB desktop DDR5 (BC verified 2026-12-04):** **this ADATA 64GB DDR5-5600** ($2,299, OH=3 few) — the only 64GB desktop kit currently in stock. Crucial Pro 64GB **RAMCRUCP6456** ($2,070) is OOS. Recommend this for 64GB builds.
 
 ## Quick Specs
 - **Capacity:** 64GB DDR5 (single UDIMM, AD5U560064G-S)

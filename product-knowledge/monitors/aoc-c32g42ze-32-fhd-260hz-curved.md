@@ -8,7 +8,7 @@ price_nzd_incl_gst: 348.00
 sale_price_nzd_incl_gst: 348.00
 url: /aoc-c32g42ze-32-curved-1920x1080-0-3ms-hdmi-dp-260hz-gaming-monitor/
 category: Monitors
-status: In Stock
+status: "OUT OF STOCK (OH=0, BC API verified 2026-12-07; was in stock on 12-06). Do NOT quote as available."
 ---
 
 # AOC C32G42ZE 32" FHD 260Hz Curved Gaming Monitor

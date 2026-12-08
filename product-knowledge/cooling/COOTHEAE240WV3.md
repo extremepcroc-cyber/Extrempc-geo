@@ -1,6 +1,6 @@
 # Thermalright Aqua Elite 240 White ARGB V3 AIO Liquid CPU Cooler
 
-**Price:** NZD $86.25 (incl. GST)
+**Price:** NZD $92.00 (incl. GST, on sale 2026-12-09 from $99.00 — Christmas Sale, BC API verified)
 **SKU:** COOTHEAE240WV3
 **Stock:** Plenty in stock (verified 2026-08-31, OH>0)
 

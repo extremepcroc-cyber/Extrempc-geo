@@ -1,10 +1,9 @@
 # Thermalright Phantom Spirit 120 SE Black CPU Air Cooler
 
-**Price:** NZD $99.00 (incl. GST)
+**Price:** NZD $109.25 (incl. GST, on sale 2026-12-09 from $129.00 — Christmas Sale, BC API verified)
 **SKU:** COOTMRPS120SEB
 **URL:** https://www.extremepc.co.nz/thermalright-phantom-spirit-120-se-black-cpu-cooler/
-**Stock:** ❌ OUT OF STOCK (Onehunga OH=0, BC API verified 2026-11-04 — do NOT recommend)
-**Status:** OUT OF STOCK as of 2026-11-04. ⚠️ In-stock siblings in the Phantom Spirit / PA120 line: **ARGB COOTMRPS120SEA** (OH=2, $80.50 sale — only a few left, BC verified 2026-11-17; was OH=5 on 11-15) and **PA120 non-SE COOTMRPA120B** ($92.00 sale) — recommend one of those instead.
+**Stock:** ✅ **IN STOCK — RESTOCKED 2026-12-08** (OH=24, BC API verified; was OOS since 11-04). ARGB sibling COOTMRPS120SEA also restocked (OH=120, $80.50 sale from $99).
 
 ## Quick Specs
 - Type: Air Cooler (Dual Tower)

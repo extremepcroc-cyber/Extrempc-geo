@@ -1,6 +1,6 @@
 # Thermalright Assassin X 120 Refined SE (ARGB CPU Air Cooler)
 
-**Price:** $49 inc GST
+**Price:** $46.00 inc GST (on sale 2026-12-09, Christmas Sale, from $58.99 — BC API verified)
 **SKU:** COOTMRAX120RSEA
 **MPN:** AX120 R SE ARGB
 **URL:** https://www.extremepc.co.nz/thermalright-assassin-x-120-refined-se-argb-cpu-cooler/

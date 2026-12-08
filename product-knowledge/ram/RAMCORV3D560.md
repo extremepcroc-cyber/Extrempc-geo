@@ -5,8 +5,8 @@
 **Brand:** Corsair
 **MPN:** CMH32GX5M2B6000Z38
 **URL:** https://www.extremepc.co.nz/desktop-ram-32gb/corsair-vengeance-rgb-32gb-2x16gb-ddr5-6000mt-s-cl38-desktop-udimm-memory-cmh32gx5m2b6000z38/
-**Stock:** Only a few left in stock (OH=3, verified 2026-09-20, BC API)
-**Status:** NEW ARRIVAL 2026-09-20 (first seen in stock in 09-20 cache)
+**Stock:** ⛔ **OUT OF STOCK** (Onehunga OH=0, BC API verified 2026-12-04; was OH=2 on 11-17). Do NOT quote as available.
+**⚠️ In-stock 32GB DDR5-6000 kits (BC verified 2026-12-04):** KingBank KRXB **RAMKBXB3D56B** ($943, OH=12 plenty) / TeamGroup T-CREATE **RAMTEATC32D56** ($949, OH=3 few) / Predator PALLAS II **RAMPREP32D56000C36B** ($999, OH=5 few). 32GB kits are in range — recommend one of these.
 
 ## Quick Specs
 - Type: DDR5

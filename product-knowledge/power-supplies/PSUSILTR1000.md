@@ -1,6 +1,6 @@
 # Silverstone TR1000R-GM Cybenetics Gold Gen5 1000W Fully Modular ATX 3.1 Power Supply SST-TR1000R-GM
 
-**Price:** NZD $218.99 (incl. GST) — BC API verified 2026-09-24 (list $190.43 ex-GST × 1.15, no sale)
+**Price:** NZD $212.75 (incl. GST, on sale 2026-12-09 from $218.99 — Christmas Sale, BC API verified)
 **SKU:** PSUSILTR1000
 **URL:** https://www.extremepc.co.nz/csv-import/silverstone-tr1000r-gm-gold-gen5-1000w-modular-atx-psu-3yr-wty/
 **Stock:** In Stock — We have plenty in stock (OH=10, verified 2026-09-24, BC API)

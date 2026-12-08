@@ -1,10 +1,10 @@
 # AULA F108 PRO RGB Hot-Swappable Wireless Gaming Keyboard — Blue, Caramel Latte Linear Switches, 104 Keys
 
-**Price:** $149 inc GST
+**Price:** $129 inc GST (on sale from $149.01, BC API verified 2026-12-08)
 **SKU:** KEYAULF108PBC
 **MPN:** F108 PRO Blue CL
 **URL:** https://www.extremepc.co.nz/wireless-gaming-keyboards/aula-f108-pro-rgb-hot-swappable-wireless-gaming-keyboard-blue-caramel-latte-linear-switches-104-keys/
-**Status:** OUT OF STOCK - last checked 2026-10-05
+**Status:** ✅ **IN STOCK — RESTOCKED 2026-12-08** (OH=12, BC API verified; was OOS since 10-05). Grey-CL sibling KEYAULF108PG also restocked (OH=17).
 
 ## Quick Specs
 - **Layout**: 104 keys, full-size 100% — F-row, arrow cluster, dedicated numpad, function/media block
