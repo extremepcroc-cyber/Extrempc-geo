@@ -1,9 +1,10 @@
 # Segotep IceMoon 360 ARGB AIO Liquid CPU Cooler Black
 
-**Price:** $159 inc GST
+**Price:** NZD $97.75 (incl. GST, on sale 2026-12-09 from $159.00 — Christmas Sale, BC API verified)
 **SKU:** COOSEGIM360B
 **MPN:** Icemoon 360 black
 **URL:** https://www.extremepc.co.nz/segotep-icemoon-360-argb-aio-liquid-cpu-cooler-black/
+**Status:** ⚠️ **IN STOCK — RESTOCKED 2026-12-09, Only a few left (Onehunga OH=1, BC API verified; was OOS since 12-05).** Last unit — do not oversell.
 
 ## Quick Specs
 - Type: AIO Liquid Cooler (360mm radiator)
@@ -84,7 +85,7 @@
   "category": "Cooling > AIO Water Cooling",
   "offers": {
     "@type": "Offer",
-    "price": "159.00",
+    "price": "97.75",
     "priceCurrency": "NZD",
     "availability": "https://schema.org/InStock",
     "seller": {

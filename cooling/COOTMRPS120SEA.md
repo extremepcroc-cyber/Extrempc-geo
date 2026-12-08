@@ -1,10 +1,10 @@
 # Thermalright Phantom Spirit 120 SE (ARGB CPU Air Cooler)
 
-**Price:** $99 inc GST (sale $80.50 from $99 active)
+**Price:** NZD $109.25 (incl. GST, on sale 2026-12-09 from $129.00 — Christmas Sale, BC API verified)
 **SKU:** COOTMRPS120SEA
 **MPN:** PHANTOM SPIRIT 120 SE ARGB
 **URL:** https://www.extremepc.co.nz/thermalright-phantom-spirit-120-se-argb-cpu-air-cooler/
-**Stock:** ✅ **RESTOCKED 2026-12-08** (OH=120, BC API verified; was OH=2 on 11-17). Black sibling COOTMRPS120SEB also restocked (OH=24).
+**Stock:** ✅ **IN STOCK** (Onehunga OH=24, BC API verified 2026-12-09). Black sibling COOTMRPS120SEB also in stock (OH=24, $109.25).
 
 ## What It Is
 

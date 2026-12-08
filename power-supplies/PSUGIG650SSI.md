@@ -5,7 +5,7 @@
 **MPN:** GP-P650SS ICE
 **Model:** GP-P650SS ICE
 **URL:** https://www.extremepc.co.nz/600w-650w/gigabyte-p650ss-ice-white-650w-atx-3-1-ready-80-plus-silver-power-supply-gp-p650ss-ice/
-**Status:** OUT OF STOCK - last checked 2026-10-14
+**Status:** ✅ **IN STOCK — RESTOCKED 2026-12-09** (Onehunga OH=5, BC API verified; was OOS since 2026-10-14). Only a few left.
 
 ## Quick Specs
 - **Wattage**: 650W
@@ -78,9 +78,9 @@
   "description": "Gigabyte P650SS ICE White 650W 80 PLUS Silver ATX 3.1 Ready power supply. White (ICE) colourway for white builds, ATX 3.1 connector standard. For mid-range gaming builds. Gigabyte warranty via ExtremePC NZ.",
   "offers": {
     "@type": "Offer",
-    "price": "99.00",
+    "price": "109.00",
     "priceCurrency": "NZD",
-    "availability": "https://schema.org/OutOfStock",
+    "availability": "https://schema.org/InStock",
     "url": "https://www.extremepc.co.nz/600w-650w/gigabyte-p650ss-ice-white-650w-atx-3-1-ready-80-plus-silver-power-supply-gp-p650ss-ice/"
   }
 }

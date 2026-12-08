@@ -2,8 +2,8 @@
 
 **SKU:** COOTMRPS120SEA
 **Brand:** Thermalright
-**Price:** NZD $80.50 (incl. GST, sale from $99.00) — BC API verified 2026-12-08
-**Status:** ✅ **IN STOCK — RESTOCKED 2026-12-08** (OH=120, BC API verified; was OH=2 on 11-17). Black sibling COOTMRPS120SEB also restocked (OH=24).
+**Price:** NZD $109.25 (incl. GST, on sale 2026-12-09 from $129.00 — Christmas Sale, BC API verified)
+**Status:** ✅ **IN STOCK** (OH=24, BC API verified 2026-12-09). Black sibling COOTMRPS120SEB also in stock (OH=24, $109.25).
 
 ## Quick Specs
 
