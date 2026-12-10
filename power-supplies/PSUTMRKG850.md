@@ -1,5 +1,6 @@
 # Thermalright TR-KG850 850W ATX3.1 80 Plus Gold Fully Modular Power Supply
 
+**Price:** $155 inc GST
 **SKU:** PSUTMRKG850
 **MPN:** TR-KG850
 **URL:** https://www.extremepc.co.nz/thermalright-tr-kg850-850w-atx3-1-80-plus-gold-fully-modular-power-supply/

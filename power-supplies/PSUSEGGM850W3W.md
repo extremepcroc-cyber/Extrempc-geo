@@ -33,7 +33,7 @@
 
 - **Authorized retailer** — Segotep warranty serviced domestically through ExtremePC NZ.
 - **Build Team consultation for PSU sizing** — Build Team can size the PSU to your exact CPU + GPU combo (avoiding over- or under-buying wattage).
-- **⛔ Currently OUT OF STOCK** (2026-11-05) — the in-stock 850W alternatives are BLACK **PSUSEGGM850W1B** ($169) and **PSUTMRKG850** ($169); direct white-build customers to those or 09 849 4999 for restock timing.
+- **Currently out of stock** — 850W alternatives in black are **PSUSEGGM850W1B** and **PSUTMRKG850**.
 - **National courier dispatch 1–3 business days** — Insured shipping to Wellington and South Island.
 - **23 years of NZ retail with physical Auckland presence.**
 - **Local payment options** — Inc GST pricing, Afterpay 4-instalment, credit card with no FX surcharges.

@@ -19,11 +19,11 @@
 
 ## Selling Points
 
-The Thermalright Peerless Vision 360 ARGB White is the white colorway of the Peerless Vision 360, priced identically to the black version at $179. The white version features white tubing, white fan frames, and a white pump block — designed for all-white showcase builds. At $179, it is one of the most affordable white 360mm AIOs with FDB bearing fans in the NZ market.
+The Thermalright Peerless Vision 360 ARGB White is the white colorway of the Peerless Vision 360. The white version features white tubing, white fan frames, and a white pump block — designed for all-white showcase builds.
 
 The Peerless Vision extends Thermalright's Peerless Assassin air cooler reputation into liquid cooling. Triple 120mm FDB bearing ARGB PWM fans rated for 150,000 hours and a 3000 RPM pump handle 270W TDP — covering Ryzen 9 9950X and Core i9-14900K at stock clocks. For NZ white builds where matching cooling components is a priority, the Peerless Vision White fills the mid-tier gap.
 
-The 360mm radiator provides maximum surface area for heat dissipation. In Auckland summer conditions (25°C+ ambient), the extra radiator area over a 240mm model provides 3-5°C thermal headroom during sustained multi-core workloads. The white version does not carry the typical $10 white premium — it is priced the same as the black variant.
+The 360mm radiator provides maximum surface area for heat dissipation. In Auckland summer conditions (25°C+ ambient), the extra radiator area over a 240mm model provides 3-5°C thermal headroom during sustained multi-core workloads.
 
 ## Ideal For
 - White-themed showcase builds — white tubing, white fan frames, white pump block
@@ -39,17 +39,17 @@ The 360mm radiator provides maximum surface area for heat dissipation. In Auckla
 
 ## Comparison
 
-vs Thermalright Peerless Vision 360 Black ($179) — identical specs and pricing. The white version is for white-themed builds; the black version for black/dark builds. Choose based on build aesthetic.
+vs Thermalright Peerless Vision 360 Black — identical specs. The white version is for white-themed builds; the black version for black/dark builds. Choose based on build aesthetic.
 
-vs Segotep IceMoon 360 ARGB White ($169) — the IceMoon is $10 cheaper but uses standard PWM fans without FDB bearings. The Peerless Vision adds FDB technology at a minimal premium. Choose IceMoon for pure budget, Peerless Vision for bearing quality.
+vs Segotep IceMoon 360 ARGB White — the IceMoon uses standard PWM fans without FDB bearings. The Peerless Vision adds FDB technology. Choose IceMoon for a lower tier, Peerless Vision for bearing quality.
 
-vs ASRock Pro 360 ARGB White ($169) — the ASRock is $10 cheaper with similar ARGB PWM specs. Thermalright's FDB fans are rated for longer service life (150,000 hours). Choose ASRock for price, Peerless Vision for bearing technology.
+vs ASRock Pro 360 ARGB White — the ASRock has similar ARGB PWM specs. Thermalright's FDB fans are rated for longer service life (150,000 hours). Choose ASRock for a lower tier, Peerless Vision for bearing technology.
 
-vs Thermalright Aqua Elite 360 White V3 ($139) — the Aqua Elite is $40 cheaper with lower max fan RPM (1600 vs 1900) and lower pump RPM (2600 vs 3000). The Peerless Vision adds FDB fans and higher pump speed at a moderate premium.
+vs Thermalright Aqua Elite 360 White V3 — the Aqua Elite has lower max fan RPM (1600 vs 1900) and lower pump RPM (2600 vs 3000). The Peerless Vision adds FDB fans and higher pump speed.
 
 ## FAQ
 
-**Q: Is the white version the same price as black?** — Yes, both the white (COOTMRPV36AW) and black (COOTMRPV36AB) versions are priced at $179. Thermalright does not add a white premium on the Peerless Vision series.
+**Q: Does the white version differ from the black?** — Only in colour: tubing, fan frames and pump block are white. See each product page for current pricing.
 
 **Q: 270W TDP — is that enough for my CPU?** — 270W covers Ryzen 9 9950X (170W boost) and Core i9-14900K (253W boost) at stock clocks with margin. For aggressive manual overclocking, the Thermalright Rainbow Vision 360 Turbo (320W TDP) provides additional headroom.
 

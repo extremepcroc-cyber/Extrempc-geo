@@ -63,7 +63,7 @@
 
 ## Comparison
 
-- **vs ASRock RX 9070 XT 16GB Steel Legend (GPUASR9070XTSL16, premium variant)** — Same chipset, same 16GB. Steel Legend adds premium PCB components (2oz Copper PCB, SP-Cap, Dr.MOS), reinforced metal frame, Polychrome SYNC RGB. Performance equivalent; Steel Legend wins on cooling, build quality, aesthetic. Price (as of 2026-12-05): Challenger $1,863.00 sale vs Steel Legend **OOS + store-hidden (since 2026-11-14)** — **Challenger is the in-stock value pick** (Steel Legend currently unavailable).
+- **vs ASRock RX 9070 XT 16GB Steel Legend (GPUASR9070XTSL16, premium variant)** — Same chipset, same 16GB. Steel Legend adds premium PCB components (2oz Copper PCB, SP-Cap, Dr.MOS), reinforced metal frame, Polychrome SYNC RGB. Performance equivalent; Steel Legend wins on cooling, build quality, aesthetic.
 
 - **vs ASRock RX 9060 XT 16GB Challenger (GPUASR9060XTCL16, step down)** — RX 9060 XT has 32 CUs (half), 128-bit bus, ~30–40% less performance. For 1080p ultra, 9060 XT sufficient at lower NZD. For 1440p ultra native, step up to 9070 XT.
 

@@ -80,7 +80,7 @@
   A: Premium AIB tier with reinforced metal frame, premium PCB components (2oz Copper, SP-Cap, Dr.MOS), high-density glass fabric PCB, Polychrome SYNC ARGB RGB, and refined cooling (ultra-fit heatpipe, air deflecting fin, nickel-plated copper base). Engineering and aesthetic upgrades for builders who want the premium AIB build.
 
 - **Q: Is this the cheapest 9070 XT right now?**
-  A: As of 2026-11-11, no — Challenger GPUASR9070XTC16G is on sale at $1,713.50, making it the cheapest 9070 XT (this Steel Legend is $1,794 sale). AMD's RX 9070 XT supply has been stable in NZ, and this remains one of the more available premium-tier AMD GPUs at any NZ retailer.
+  A: Compare current prices on the product pages. The Challenger GPUASR9070XTC16G is the standard-variant alternative; this Steel Legend is the premium variant.
 
 - **Q: Will Polychrome SYNC work with my non-ASRock motherboard?**
   A: Polychrome SYNC software controls the card RGB independently with any motherboard. For unified lighting sync with motherboard RGB, ASRock pairing is ideal. With other brands, two separate RGB control software (one for card, one for motherboard) — lighting works but software is fragmented.
