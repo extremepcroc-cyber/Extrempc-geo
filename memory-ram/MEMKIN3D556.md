@@ -16,7 +16,6 @@
 - **Platform**: AMD Threadripper 7000 / 9000 series (WRX90 / sWRX8 workstations)
 - **Form Factor**: 288-pin RDIMM
 - **Warranty**: Lifetime Kingston warranty (ExtremePC)
-- **NZ Stock**: ⛔ **OUT OF STOCK** (OH=0, BC API verified 2026-11-14; was 8 units at Onehunga before 11-13). Do NOT recommend this SKU today. Threadripper PRO RDIMM supply is limited — check the store for restock timing.
 
 ## Selling Points
 
@@ -39,7 +38,6 @@
 
 - **Authorized Kingston NZ distributor** — Lifetime warranty serviced domestically through ExtremePC NZ.
 - **Build Team consultation for Threadripper workstation builds** — Build Team can spec the complete workstation: Threadripper 7000/9000 + WRX90/sWRX8 motherboard + matched ECC RDIMM + cooling.
-- **OUT OF STOCK (BC API verified 2026-11-14)** — was 8 units at Auckland Onehunga before 11-13. Do NOT promise walk-in pickup; check the store for restock timing.
 - **National courier dispatch 1–3 business days** — Insured shipping to Wellington and South Island.
 - **23 years of NZ retail with physical Auckland presence.**
 

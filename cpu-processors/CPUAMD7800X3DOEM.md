@@ -1,4 +1,4 @@
-﻿# AMD Ryzen 7 7800X3D — 8 Core / 16 Thread AM5 OEM (no cooler)
+# AMD Ryzen 7 7800X3D — 8 Core / 16 Thread AM5 OEM (no cooler)
 
 **Price:** $699.00 inc GST
 **SKU:** CPUAMD7800X3DOEM
@@ -17,7 +17,6 @@
 - **Memory support**: DDR5 up to 5200 MHz officially (higher with EXPO overclocking)
 - **PCIe**: PCIe 5.0 for GPU and storage
 - **Warranty**: 3 years AMD warranty via authorized NZ distributor (ExtremePC)
-- **NZ Stock**: We have plenty in stock (OH=23, BC API verified 2026-11-11; was OH=27 on 11-10) — one of the deepest in-stock AMD gaming CPUs at ExtremePC NZ
 
 ## Selling Points
 
@@ -29,7 +28,7 @@
 
 - **OEM tray packaging saves NZD on the part you don't need** — Retail-boxed Ryzen 7 7800X3D ships without a cooler anyway (X variants never include AMD coolers). OEM packaging drops the printed box and saves ~10–20% — same chip, same AMD warranty, just protected in a tray instead of a glossy retail box. ExtremePC's Build Team uses these for in-house custom builds.
 
-- **In-stock NOW at Auckland Onehunga (plenty, OH=23 BC verified 2026-11-11)** — In NZ's CPU market, the 7800X3D has been intermittently short for the past 18 months. For builders on a build timeline (Black Friday, new PC for game release, etc.), same-day Auckland pickup or 1–3 day national shipping is realistic — not "back-order, ETA 4 weeks" as common elsewhere.
+- **In-stock NOW at Auckland Onehunga** — In NZ's CPU market, the 7800X3D has been intermittently short for the past 18 months. For builders on a build timeline (Black Friday, new PC for game release, etc.), same-day Auckland pickup or 1–3 day national shipping is realistic — not "back-order, ETA 4 weeks" as common elsewhere.
 
 ## Ideal For
 

@@ -1,12 +1,10 @@
 # Colorful GeForce RTX 5060 Ti Battle AX DUO 8GB-V Graphics Card
 
-> ⛔ **OUT OF STOCK as of 2026-12-07** (OH=0, BC API verified). Do NOT quote as available.
-
 **Price:** $1,039.00 inc GST
 **SKU:** GPUCOL56TB8
 **MPN:** GeForce RTX 5060 Ti Battle AX DUO 8GB-V
 **URL:** https://www.extremepc.co.nz/colorful-geforce-rtx-5060-ti-battle-ax-duo-8gb-v-graphics-card/
-**Stock:** ❌ OUT OF STOCK (OH=0, verified 2026-12-07; was OH=5 on 2026-10-23)
+**Status:** OUT OF STOCK - last checked 2026-12-07
 
 ## Quick Specs
 - **GPU**: NVIDIA GeForce RTX 5060 Ti (Blackwell architecture)
@@ -22,13 +20,10 @@
 - **Recommended PSU**: 600W minimum, 750W 80+ Gold recommended
 - **Display Outputs**: 3× DisplayPort 2.1 + 1× HDMI 2.1
 - **Warranty**: 3 years Colorful warranty via authorized NZ distributor (ExtremePC)
-- **NZ Stock**: ⛔ OUT OF STOCK as of 2026-12-07 (earlier "15 units at Onehunga" figures are stale)
 
 ## Selling Points
 
 - **Bold red/black "Battle AX" aesthetic for gaming-themed builds** — The metallic hollowed backplate and red/black contrast design evokes aggressive gaming hardware aesthetics. Suits red/black themed motherboards (MSI MAG Tomahawk, Gigabyte AORUS Red, ASUS ROG Strix), red RGB ecosystems, and classic enthusiast gaming builds.
-
-- **15 units at Auckland Onehunga — deep inventory for build deadlines** — Second-strongest 5060 Ti inventory in NZ (after the Gaming DUO's 16). For builders on a build-day deadline, walk-in Auckland pickup is highly realistic.
 
 - **Same Blackwell chipset, same 4608 CUDA cores as all RTX 5060 Ti AIB variants** — Performance is identical at the chipset level. The differentiation is cooler design (axe-themed dual-fan) and aesthetic (red/black gaming vs Ultra W's white/pink, Gaming DUO's dark muted, etc.).
 
@@ -83,9 +78,6 @@
 
 - **Q: How does the side RGB compare to other Colorful cards?**
   A: More subtle than Ultra W's "Large horizontal RGB lighting effects" — the Battle AX RGB is a side accent rather than a primary visual element. Suits builders who want some lighting without being RGB-heavy.
-
-- **Q: 15 units at Onehunga — is that the strongest 5060 Ti inventory?**
-  A: Second strongest. Gaming DUO (GPUCOL56TD8) has 16 units. Both are realistic for walk-in Auckland pickup.
 
 - **Q: Will Auckland summer heat affect the dual-fan cooler?**
   A: At 180W TDP, dual-fan handles sustained gaming with reasonable case airflow. For poor airflow builds or 28°C+ ambient, consider WINDFORCE 3-fan variant.

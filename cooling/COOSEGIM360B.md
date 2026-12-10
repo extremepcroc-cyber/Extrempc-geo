@@ -4,7 +4,6 @@
 **SKU:** COOSEGIM360B
 **MPN:** Icemoon 360 black
 **URL:** https://www.extremepc.co.nz/segotep-icemoon-360-argb-aio-liquid-cpu-cooler-black/
-**Status:** ⚠️ **IN STOCK — RESTOCKED 2026-12-09, Only a few left (Onehunga OH=1, BC API verified; was OOS since 12-05).** Last unit — do not oversell.
 
 ## Quick Specs
 - Type: AIO Liquid Cooler (360mm radiator)

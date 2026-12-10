@@ -5,7 +5,6 @@
 **MPN:** 910-005791
 **URL:** https://www.extremepc.co.nz/logitech-g203-lightsync-optical-gaming-mouse-white/
 **Status:** OUT OF STOCK - last checked 2026-10-05
-**Stock:** Only a few left in stock (Onehunga: 1)
 
 ## Quick Specs
 

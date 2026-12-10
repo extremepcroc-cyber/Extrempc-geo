@@ -17,7 +17,6 @@
 - **Memory support**: DDR5-5600 officially (DDR5-6000+ with AMD EXPO)
 - **AI Acceleration**: Built-in AI instruction set support
 - **Warranty**: 3 years AMD warranty via authorized NZ distributor (ExtremePC)
-- **NZ Stock**: 15 units at Auckland Onehunga (BC API verified 2026-11-06; was OH=12 on 11-05)
 
 ## Selling Points
 
@@ -26,8 +25,6 @@
 - **65W TDP versus 7700X's 105W — significant efficiency improvement** — Same 8-core performance class at 40% less power draw. Runs cooler, quieter, less heat dumped into your case. Particularly meaningful for NZ summer (no need for elaborate cooling) and SFF (small form factor) builds where airflow is constrained.
 
 - **Built-in AI acceleration for emerging AI-on-PC workloads** — Zen 5 includes AVX-512 and other instructions that accelerate local AI inference. As local LLM tools (Ollama, LM Studio, Stable Diffusion) become mainstream, the 9700X is positioned to run them faster than older chips.
-
-- **Strong NZ stock (14 units at Onehunga)** — Zen 5 supply has stabilized; ExtremePC carries deep inventory. Same-day Auckland pickup realistic.
 
 - **AM5 multi-year upgrade path** — AMD committed to AM5 socket support through 2027+. Drop in future Ryzen 10000/11000 chips on the same motherboard.
 

@@ -35,7 +35,6 @@
 
 ## Why Buy From ExtremePC
 
-- **35 units in stock at Onehunga** — walk in and walk out same day; no waiting on stock transfers or courier.
 - **No minimum spend requirement** — the Prime D can be purchased standalone without bundling a full system, useful for upgrade/refurb builds.
 
 ## Comparison

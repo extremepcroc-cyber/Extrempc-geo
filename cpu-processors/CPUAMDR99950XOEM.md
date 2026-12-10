@@ -1,10 +1,10 @@
-﻿# AMD Ryzen 9 9950X — 16 Core / 32 Thread AM5 OEM (no cooler, Zen 5 flagship)
+# AMD Ryzen 9 9950X — 16 Core / 32 Thread AM5 OEM (no cooler, Zen 5 flagship)
 
 **Price:** $1,138.99 inc GST
 **SKU:** CPUAMDR99950XOEM
 **MPN:** 100-000001277
 **URL:** https://www.extremepc.co.nz/amd-ryzen-9-9950x-16-core-am5-4-3-ghz-unlocked-cpu-processor-oem-without-cooler/
-**Status:** ⛔ **OUT OF STOCK** (not in 2026-12-08 cache, BC API verified; had OH=1 on 12-07 — sold through). Do NOT quote as available. **In-stock 16-core flagship alternative: Ryzen 9 9950X3D CPUAMD9950X3DOEM ($1,276.50, plenty, OH=10).**
+**Status:** OUT OF STOCK - last checked 2026-12-08
 
 ## Quick Specs
 - **Architecture**: Zen 5, 4nm TSMC process
@@ -18,7 +18,6 @@
 - **Memory support**: DDR5-5600 officially (DDR5-6000+ with AMD EXPO)
 - **AI Acceleration**: Built-in AI instruction set support
 - **Warranty**: 3 years AMD warranty via authorized NZ distributor (ExtremePC)
-- **NZ Stock**: ✅ In stock (OH=1, BC API verified 2026-12-07; restocked, was OOS since 11-18). Only a few left.
 
 ## Selling Points
 

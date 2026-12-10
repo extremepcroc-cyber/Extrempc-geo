@@ -13,7 +13,6 @@
 - **DRAM**: Yes (Predator GM6 includes DRAM cache)
 - **Brand**: Predator (Acer's enthusiast/gaming brand — Tier 2 value-premium)
 - **Warranty**: 5-year Predator warranty via ExtremePC NZ
-- **NZ Stock**: Only a few left (OH=1, BC API verified 2026-11-04; was OH=2 on 11-03)
 
 ## Selling Points
 
@@ -22,8 +21,6 @@
 - **DRAM cache included — unlike value-tier DRAM-less drives** — Predator GM6 includes dedicated DRAM cache, unlike Kingston NV3 / Team G50 / HP FX900 Plus value-tier offerings. Sustained writes and random IOPS perform better under heavy load.
 
 - **5-year Predator warranty — same length as Samsung 990 PRO** — Matches Tier 1 warranty length at value-premium NZD. For long-term keepers, the warranty is meaningful.
-
-- **Strong NZ stock (35 units at Onehunga)** — Reliable supply for build deadlines and gaming PC upgrades.
 
 - **NVMe 2.0 spec — newer protocol than NVMe 1.4 baseline** — NVMe 2.0 brings improved performance consistency and command queueing efficiency. Modern drive supporting current standards.
 

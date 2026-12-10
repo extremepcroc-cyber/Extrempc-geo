@@ -4,7 +4,6 @@
 **SKU:** MOSRAZBAV3PE
 **MPN:** RZ01-04620100-R3A1
 **URL:** https://www.extremepc.co.nz/razer-basilisk-v3-pro-ergonomic-wireless-gaming-mouse/
-**Stock:** Only a few left (Onehunga: 5)
 
 ## Quick Specs
 - **Connection:** Razer HyperSpeed 2.4GHz wireless (1ms report interval, interference-resistant clean channel) with a USB-C wired mode for charging or low-latency wired play

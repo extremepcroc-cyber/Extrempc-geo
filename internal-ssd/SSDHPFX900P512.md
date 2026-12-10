@@ -15,7 +15,6 @@
 - **DRAM Cache**: Yes (meaningful for sustained performance)
 - **Brand**: HP-branded (Tier 2 mainstream)
 - **Warranty**: HP warranty (typically 5-year) via ExtremePC NZ
-- **NZ Stock**: Only a few left (OH=3, BC API verified 2026-11-01)
 
 ## Selling Points
 

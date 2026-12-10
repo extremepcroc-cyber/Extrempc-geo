@@ -4,7 +4,6 @@
 **SKU:** COOTMRPV36AW
 **MPN:** Peerless Vision 360 ARGB White
 **URL:** https://www.extremepc.co.nz/cooling-devices/thermalright-peerless-vision-360-argb-aio-liquid-cpu-cooler-white-peerless-vision-argb-white/
-**Status:** ✅ **IN STOCK — RESTOCKED 2026-12-09** (Onehunga OH=12, BC API verified; was OOS since 2026-11-18). White + black (COOTMRPV36AB) both in stock now.
 
 ## Quick Specs
 - Type: AIO Liquid Cooler (360mm radiator)

@@ -15,11 +15,10 @@
 - **On-die ECC**: Built-in error correction (DDR5 standard)
 - **Compatibility**: AMD AM5 / Intel LGA1700-DDR5 / LGA1851 motherboards
 - **Warranty**: Lifetime warranty via ExtremePC NZ
-- **NZ Stock**: **We have plenty in stock (OH=64, BC API verified 2026-11-11)** — deepest 16GB DDR5 inventory at ExtremePC NZ
 
 ## Selling Points
 
-- **We have plenty in stock at Auckland Onehunga (OH=64, BC verified 2026-11-11) — deepest 16GB DDR5 inventory at ExtremePC NZ** — Other 16GB DDR5 SKUs at ExtremePC have 1–4 units in stock. For builders chasing build-day deadlines, this is the most reliably available 16GB DDR5 kit in our range. Same-day Auckland pickup realistic.
+- **Same-day pickup** — For builders chasing build-day deadlines, this is the most reliably available 16GB DDR5 kit in our range. Same-day Auckland pickup realistic.
 
 - **Heatsink included — visual upgrade vs bare-PCB value alternatives** — Where the Netac Basic and Adata OEM ship as bare PCB, Whalekom includes a black heatsink. For builds with side-panel glass or those wanting a finished aesthetic, the heatsink avoids the unfinished-looking bare PCB look. Functionally helps with thermals only at high-overclock speeds; at 5600 MT/s, it's mostly aesthetic.
 
@@ -31,7 +30,7 @@
 
 ## Ideal For
 
-- **Build-day deadline buyers needing 16GB DDR5 today** — plenty in stock at Onehunga (OH=64) makes immediate Auckland walk-in pickup realistic. For builds happening this week, this is the most reliable in-stock option.
+- **Build-day deadline buyers needing 16GB DDR5 today** — plenty in stock at Onehunga makes immediate Auckland walk-in pickup realistic. For builds happening this week, this is the most reliable in-stock option.
 
 - **AM5 budget gaming builds** — Pair with Ryzen 5 7500F / 7600X / 8400F + B650 motherboard for a complete value-tier AM5 build. Heatsink integrates aesthetically.
 
@@ -39,7 +38,7 @@
 
 - **LGA1700 DDR5 builders** — Intel 12th–14th Gen on DDR5 motherboards. Same value proposition.
 
-- **Office / business PC fleet builders** — with 64+ units in stock (BC verified 2026-11-11), ExtremePC can supply 10–20+ office PC builds from current Onehunga stock. For corporate procurement requiring volume, this is meaningful.
+- **Office / business PC fleet builders** — contact ExtremePC to confirm quantity before ordering for a fleet.
 
 - **Showcase builders wanting heatsink aesthetic on a budget** — Where Netac / Adata OEM look unfinished in showcase builds, Whalekom's heatsink finishes the look at the same NZD as the Adata OEM.
 

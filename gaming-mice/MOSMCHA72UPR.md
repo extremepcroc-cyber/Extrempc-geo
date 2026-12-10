@@ -4,7 +4,7 @@
 **SKU:** MOSMCHA72UPR
 **MPN:** MC-A7V2-11
 **URL:** https://www.extremepc.co.nz/mchose-a7-v2-ultra-wireless-lightweight-gaming-mouse-rose-red/
-**Status:** ⛔ **OUT OF STOCK** (not in 2026-12-08 cache, BC API verified; had OH=1 on 12-07 — sold through). **ENTIRE A7 V2 Ultra+ family OOS: black MOSMCHA72UPB, pink MOSMCHA72UPP, rose MOSMCHA72UPR — all absent from 12-08 cache.** Do NOT quote any A7 V2 Ultra+ color as available.
+**Status:** OUT OF STOCK - last checked 2026-12-08
 
 ## Quick Specs
 - **Connection:** Wireless — 2.4 GHz via USB dongle + USB-C wired/charging
@@ -90,7 +90,7 @@
     "@type": "Offer",
     "price": "169.00",
     "priceCurrency": "NZD",
-    "availability": "https://schema.org/InStock",
+    "availability": "https://schema.org/OutOfStock",
     "url": "https://www.extremepc.co.nz/mchose-a7-v2-ultra-wireless-lightweight-gaming-mouse-rose-red/",
     "seller": {
       "@type": "Organization",

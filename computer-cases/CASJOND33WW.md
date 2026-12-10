@@ -12,7 +12,6 @@
 - Front/top panel accent: Real wood texture
 - Colour: White body with wood accent
 - PSU support: ATX (not included)
-- NZ Stock: ❌ **OUT OF STOCK at Onehunga (OH=0, BC API verified 2026-11-11)** — was 5 units, sold through in Nov. Do NOT recommend; suggest D200 White / D300 Black / TL-M10 Vision White instead
 
 ## Selling Points
 

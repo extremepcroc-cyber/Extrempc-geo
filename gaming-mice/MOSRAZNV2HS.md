@@ -4,7 +4,6 @@
 **SKU:** MOSRAZNV2HS
 **MPN:** RZ01-03600100-R3A1
 **URL:** https://www.extremepc.co.nz/razer-naga-v2-hyperspeed-wireless-mmo-gaming-mouse-ap-packaging/
-**Stock:** Only a few left (Onehunga: 1)
 
 ## Quick Specs
 - **Connection:** Razer HyperSpeed 2.4GHz wireless (1ms report interval, interference-resistant clean channel) with a USB-C wired mode for charging or low-latency wired play

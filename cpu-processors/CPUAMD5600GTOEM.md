@@ -1,4 +1,4 @@
-﻿# AMD Ryzen 5 5600GT — 6 Core / 12 Thread AM4 OEM (no cooler, integrated graphics)
+# AMD Ryzen 5 5600GT — 6 Core / 12 Thread AM4 OEM (no cooler, integrated graphics)
 
 **Price:** $329.00 inc GST
 **SKU:** CPUAMD5600GTOEM
@@ -16,7 +16,6 @@
 - **Packaging**: OEM tray — no cooler, no retail box. Requires AM4-compatible cooler.
 - **Memory support**: DDR4 up to 3200 MT/s officially
 - **Warranty**: 3 years AMD warranty via authorized NZ distributor (ExtremePC)
-- **NZ Stock**: 7 units at Auckland Onehunga store
 
 ## Selling Points
 
@@ -84,7 +83,7 @@
   A: 3–5 years for office/productivity use, easily. For gaming, the CPU stays sufficient for 1080p 60Hz at high settings paired with a mid-tier discrete GPU. The platform is the bottleneck eventually — AM4 won't host new chips beyond what's currently available.
 
 - **Q: Can I pick up today from Auckland?**
-  A: Yes — 7 units in stock at Onehunga at last sync. Walk-in or call ahead.
+  A: Walk-in or call ahead.
 
 ## Related Products
 

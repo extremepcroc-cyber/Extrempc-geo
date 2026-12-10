@@ -1,4 +1,4 @@
-﻿# Predator Hermes 48GB (24GB×2) DDR5 RGB 8200MHz U-DIMM Desktop Gaming Memory — Black (Z890 / X870 only)
+# Predator Hermes 48GB (24GB×2) DDR5 RGB 8200MHz U-DIMM Desktop Gaming Memory — Black (Z890 / X870 only)
 
 **Price:** $1298.99 inc GST
 **SKU:** RAMPREH8200H48GRD5B
@@ -21,7 +21,6 @@
 - **Thermal Sensor**: Built-in real-time temperature monitoring
 - **Bundled Accessory**: **Complimentary 40mm × 40mm memory cooling fan** (4.72 CFM)
 - **Warranty**: **Limited lifetime warranty** via Predator/Acer NZ distributor (ExtremePC)
-- **NZ Stock**: 1 unit at Auckland Onehunga (per per-store custom field inventory) — limited supply for the absolute top-speed kit
 
 ## Selling Points
 
@@ -52,8 +51,6 @@
 - **Authorized Predator/Acer NZ distributor** — Lifetime warranty serviced domestically through ExtremePC NZ.
 
 - **Build Team consultation for top-tier Z890 / X870 builds** — DDR5-8200 requires the right motherboard, CPU, and BIOS configuration. Build Team can confirm motherboard compatibility before purchase and spec the matched build.
-
-- **Same-day Auckland pickup from Onehunga (1 unit at last sync per custom_fields inventory)** — Walk-in pickup realistic for the available unit.
 
 - **National courier dispatch 1–3 business days** — Insured shipping to Wellington and South Island.
 
@@ -95,7 +92,7 @@
   A: Hand-sorted ICs are validated to 8400 MT/s. Manual BIOS tuning may stabilize 8400 on the best-binned silicon with elite cooling and Z890/X870. For competitive overclocking community, headroom exists.
 
 - **Q: Stock at Onehunga is 1 unit — what for backup if it sells?**
-  A: Email ExtremePC support@extremepc.co.nz for restock ETA. The 7200 Hermes variant (RAMPREH7200R48D5B) has 6 units in stock with same 48GB capacity at same NZD if 8200 sells before your timeline.
+  A: Email ExtremePC support@extremepc.co.nz for restock ETA.
 
 - **Q: How long is delivery to Wellington / South Island?**
   A: 1–3 business days via insured CourierPost from Auckland.

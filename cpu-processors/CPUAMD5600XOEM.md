@@ -1,4 +1,4 @@
-﻿# AMD Ryzen 5 5600X — 6 Core / 12 Thread AM4 OEM (no cooler)
+# AMD Ryzen 5 5600X — 6 Core / 12 Thread AM4 OEM (no cooler)
 
 **Price:** NZD $281.75 (incl. GST, sale from $289.00) — BC API verified 2026-11-06 (sale continues)
 **SKU:** CPUAMD5600XOEM
@@ -16,7 +16,6 @@
 - **Packaging**: OEM tray — no cooler, no retail box. Requires AM4-compatible cooler.
 - **Memory support**: DDR4 up to 3200 MT/s officially (faster with overclocking)
 - **Warranty**: 3 years AMD warranty via authorized NZ distributor (ExtremePC)
-- **NZ Stock**: Only a few left in stock (OH=14, BC API verified 2026-11-06; was OH=19 on 11-05)
 
 ## Selling Points
 

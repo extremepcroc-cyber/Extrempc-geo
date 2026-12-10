@@ -1,11 +1,10 @@
 # HyperX Pulsefire Haste 2 Gaming Mouse - Black
 
-> ⛔ **OUT OF STOCK as of 2026-12-07** (OH=0, BC API verified). Entire Haste 2 line (Black/White/Mini) now OOS. In-stock HyperX alternatives: check gaming-mice/ for current stock; Razer Viper V3 HyperSpeed **MOSRAZVV3HS** ($97.75 sale, OH=4) is a solid in-stock esports pick.
-
 **Price:** $109 inc GST
 **SKU:** MOSHYPPH2B
 **MPN:** 6N0A7AA
 **URL:** https://www.extremepc.co.nz/hyperx-pulsefire-haste-2-gaming-mouse-black/
+**Status:** OUT OF STOCK - last checked 2026-12-07
 
 ## What It Is
 

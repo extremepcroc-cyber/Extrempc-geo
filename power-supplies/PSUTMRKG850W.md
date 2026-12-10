@@ -4,7 +4,6 @@
 **SKU:** PSUTMRKG850W
 **MPN:** TR-KG850W
 **URL:** https://www.extremepc.co.nz/thermalright-tr-kg850w-850w-atx3-1-80-plus-gold-fully-modular-power-supply-white/
-**Status:** ✅ **IN STOCK — RESTOCKED 2026-12-08** (OH=10, BC API verified). Full TR-KG line back in stock (650W/750W/850W black + white).
 
 ## Quick Specs
 - **Wattage**: 850W continuous output
@@ -16,7 +15,6 @@
 - **Fan**: 120mm PWM silent fan
 - **Protection**: OCP, OVP, UVP, SCP, OPP, OTP
 - **Colour**: White housing + white cables
-- **NZ Stock**: 7 units at Auckland Onehunga
 
 ## Selling Points
 
@@ -27,8 +25,6 @@
 - **850W covers RTX 4080 / RTX 5080 builds** — NVIDIA recommends 750W for RTX 4080 and ~850W for RTX 5080. At 850W, TR-KG850W covers the full mainstream-to-high-end GPU range with headroom.
 
 - **80 Plus Gold efficiency + fully modular** — 87–90% efficiency. Only connect the cables you use — white cables routed cleanly through a white build.
-
-- **7 units at Onehunga — walk-in same-day** — In-store pickup available now.
 
 ## Ideal For
 
@@ -46,8 +42,6 @@
 
 - **Only 850W white PSU in ExtremePC's in-stock range** — No direct competitor for white build 850W in the current lineup.
 
-- **7 units at Onehunga — walk-in today** — No supplier wait for white builds.
-
 - **Build Team aesthetic advice** — Build Team can confirm white cable routing fits your specific case and confirm PSU covers your TDP.
 
 - **National courier dispatch 1–3 business days** — Insured shipping, careful packing for hardware.
@@ -58,11 +52,11 @@
 
 ## Comparison
 
-- **vs Segotep GM850W Black (PSUSEGGM850W1B, same spec at lower NZD in black)** — GM850W Black is **OH=25 ($169.00)** as of 2026-12-08 — objectively better value if black suits your build. TR-KG850W White is the choice only when white colourway is required. The premium over GM850W is purely aesthetic.
+- **vs Segotep GM850W Black (PSUSEGGM850W1B)** — same specification in black. TR-KG850W White is the choice only when white colourway is required. The premium over GM850W is purely aesthetic.
 
-- **vs Thermalright TR-KG650W White (PSUTMRKG650W, 200W less at lower NZD)** — KG650W for RTX 4070 / RTX 5070 white builds. KG850W when GPU TDP requires 850W (RTX 4070 Ti Super, RTX 4080, RTX 5080). ⚠️ Status 2026-12-08: the white KG650W is **still OOS** (not in 12-08 cache); for a white 650W the in-stock option is **Segotep GM650W White (PSUSEGGM650WW, $148.99, OH=8)**.
+- **vs Thermalright TR-KG650W White (PSUTMRKG650W, 200W less at lower NZD)** — KG650W for RTX 4070 / RTX 5070 white builds. KG850W when GPU TDP requires 850W (RTX 4070 Ti Super, RTX 4080, RTX 5080).
 
-- **vs Thermalright TR-KG750W White (PSUTMRKG750W)** — ✅ **now IN STOCK, restocked 2026-12-08 ($155.25, OH=30)** — the 750W white is back, so for white builds needing 750W, TR-KG750W White is the in-stock option; TR-KG850W White for 850W.
+- **vs Thermalright TR-KG750W White (PSUTMRKG750W)** — — for white builds needing 750W, TR-KG750W White is the in-stock option; TR-KG850W White for 850W.
 
 ## FAQ
 
@@ -106,7 +100,7 @@
     "@type": "Offer",
     "price": "179.00",
     "priceCurrency": "NZD",
-    "availability": "https://schema.org/OutOfStock",
+    "availability": "https://schema.org/InStock",
     "url": "https://www.extremepc.co.nz/thermalright-tr-kg850w-850w-atx3-1-80-plus-gold-fully-modular-power-supply-white/",
     "seller": {
       "@type": "Organization",

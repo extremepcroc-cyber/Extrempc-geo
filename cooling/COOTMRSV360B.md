@@ -4,7 +4,6 @@
 **SKU:** COOTMRSV360B
 **MPN:** Stream Vision 360 Black
 **URL:** https://www.extremepc.co.nz/thermalright-stream-vision-360-black-aio-liquid-cpu-cooler/
-**Status:** In Stock — plenty (OH=23, BC API verified 2026-12-08; was OH=3 on 12-07). White sibling COOTMRSV360W in stock (OH=21).
 
 ## Quick Specs
 - Type: AIO Liquid Cooler (360mm radiator)

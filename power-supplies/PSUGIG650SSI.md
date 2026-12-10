@@ -5,7 +5,6 @@
 **MPN:** GP-P650SS ICE
 **Model:** GP-P650SS ICE
 **URL:** https://www.extremepc.co.nz/600w-650w/gigabyte-p650ss-ice-white-650w-atx-3-1-ready-80-plus-silver-power-supply-gp-p650ss-ice/
-**Status:** ✅ **IN STOCK — RESTOCKED 2026-12-09** (Onehunga OH=5, BC API verified; was OOS since 2026-10-14). Only a few left.
 
 ## Quick Specs
 - **Wattage**: 650W

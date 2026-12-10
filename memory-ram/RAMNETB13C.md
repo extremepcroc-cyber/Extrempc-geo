@@ -1,7 +1,6 @@
 # Netac Basic 16GB DDR4-3200 SODIMM Laptop RAM
 
 **Price:** $315 inc GST
-**Stock:** 23 units in stock (Onehunga: 9)
 **SKU:** RAMNETB13C
 **MPN:** NTBSD4N32SP-16
 **URL:** https://www.extremepc.co.nz/netac-basic-16gb-ddr4-3200-c22-sodimm-lifetime-wty/
@@ -16,7 +15,6 @@
 - **Profile**: JEDEC standard 3200 — boots out of the box on compatible laptops
 - **Compatibility**: Intel 10th–11th Gen mobile, AMD Ryzen 4000–5000 mobile, business laptops with DDR4 slots
 - **Warranty**: Lifetime warranty via ExtremePC NZ
-- **NZ Stock**: 9 units at Auckland Onehunga
 
 ## Selling Points
 

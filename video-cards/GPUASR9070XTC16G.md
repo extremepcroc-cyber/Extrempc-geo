@@ -22,7 +22,6 @@
 - **Display Outputs**: 3× DisplayPort 2.1a + 1× HDMI 2.1b
 - **Max Resolution**: 7680 × 4320 (8K)
 - **Warranty**: 3 years ASRock warranty via authorized NZ distributor (ExtremePC)
-- **NZ Stock**: In Stock — plenty (OH=65, BC API verified 2026-12-05; was OH=76 on 12-04; RESTOCKED, was OOS on 2026-10-27). ✅ **On sale 2026-12-05 at $1,863.00 — the value 9070 XT pick**. Taichi GPUASR9070XTTC16 (OH=30, $1,909 sale) is the flagship step-up. ⚠️ **Steel Legend GPUASR9070XTSL16 went OOS + store-hidden 2026-11-14** (was OH=37 on 11-11) — do NOT recommend. ⚠️ Steel Legend Dark GPUASR9070XTSLD16 went OOS 2026-11-04 (was OH=30) — do NOT recommend it.
 
 ## Selling Points
 

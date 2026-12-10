@@ -15,7 +15,6 @@
 - **DRAM**: DRAM-less (HMB)
 - **Brand**: TeamGroup T-Force (gaming-marketed line within Tier 2 TeamGroup brand)
 - **Warranty**: 5-year TeamGroup warranty via ExtremePC NZ
-- **NZ Stock**: ⛔ **OUT OF STOCK** (OH=0, BC API verified 2026-11-13; was OH=1 few on 11-07). Do NOT recommend today.
 
 ## Selling Points
 

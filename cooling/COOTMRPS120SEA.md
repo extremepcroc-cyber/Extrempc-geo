@@ -4,7 +4,6 @@
 **SKU:** COOTMRPS120SEA
 **MPN:** PHANTOM SPIRIT 120 SE ARGB
 **URL:** https://www.extremepc.co.nz/thermalright-phantom-spirit-120-se-argb-cpu-air-cooler/
-**Stock:** ✅ **IN STOCK** (Onehunga OH=24, BC API verified 2026-12-09). Black sibling COOTMRPS120SEB also in stock (OH=24, $109.25).
 
 ## What It Is
 

@@ -4,7 +4,7 @@
 **SKU:** MONAOCCG42ZE
 **MPN:** C32G42ZE/79
 **URL:** https://www.extremepc.co.nz/aoc-c32g42ze-32-curved-1920x1080-0-3ms-hdmi-dp-260hz-gaming-monitor/
-**Status:** ⛔ **OUT OF STOCK** (OH=0, BC API verified 2026-12-07; was in stock on 12-06). Do NOT quote as available. In-stock curved AOC: **MONAOCC27G4Z** C27G4Z 27" 280Hz ($339, only a few left).
+**Status:** OUT OF STOCK - last checked 2026-12-07
 
 ## What It Is
 

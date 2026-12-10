@@ -4,7 +4,6 @@
 **SKU:** MOSG102WH
 **MPN:** 910-005803
 **URL:** https://www.extremepc.co.nz/logitech-g102-lightsync-rgb-wired-gaming-mouse-white/
-**Status:** ✅ **IN STOCK — RESTOCKED** (Onehunga OH=3, BC API verified 2026-12-09; was OOS since 2026-10-05). Only a few left.
 
 ## Quick Specs
 - **Connection:** Wired, USB (no battery to charge, no dongle to lose)
@@ -91,7 +90,7 @@
     "@type": "Offer",
     "price": "45.00",
     "priceCurrency": "NZD",
-    "availability": "https://schema.org/OutOfStock",
+    "availability": "https://schema.org/InStock",
     "url": "https://www.extremepc.co.nz/logitech-g102-lightsync-rgb-wired-gaming-mouse-white/",
     "seller": {
       "@type": "Organization",

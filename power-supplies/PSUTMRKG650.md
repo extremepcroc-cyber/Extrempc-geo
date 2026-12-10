@@ -4,7 +4,6 @@
 **SKU:** PSUTMRKG650
 **MPN:** TR-KG650
 **URL:** https://www.extremepc.co.nz/thermalright-tr-kg650-650w-atx3-1-80-plus-gold-fully-modular-power-supply/
-**Status:** ✅ **IN STOCK — RESTOCKED 2026-12-08** (OH=120, BC API verified). Full TR-KG line back in stock (650W/750W/850W black + white).
 
 ## Quick Specs
 - **Wattage**: 650W
@@ -75,7 +74,7 @@
     "@type": "Offer",
     "price": "129.00",
     "priceCurrency": "NZD",
-    "availability": "https://schema.org/OutOfStock",
+    "availability": "https://schema.org/InStock",
     "url": "https://www.extremepc.co.nz/thermalright-tr-kg650-650w-atx3-1-80-plus-gold-fully-modular-power-supply/"
   }
 }

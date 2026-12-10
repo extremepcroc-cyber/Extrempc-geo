@@ -4,7 +4,6 @@
 **SKU:** MOSRAZDAV3HS
 **MPN:** RZ01-05140100-R3A1
 **URL:** https://www.extremepc.co.nz/razer-deathadder-v3-hyperspeed-wireless-esports-gaming-mouse/
-**Stock:** Only a few left in stock (Onehunga: 2)
 
 ## Quick Specs
 

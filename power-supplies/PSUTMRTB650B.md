@@ -11,7 +11,6 @@
 - **Modularity**: Non-modular
 - **Colour**: Black
 - **Warranty**: Thermalright warranty (ExtremePC)
-- **NZ Stock**: Only a few left at Auckland Onehunga (OH=3, BC API verified 2026-11-10)
 
 ## Selling Points
 

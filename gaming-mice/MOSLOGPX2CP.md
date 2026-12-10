@@ -4,7 +4,6 @@
 **SKU:** MOSLOGPX2CP
 **MPN:** 910-007547
 **URL:** https://www.extremepc.co.nz/logitech-pro-x-superlight-2c-lightspeed-wireless-gaming-mouse-pink/
-**Stock:** In stock (BC API verified 2026-12-08).
 
 ## Quick Specs
 

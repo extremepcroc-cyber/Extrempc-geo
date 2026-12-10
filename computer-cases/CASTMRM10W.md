@@ -14,7 +14,6 @@
 - PSU support: ATX (not included)
 - Drive bays: 2× 3.5" + 2× 2.5"
 - Front I/O: USB 3.0 × 2, USB-C, HD Audio
-- NZ Stock: In stock Onehunga — 24 units available
 
 ## Selling Points
 
@@ -28,7 +27,7 @@
 
 ## Ideal For
 
-- **White gaming build showcases** — Thermalright Peerless Assassin White + TL-M10 White + white GPU + ARGB RAM in a white TG M-ATX chassis. 24 units at Onehunga means reliable availability for build orders, group buys, or any time the white build trend peaks.
+- **White gaming build showcases** — Thermalright Peerless Assassin White + TL-M10 White + white GPU + ARGB RAM in a white TG M-ATX chassis.
 
 - **Content creators and streamers** who want a white desk aesthetic where the PC is visible on camera. 3 pre-installed ARGB fans create an immediate visual payoff without a fan installation step.
 

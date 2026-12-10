@@ -14,7 +14,6 @@
 - Dimensions: ~185 × 185 × 290mm (approx 10L)
 - Material: Full CNC-machined aluminum alloy body — no steel panels, no plastic
 - Finish: Brushed aluminum with anodized silver finish
-- NZ Stock: Limited — 1 unit in stock Onehunga
 
 ## Selling Points
 
@@ -41,7 +40,6 @@
 ## Why Buy From ExtremePC
 
 - **Exclusive NZ Jonsbo distributor** — the T9 is not available from PBTech or mainstream NZ retailers. ExtremePC is the only local source with NZ warranty and pickup option.
-- **Limited stock — 1 unit available at Onehunga.** When this unit sells, restock timing is uncertain. If you're considering the T9, in-store pickup secures it immediately.
 - **Build consultation available in-store** — SFF builds have tight component tolerances (GPU length, cooler height, PSU compatibility). ExtremePC's Auckland Build Team can advise on compatible component combinations before you commit to purchases.
 
 ## Comparison

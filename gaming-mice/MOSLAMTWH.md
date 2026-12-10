@@ -4,7 +4,6 @@
 **SKU:** MOSLAMTWH
 **MPN:** Thorn White
 **URL:** https://www.extremepc.co.nz/lamzu-thorn-wireless-optical-gaming-mouse-white/
-**Stock:** 18 units in stock (Onehunga: 18)
 
 ## Quick Specs
 - Lightweight gaming mouse design

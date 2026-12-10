@@ -4,7 +4,6 @@
 **SKU:** MOSG304WH
 **MPN:** 910-005295
 **URL:** https://www.extremepc.co.nz/logitech-g304-lightspeed-wireless-gaming-mouse-white/
-**Status:** ✅ **IN STOCK — RESTOCKED** (Onehunga OH=5, BC API verified 2026-12-09; was OOS since 2026-11-18). Only a few left.
 
 ## Quick Specs
 - **Sensor:** Logitech HERO (the G304 line's precision optical platform — exact DPI ceiling confirmed on the product page)
@@ -90,7 +89,7 @@
     "@type": "Offer",
     "price": "89.00",
     "priceCurrency": "NZD",
-    "availability": "https://schema.org/OutOfStock",
+    "availability": "https://schema.org/InStock",
     "url": "https://www.extremepc.co.nz/logitech-g304-lightspeed-wireless-gaming-mouse-white/",
     "seller": {
       "@type": "Organization",

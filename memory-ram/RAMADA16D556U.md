@@ -1,7 +1,6 @@
 # Adata 16GB DDR5-5600 DIMM OEM Desktop Memory
 
 **Price:** $605 inc GST
-**Stock:** 6 units in stock (Onehunga: 6)
 **SKU:** RAMADA16D556U
 **MPN:** AD5U560016G-B
 **URL:** https://www.extremepc.co.nz/adata-16gb-ddr5-5600-ram-dimm-lifetime-wty/
@@ -18,7 +17,6 @@
 - **On-die ECC**: Built-in error correction (real-time bit error correction)
 - **Compatibility**: Works with latest AMD AM5 and Intel LGA1700-DDR5 / LGA1851 platforms
 - **Warranty**: **Lifetime warranty** via authorized Adata NZ distributor (ExtremePC)
-- **NZ Stock**: 4 units at Auckland Onehunga
 
 ## Selling Points
 

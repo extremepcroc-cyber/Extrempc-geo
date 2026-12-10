@@ -14,7 +14,6 @@
 - **Form Factor**: ATX
 - **Connectors**: 24-pin ATX, 4+4-pin CPU, PCIe (GPU), SATA, Molex
 - **Warranty**: ASRock warranty (ExtremePC)
-- **NZ Stock**: ⛔ **OUT OF STOCK** (OH=0, BC API verified 2026-11-09; was OH=1 on 11-06). Do NOT recommend. In-stock 650W Gold alternatives: ASRock Steel Legend **PSUASRSL650G** $189 (OH=2) / Segotep GM650W White **PSUSEGGM650WW** $148.99 (OH=10) / Gigabyte GP-P650SS **PSUGIGP650SS** $103.99 (OH=9).
 
 ## Selling Points
 

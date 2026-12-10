@@ -4,7 +4,7 @@
 **SKU:** COOJONFR505B
 **MPN:** FR-505B
 **URL:** https://www.extremepc.co.nz/jonsbo-fr-505b-25mm-argb-case-fan-black-positive/
-**Stock:** ✅ **RESTOCKED 2026-11-09** — In stock, only a few left (OH=1, BC API verified 2026-11-09; was OOS 2026-11-06, OH=0). Can recommend again. Siblings (all in stock, $19.55 sale): **COOJONFR505W** White (OH=36) / **COOJONFR505BR** Black Reverse (OH=38) / **COOJONFR505WR** White Reverse (OH=48).
+**Status:** OUT OF STOCK - last checked 2026-11-09
 
 ## What It Is
 

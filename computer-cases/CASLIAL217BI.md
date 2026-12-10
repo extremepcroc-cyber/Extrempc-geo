@@ -18,7 +18,6 @@
 - Included fans: 2× 140mm front + 1× 140mm rear (PWM)
 - PSU: ATX (not included)
 - Colour: Black (INF = Infinity Mirror variant)
-- NZ Stock: OUT OF STOCK (OH=0, BC API verified 2026-10-30; was OH=1 on 10-29)
 
 ## Selling Points
 

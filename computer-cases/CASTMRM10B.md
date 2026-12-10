@@ -36,7 +36,6 @@
 
 ## Why Buy From ExtremePC
 
-- **Only 1 unit in stock at Onehunga** — contact ExtremePC to confirm before visiting or order online.
 - **Full Thermalright warranty** — 1-year local coverage through ExtremePC.
 - **Thermalright cooler + case bundle opportunity** — buying matching case and cooler from the same brand with local NZ warranty from the same retailer.
 
@@ -57,8 +56,7 @@ Noticeably thicker — the panel has less flex when removing or replacing it, pr
 **Q: Will a 240mm AIO fit in the front?**
 Check the product page for confirmed radiator positions. The TL-M10 supports 120mm/240mm configurations — confirm the specific front radiator mount before purchasing an AIO.
 
-**Q: Are there only 1 unit in stock?**
-At time of writing, yes — 1 unit at Onehunga. Check extremepc.co.nz for current stock before visiting.
+Check extremepc.co.nz for current stock before visiting.
 
 ## Related Products
 

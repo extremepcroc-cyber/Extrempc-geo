@@ -15,7 +15,6 @@
 - **Connectors**: 24-pin ATX, 2× 4+4-pin EPS CPU, 2× PCIe 6+2-pin (GPU), SATA, Molex
 - **Fan**: 120mm silent fan
 - **Protection**: OCP, OVP, UVP, SCP, OPP, OTP
-- **NZ Stock**: 5 units at Auckland Onehunga
 
 ## Selling Points
 
@@ -24,8 +23,6 @@
 - **Fully modular — zero cable clutter for clean builds** — All cables are removable. Run only the cables you actually need: 24-pin, CPU EPS, PCIe for GPU, and selected SATA/Molex. No bundled cable mass stuffed into the case. For compact mid-towers and micro-ATX builds where cable management space is limited, fully modular is a significant build quality upgrade over semi-modular or non-modular PSUs.
 
 - **650W — sufficient for mainstream RTX 40/50 series gaming builds** — NVIDIA recommends 650W for RTX 4070 / RTX 5070 class systems. A typical mid-range gaming PC (Intel Core i5 / AMD Ryzen 5 + RTX 4070) draws 350–450W under gaming load, leaving comfortable headroom in a 650W supply. Not for RTX 4090 / 5090 (requires 850W+).
-
-- **5 units at Auckland Onehunga — walk-in same-day pickup** — PSU availability for urgent builds and repairs. In-store stock means no wait for same-day PC assembly.
 
 ## Ideal For
 
@@ -41,8 +38,6 @@
 
 ## Why Buy From ExtremePC
 
-- **5 units at Onehunga — same-day walk-in** — No pre-order wait. Available now for build-day pickup.
-
 - **Build Team recommendation** — Build Team can confirm this PSU is appropriate for your GPU selection and total system TDP before you buy.
 
 - **On Sale** — Currently discounted. Check the product page for current pricing.
@@ -55,7 +50,7 @@
 
 ## Comparison
 
-- **vs Thermalright TR-KG650W White (PSUTMRKG650W, same wattage/efficiency/price)** — Identical specification tier (650W, 80+ Gold, fully modular, ATX3.1) and same NZD. Key difference: Segotep GM650W is Black (standard); Thermalright KG650W is White (for white aesthetic builds). Choose by case/build colour theme. ⚠️ Status 2026-11-04: **both the white KG650W (PSUTMRKG650W) and this black Segotep GM650W (PSUSEGGM650WB) are OOS** — the in-stock 650W-class white option is **Segotep GM650W White (PSUSEGGM650WW, OH=10)**.
+- **vs Thermalright TR-KG650W White (PSUTMRKG650W, same wattage/efficiency/price)** — Identical specification tier (650W, 80+ Gold, fully modular, ATX3.1) and same NZD. Key difference: Segotep GM650W is Black (standard); Thermalright KG650W is White (for white aesthetic builds). Choose by case/build colour theme.
 
 - **vs Segotep GM850W 850W (PSUSEGGM850WB, +200W at modest NZD premium)** — For RTX 4070 Ti Super / RTX 5070 Ti or future GPU upgrades, 850W provides meaningful headroom. At modest NZD premium, 850W is worth considering unless budget is the hard constraint.
 

@@ -19,7 +19,6 @@
 - **PCIe**: PCIe 5.0 for GPU and storage
 - **AM5 platform features**: AMD EXPO, Precision Boost Overdrive, Curve Optimizer, AMD Ryzen Master
 - **Warranty**: 3 years AMD warranty via authorized NZ distributor (ExtremePC)
-- **NZ Stock**: We have plenty in stock (OH=6, BC API verified 2026-12-07; was OH=4 on 12-06, OH=40 on 11-06)
 
 ## Selling Points
 
@@ -90,9 +89,6 @@
 
 - **Q: First boot taking forever — is this normal?**
   A: Yes. AM5 boards perform DDR5 memory training on first boot which can take 1–3 minutes (sometimes longer). Subsequent boots are normal. If first boot takes 5+ minutes without screen output, check RAM seating.
-
-- **Q: Stock at Onehunga is only 1 unit — is more coming?**
-  A: Budget AM5 chips can be supply-limited. If sold out, ETA is typically 1–2 weeks from distributor. Email ExtremePC services to confirm.
 
 - **Q: Can I pick up today from Auckland?**
   A: Yes if the unit is still in stock. Call ahead to confirm before visiting.

@@ -4,7 +4,6 @@
 **SKU:** PSUGIGP650SS
 **MPN:** GP-P650SS
 **URL:** https://www.extremepc.co.nz/gigabyte-gp-p650ss-650w-80plus-silver-power-supply/
-**Status:** In Stock — Plenty in stock (OH=9, BC API verified 2026-11-16)
 
 ## Quick Specs
 - **Wattage**: 650W

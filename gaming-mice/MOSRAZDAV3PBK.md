@@ -4,7 +4,6 @@
 **SKU:** MOSRAZDAV3PBK
 **MPN:** RZ01-04630100-R3A1
 **URL:** https://www.extremepc.co.nz/razer-deathadder-v3-pro-ergonomic-wireless-gaming-mouse-ap-packaging/
-**Stock:** Only a few left (Onehunga: 2)
 
 ## Quick Specs
 - **Sensor:** Razer Focus Pro 30K optical — 30,000 DPI, 750 IPS tracking, 50G acceleration, with Smart Tracking that lowers polling when idle to cut power draw

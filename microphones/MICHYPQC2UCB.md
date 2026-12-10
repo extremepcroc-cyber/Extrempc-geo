@@ -4,7 +4,7 @@
 **SKU:** MICHYPQC2UCB
 **MPN:** 872V1AA
 **URL:** https://www.extremepc.co.nz/hyperx-quadcast-2-usb-gaming-microphone-black/
-**Status:** ⛔ **OUT OF STOCK** (OH=0, BC API verified 2026-12-07; entire QuadCast 2 line OOS). Do NOT quote as available. In-stock alternatives: Elgato Wave:3 **MICELGW3USBB** ($230 sale, OH=2) / Razer Seiren V3 Mini **MICRAZSV3MNB** ($69 sale, OH=5).
+**Status:** OUT OF STOCK - last checked 2026-12-07
 
 ## Quick Specs
 - **Type**: USB-C standalone condenser microphone

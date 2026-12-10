@@ -4,7 +4,6 @@
 **SKU:** MOSLAMMXPU
 **MPN:** Maya X Purple Shadow
 **URL:** https://www.extremepc.co.nz/lamzu-maya-x-wired-wireless-optical-gaming-mouse-purple-shadow/
-**Stock:** Only a few left (Onehunga: 4, BC API verified 2026-11-11)
 
 ## Quick Specs
 - Lightweight gaming mouse design

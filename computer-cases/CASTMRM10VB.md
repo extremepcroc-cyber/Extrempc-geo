@@ -15,7 +15,6 @@
 - PSU support: ATX (not included)
 - Drive bays: 2× 3.5" + 2× 2.5"
 - Front I/O: USB 3.0 × 2, USB-C, HD Audio
-- NZ Stock: In stock Onehunga — 10 units available
 
 ## Selling Points
 

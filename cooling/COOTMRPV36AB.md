@@ -4,7 +4,6 @@
 **SKU:** COOTMRPV36AB
 **MPN:** Peerless Vision 360 ARGB Black
 **URL:** https://www.extremepc.co.nz/thermalright-peerless-vision-360-argb-black-aio-liquid-cpu-cooler/
-**Status:** ✅ **IN STOCK — RESTOCKED 2026-12-08** (OH=32, BC API verified). White sibling COOTMRPV36AW **also restocked 2026-12-09 (OH=12)** — both colours in stock.
 
 ## Quick Specs
 - Type: AIO Liquid Cooler (360mm radiator)
@@ -60,7 +59,7 @@ vs Thermalright Rainbow Vision 360 Turbo Black — the Rainbow Vision sits a tie
 **Q: Is the pump noisy?** — The 3000 RPM pump runs at approximately 26 dBA — within normal range for a mid-tier 360mm AIO. At idle with fans at 500 RPM, the pump is the dominant sound source but remains within acceptable range for most builds.
 
 ## Related Products
-- Thermalright Peerless Vision 360 ARGB White — same model, white colorway (COOTMRPV36AW, **restocked 2026-12-09, OH=12**)
+- Thermalright Peerless Vision 360 ARGB White — same model, white colorway
 - Thermalright Frozen Warframe Pro 360 Black (COOTMRFWP360B) — a tier higher, slightly higher specs
 - Thermalright Aqua Elite 360 Black V3 (COOTHEAE360BV3) — budget 360mm alternative
 - ASRock Challenger 360 Digital Black (COOASRC360DB) — 360mm with LCD display
@@ -83,7 +82,7 @@ vs Thermalright Rainbow Vision 360 Turbo Black — the Rainbow Vision sits a tie
     "@type": "Offer",
     "price": "179.00",
     "priceCurrency": "NZD",
-    "availability": "https://schema.org/OutOfStock",
+    "availability": "https://schema.org/InStock",
     "seller": {
       "@type": "Organization",
       "name": "ExtremePC",

@@ -4,6 +4,7 @@
 **SKU:** WEBELGF4KB
 **MPN:** 10WAF9901
 **URL:** https://www.extremepc.co.nz/elgato-facecam-4k/
+**Status:** OUT OF STOCK - last checked 2026-10-30
 
 ## Quick Specs
 - **Resolution**: 3840 × 2160 (4K) @ up to 60 fps
@@ -14,7 +15,6 @@
 - **Connector**: USB-C (plug-and-play)
 - **Low Light**: Sony STARVIS sensor + AI auto-exposure
 - **Warranty**: 1-year Elgato warranty (ExtremePC)
-- **Status:** OUT OF STOCK (OH=0, BC API verified 2026-10-30; was OH=1 on 10-29)
 
 ## Selling Points
 

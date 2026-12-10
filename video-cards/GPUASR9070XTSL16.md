@@ -4,6 +4,7 @@
 **SKU:** GPUASR9070XTSL16
 **MPN:** RX9070XT SL 16G
 **URL:** https://www.extremepc.co.nz/asrock-radeon-rx-9070-xt-16gb-steel-legend-graphics-card-1/
+**Status:** OUT OF STOCK - last checked 2026-11-14
 
 ## Quick Specs
 - **GPU**: AMD Radeon RX 9070 XT (RDNA 4 architecture)
@@ -22,13 +23,10 @@
 - **Recommended PSU**: 800W minimum
 - **Display Outputs**: 3× DisplayPort 2.1a + 1× HDMI 2.1b
 - **Warranty**: 3 years ASRock warranty via authorized NZ distributor (ExtremePC)
-- **NZ Stock**: ⛔ **OUT OF STOCK + storefront hidden (is_visible=false, BC API verified 2026-11-14; was OH=37 on 11-10).** Do NOT recommend. In-stock 9070 XT (BC verified 2026-11-14): **Challenger GPUASR9070XTC16G** $1,713.50 sale (OH=85, value pick) / **Taichi GPUASR9070XTTC16** $1,840 sale (OH=40, flagship) / **GRE 12GB GPUASR9070GSLD12** $1,207.50 sale (OH=20).
 
 ## Selling Points
 
 - **Premium ASRock Steel Legend AIB build at the value-premium GPU tier** — Reinforced metal frame, 2oz Copper PCB, matte black PCB, Dr.MOS power stages, SP-Cap with low ESR, premium power chokes, high-density glass fabric PCB. Engineering quality typically reserved for flagship-tier cards on other AIBs, applied to the RX 9070 XT.
-
-- **OUT OF STOCK + storefront hidden (BC API verified 2026-11-14)** — was 37 units at Auckland Onehunga on 11-10. For premium-tier 1440p ultra / 4K-with-upscaling builds, Challenger GPUASR9070XTC16G ($1,713.50 sale, OH=85) is the in-stock 16GB 9070 XT pick; Taichi GPUASR9070XTTC16 ($1,840 sale, OH=40) is the flagship step-up.
 
 - **Polychrome SYNC ARGB with LED switch + ARGB header** — Customizable RGB with hardware on/off switch. ARGB header chains additional RGB strips for unified showcase build lighting. Best results paired with ASRock motherboards for Polychrome SYNC software unification.
 
@@ -66,7 +64,7 @@
 
 ## Comparison
 
-- **vs ASRock RX 9070 XT 16GB Challenger (GPUASR9070XTC16G, standard variant)** — Same chipset, same 16GB. Challenger has standard cooler, no RGB, standard PCB. Steel Legend adds Polychrome SYNC RGB, reinforced metal frame, premium PCB components, refined cooling. Performance is essentially identical at chipset level (same 2970 MHz boost); Steel Legend wins on thermals, build quality, aesthetic. ⚠️ **Steel Legend OOS + store-hidden (2026-11-14)** — Challenger ($1,713.50 sale, OH=85) is the available 16GB 9070 XT.
+- **vs ASRock RX 9070 XT 16GB Challenger (GPUASR9070XTC16G, standard variant)** — Same chipset, same 16GB. Challenger has standard cooler, no RGB, standard PCB. Steel Legend adds Polychrome SYNC RGB, reinforced metal frame, premium PCB components, refined cooling. Performance is essentially identical at chipset level (same 2970 MHz boost); Steel Legend wins on thermals, build quality, aesthetic.
 
 - **vs ASRock RX 9060 XT 16GB Steel Legend (GPUASR9060XTSL16, step down with same Steel Legend tier)** — RX 9060 XT has 32 CUs (half), 128-bit bus, ~30–40% less performance. Same Steel Legend build quality philosophy. For 1080p ultra at premium build, 9060 XT Steel Legend; for 1440p ultra at premium build, this 9070 XT Steel Legend.
 

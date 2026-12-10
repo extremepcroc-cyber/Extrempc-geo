@@ -15,13 +15,10 @@
 - PSU support: ATX (not included)
 - Drive bays: 2× 3.5" + 2× 2.5"
 - Front I/O: USB 3.0 × 2, USB-C, HD Audio
-- NZ Stock: In stock Onehunga — 22 units available
 
 ## Selling Points
 
 - **3.5" IPS LCD front panel with 3× ARGB fans in a white M-ATX case — a combination that doesn't exist elsewhere in the NZ market at this tier.** White cases with integrated front-panel LCD displays are uncommon. Lian Li's O11 Vision with display is ATX and positioned at a higher price bracket.
-
-- **22 units at Onehunga — reliable stock depth for a premium feature product.** High stock in a mid-premium product suggests strong and consistent demand. Builders don't need to rush a decision or compromise on colour.
 
 - **All the features of TL-M10 White plus the LCD.** The Vision White carries the complete standard TL-M10 White specification — 3× ARGB fans, 4mm TG, 165mm CPU clearance, 330mm GPU, USB-C — and adds the LCD as the single upgrade.
 

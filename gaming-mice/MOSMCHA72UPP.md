@@ -4,7 +4,7 @@
 **SKU:** MOSMCHA72UPP
 **MPN:** MC-A7V2-13
 **URL:** https://www.extremepc.co.nz/mchose-a7-v2-ultra-wireless-lightweight-gaming-mouse-pink/
-**Status:** ⛔ **OUT OF STOCK** (not in 2026-12-08 cache, BC API verified). **ENTIRE A7 V2 Ultra+ family OOS: black/pink/rose all absent from 12-08 cache.** Do NOT quote any A7 V2 Ultra+ color as available.
+**Status:** OUT OF STOCK - last checked 2026-12-08
 
 ## Quick Specs
 - **Connection:** Wireless — 2.4 GHz via USB dongle + USB-C wired/charging

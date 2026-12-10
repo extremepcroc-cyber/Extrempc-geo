@@ -1,12 +1,10 @@
 # ASRock Intel Arc B570 Challenger 10GB OC GDDR6 Graphics Card B570 CL 10GO
 
-> ⛔ **OUT OF STOCK as of 2026-12-07** (OH=0, BC API verified). Do NOT quote as available. Entire Intel Arc line (B570 + B580) is now OOS.
-
 **Price:** $517.50 inc GST (on sale 2026-12-05; BC API verified 2026-12-05)
-**Stock:** ⛔ OUT OF STOCK (OH=0, verified 2026-12-07; was OH=2 on 12-05)
 **SKU:** GPUASRB570C
 **MPN:** B570 CL 10GO
 **URL:** https://www.extremepc.co.nz/intel-arc/asrock-intel-arc-b570-challenger-10gb-oc-gddr6-graphics-card-2-slot-1x-8-pin-power-minimum-600w-psu/
+**Status:** OUT OF STOCK - last checked 2026-12-07
 
 ## Quick Specs
 - GPU: Intel Arc B570

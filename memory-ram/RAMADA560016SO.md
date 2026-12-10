@@ -1,7 +1,6 @@
 # ADATA 16GB DDR5-5600 SODIMM Laptop Memory
 
 **Price:** $529.00 inc GST
-**Stock:** 48 units in stock (Onehunga: 18)
 **SKU:** RAMADA560016SO
 **MPN:** AD5S560016G-S
 **URL:** https://www.extremepc.co.nz/adata-16gb-ddr5-5600-2048x8-sodimm-lifetime-wty-ad5s560016g-s/
@@ -17,7 +16,6 @@
 - **Form Factor**: Standard laptop SODIMM
 - **Compatibility**: Intel 13th–14th Gen mobile, Intel Core Ultra (Meteor Lake / Arrow Lake), AMD Ryzen 7000–9000 mobile, current business / gaming / mainstream laptops
 - **Warranty**: **Lifetime warranty** via ADATA NZ distributor (ExtremePC)
-- **NZ Stock**: 18 units at Auckland Onehunga
 
 ## Selling Points
 

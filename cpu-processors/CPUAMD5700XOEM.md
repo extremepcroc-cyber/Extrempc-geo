@@ -1,4 +1,4 @@
-﻿# AMD Ryzen 7 5700X — 8 Core / 16 Thread AM4 OEM (no cooler)
+# AMD Ryzen 7 5700X — 8 Core / 16 Thread AM4 OEM (no cooler)
 
 **Price:** NZD $356.50 (incl. GST, sale from $369.00) — BC API verified 2026-11-05 (new sale)
 **SKU:** CPUAMD5700XOEM
@@ -16,7 +16,6 @@
 - **Packaging**: OEM tray — no cooler, no retail box. Requires AM4-compatible cooler.
 - **Memory support**: DDR4 up to 3200 MT/s officially (higher with overclocking)
 - **Warranty**: 3 years AMD warranty via authorized NZ distributor (ExtremePC)
-- **NZ Stock**: Plenty in stock (OH=20, BC API verified 2026-11-05; was OH=25 on 11-01) — strong AM4 8-core stock at any NZ retailer
 
 ## Selling Points
 

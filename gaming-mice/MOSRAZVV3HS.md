@@ -4,7 +4,6 @@
 **SKU:** MOSRAZVV3HS
 **MPN:** RZ01-04910100-R3M1
 **URL:** https://www.extremepc.co.nz/razer-viper-v3-hyperspeed-wireless-gaming-mouse/
-**Status:** In Stock — Only a few left (OH=5, BC API verified 2026-11-16)
 
 ## Quick Specs
 - **Connection:** Wireless — Razer HyperSpeed (low-latency 2.4 GHz) + USB wired/charging

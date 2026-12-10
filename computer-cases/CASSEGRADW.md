@@ -22,8 +22,6 @@
 
 - **Supports GPUs up to 320mm and full ATX PSU — no component compatibility compromise.** The Radiant's 320mm GPU clearance covers the full range of mid-range graphics cards including compact RTX 4060 variants and RX 7600 series. Standard ATX PSU support means no additional SFX purchase required.
 
-- **17 units in stock at Onehunga — secure same-day pickup.** High local availability means the Radiant is reliable for immediate builds. No waiting on restocks or courier delays from overseas.
-
 ## Ideal For
 
 - **Budget white build starters** The Radiant gets the aesthetic baseline right at minimum cost.
@@ -36,7 +34,6 @@
 
 ## Why Buy From ExtremePC
 
-- **Same-day Onehunga pickup** — 17 units available, no backorder risk.
 - **1-year NZ warranty** — Consumer Guarantees Act coverage on a new case rather than the uncertainty of a used or grey-market import.
 
 ## Comparison

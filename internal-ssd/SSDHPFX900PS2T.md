@@ -1,7 +1,6 @@
 # HP FX900 Plus 2TB Gen4×4 NVMe M.2 SSD — R/W 7100/6300 MB/s
 
 **Price:** $759.00 inc GST
-**Stock:** 33 units in stock (Onehunga: 3)
 **SKU:** SSDHPFX900PS2T
 **MPN:** 7F618AA
 **URL:** https://www.extremepc.co.nz/hp-fx900-plus-2tb-gen4x4-nvme-m-2-ssd-plus-for-pc-and-laptops/
@@ -15,7 +14,6 @@
 - **DRAM Cache**: Yes
 - **Brand**: HP-branded (Tier 2 mainstream with corporate compliance)
 - **Warranty**: HP warranty (typically 5-year) via ExtremePC NZ
-- **NZ Stock**: 3 units at Auckland Onehunga
 
 ## Selling Points
 

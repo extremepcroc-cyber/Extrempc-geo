@@ -4,7 +4,6 @@
 **SKU:** COOTMRFWP360W
 **MPN:** Frozen Warframe Pro 360 White
 **URL:** https://www.extremepc.co.nz/thermalright-frozen-warframe-pro-360-argb-aio-liquid-cpu-cooler-white/
-**Status:** ✅ **IN STOCK — RESTOCKED 2026-12-08** (OH=12, BC API verified). Black sibling COOTMRFWP360B also restocked (OH=20).
 
 ## Quick Specs
 - Type: AIO Liquid Cooler (360mm radiator)
@@ -82,7 +81,7 @@ vs ASRock Steel Legend 360 White — the Steel Legend sits a tier higher with RG
     "@type": "Offer",
     "price": "189.00",
     "priceCurrency": "NZD",
-    "availability": "https://schema.org/OutOfStock",
+    "availability": "https://schema.org/InStock",
     "seller": {
       "@type": "Organization",
       "name": "ExtremePC",

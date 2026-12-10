@@ -1,7 +1,6 @@
 # ASRock Intel Arc B580 Challenger OC 12GB GDDR6 Graphics Card
 
 **Price:** $669 inc GST
-**Stock:** 53 units in stock (Onehunga: 23)
 **SKU:** GPUASRIB580CL12O
 **MPN:** B580 CL 12GO
 **URL:** https://www.extremepc.co.nz/shop-all/asrock-intel-arc-b580-challenger-oc-12gb-gddr6-pcie-4-0-graphics-card/
@@ -28,7 +27,6 @@
 - **Max Resolution**: 7680 × 4320 (8K)
 - **Multi-view**: Up to 4 displays
 - **Warranty**: 3 years ASRock warranty via authorized NZ distributor (ExtremePC)
-- **NZ Stock**: 24 units at Auckland Onehunga
 
 ## Selling Points
 

@@ -4,7 +4,6 @@
 **SKU:** MOSLOGG703B
 **MPN:** 910-005644
 **URL:** https://www.extremepc.co.nz/logitech-g703-hero-rgb-lightspeed-wireless-gaming-mouse-black/
-**Status:** In Stock — Only a few left (OH=3, BC API verified 2026-11-16)
 
 ## Quick Specs
 - **Sensor:** Logitech HERO (the G703 line's precision optical platform — exact DPI ceiling confirmed on the product page)

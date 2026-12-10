@@ -1,10 +1,9 @@
-﻿# AMD Ryzen 9 9950X3D — 16 Core / 32 Thread AM5 OEM (no cooler, Zen 5 + 3D V-Cache flagship)
+# AMD Ryzen 9 9950X3D — 16 Core / 32 Thread AM5 OEM (no cooler, Zen 5 + 3D V-Cache flagship)
 
 **Price:** NZD $1,276.50 (incl. GST, on sale from $1,299.01) — BC API verified 2026-11-09 (back on sale; was $1,299.01 list on 11-06; $1,253.50 sale on 11-01)
 **SKU:** CPUAMD9950X3DOEM
 **MPN:** 100-000000719
 **URL:** https://www.extremepc.co.nz/amd-ryzen-9-9950x3d-oem-16-core-32-threads-am5-cpu/
-**Status:** In Stock — we have plenty in stock (OH=15, BC API verified 2026-11-06; restocked, was OH=3 on 11-05; was OH=12 on 10-30, RESTOCKED 10-23)
 
 ## Quick Specs
 - **Architecture**: Zen 5, 4nm TSMC process, with AMD 3D V-Cache stacking
@@ -18,7 +17,6 @@
 - **Memory support**: DDR5-5600 officially (DDR5-6000+ EXPO, kits to DDR5-8000)
 - **AI Acceleration**: Built-in AI instruction set support
 - **Warranty**: 3 years AMD warranty via authorized NZ distributor (ExtremePC)
-- **NZ Stock**: 12 units at Auckland Onehunga
 
 ## Selling Points
 

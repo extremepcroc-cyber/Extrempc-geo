@@ -1,11 +1,10 @@
 # HyperX Pulsefire Haste 2 Mini Wireless Gaming Mouse — Black
 
-> ⛔ **OUT OF STOCK as of 2026-12-07** (OH=0, BC API verified; was OH=2 on 11-12). Do NOT recommend. Entire Haste 2 line (Black/White/Mini) now OOS.
-
 **Price:** $138 inc GST
 **SKU:** MOSHYPPH2MNBK
 **MPN:** 7D388AA
 **URL:** https://www.extremepc.co.nz/hyperx-pulsefire-haste-2-mini-wireless-gaming-mouse-black/
+**Status:** OUT OF STOCK - last checked 2026-12-07
 
 ## Quick Specs
 - **Connection:** Wireless — 2.4 GHz via USB dongle + USB-C wired/charging

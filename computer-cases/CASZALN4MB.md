@@ -4,6 +4,7 @@
 **SKU:** CASZALN4MB
 **MPN:** TBC
 **URL:** https://www.extremepc.co.nz/zalman-n4-rev-1-atx-mid-tower-case-black/
+**Status:** OUT OF STOCK - last checked 2026-10-31
 
 ## Quick Specs
 - Form factor: ATX mid-tower
@@ -16,7 +17,6 @@
 - Included fans: 3× 120mm ARGB fans
 - PSU: ATX (not included)
 - Colour: Black
-- NZ Stock: OUT OF STOCK (OH=0, BC API verified 2026-10-31)
 
 ## Selling Points
 

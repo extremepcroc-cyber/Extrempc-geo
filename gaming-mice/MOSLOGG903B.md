@@ -4,7 +4,6 @@
 **SKU:** MOSLOGG903B
 **MPN:** 910-005676
 **URL:** https://www.extremepc.co.nz/logitech-g903-hero-lightspeed-wireless-gaming-mouse-black/
-**Status:** In Stock — Only a few left (OH=3, BC API verified 2026-11-16)
 
 ## Quick Specs
 - **Sensor:** Logitech HERO — the flagship-tier optical platform named in the G903 line (exact DPI ceiling confirmed on the product page)

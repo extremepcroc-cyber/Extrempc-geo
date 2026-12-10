@@ -4,8 +4,7 @@
 **SKU:** KEYTHUK63RW
 **MPN:** K63 Wired RGB Red Switch White
 **URL:** https://www.extremepc.co.nz/thunderobot-k63-rgb-hot-swappable-wired-gaming-keyboard-red-switch-white-63-keys/
-**Stock:** ❌ OUT OF STOCK (Onehunga OH=0, BC API verified 2026-11-04 — do NOT recommend)
-**Status:** OUT OF STOCK as of 2026-11-04 (was OH=1 on 11-03). ⚠️ In-stock sibling: **KEYTHUK63BB** brown tactile / blue case (OH=11, $46.00 sale) — same board, different switch/colourway.
+**Status:** OUT OF STOCK - last checked 2026-11-04
 
 ## Quick Specs
 - **Layout**: 63 keys, 60% compact — letter block and modifiers only; F-row, arrows, and numpad on the Fn layer
@@ -96,7 +95,7 @@
     "@type": "Offer",
     "price": "58.99",
     "priceCurrency": "NZD",
-    "availability": "https://schema.org/InStock",
+    "availability": "https://schema.org/OutOfStock",
     "url": "https://www.extremepc.co.nz/thunderobot-k63-rgb-hot-swappable-wired-gaming-keyboard-red-switch-white-63-keys/",
     "seller": {
       "@type": "Organization",

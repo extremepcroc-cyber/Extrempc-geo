@@ -16,7 +16,6 @@
 - **Packaging**: OEM tray — no cooler, no retail box
 - **Memory support**: DDR5-5600 officially (DDR5-6000+ with AMD EXPO)
 - **Warranty**: 3 years AMD warranty via authorized NZ distributor (ExtremePC)
-- **NZ Stock**: We have plenty in stock (OH=30, BC API verified 2026-11-06; was OH=16 on 11-05)
 
 ## Selling Points
 

@@ -1,4 +1,4 @@
-﻿# AMD Ryzen Threadripper PRO 9975WX — 32 Core / 64 Thread sTR5 OEM (HEDT workstation)
+# AMD Ryzen Threadripper PRO 9975WX — 32 Core / 64 Thread sTR5 OEM (HEDT workstation)
 
 **Price:** $9399 inc GST
 **SKU:** CPUAMD9975WXO
@@ -18,7 +18,6 @@
 - **Packaging**: OEM tray — no cooler. Specialized sTR5 cooling required.
 - **PRO features**: AMD PRO Technologies (security, manageability, ECC RAM support)
 - **Warranty**: 3 years AMD warranty via authorized NZ distributor (ExtremePC)
-- **NZ Stock**: ⛔ **OUT OF STOCK** (OH=0, BC API verified 2026-11-13; was OH=1 on 11-12). Do NOT recommend today — Threadripper PRO ships in limited quantity; restock typically every 4–8 weeks.
 
 ## Selling Points
 

@@ -13,7 +13,6 @@
 - **Modularity**: Full Modular
 - **Colour**: White
 - **Warranty**: Segotep warranty (ExtremePC)
-- **NZ Stock**: ❌ **OUT OF STOCK at Onehunga (OH=0, BC API verified 2026-11-11)** — sold through in Nov. Do NOT recommend. In-stock 750W: PSUTMRKG750 TR-KG750 ($138.99) / PSUASRSL750G SL-750G ($209) / PSUGIGUD75V2 UD750GM PG5 V2 ($189).
 
 ## Selling Points
 

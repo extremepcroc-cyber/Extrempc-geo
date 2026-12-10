@@ -13,7 +13,6 @@
 - **Modularity**: Full Modular
 - **Colour**: White
 - **Warranty**: Segotep warranty (ExtremePC)
-- **NZ Stock**: ⛔ **OUT OF STOCK** — BC API verified 2026-11-05 (OH=0; was OH=2 on 2026-11-04). White 850W now unavailable — in-stock 850W alternatives: BLACK **PSUSEGGM850W1B** (Segotep GM850W Black, $169, OH=33) and **PSUTMRKG850** (Thermalright TR-KG850 850W, $169, OH=16).
 
 ## Selling Points
 
