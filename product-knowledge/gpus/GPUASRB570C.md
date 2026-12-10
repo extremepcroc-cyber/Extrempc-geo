@@ -23,7 +23,7 @@
 
 ## Why Buy From ExtremePC
 - Local NZ stock with fast availability
-- In-store pickup at Onehunga or Wellington
+- In-store pickup at Onehunga (Click & Collect is Onehunga only)
 - 3-year NZ manufacturer warranty (ASRock)
 
 > Reference card — specs derived from the product name + BC data. Confirm detailed specs (CU count, TDP, exact length) on the product page or with the store before quoting.

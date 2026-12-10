@@ -21,6 +21,6 @@ Hot-swap power supply for Cisco Catalyst 9200 series switches. Not compatible wi
 
 ## Why Buy From ExtremePC
 - Local NZ stock with fast availability
-- In-store pickup at Onehunga or Wellington
+- In-store pickup at Onehunga (Click & Collect is Onehunga only)
 - Expert build service available ($80 build fee)
 - Warranty support

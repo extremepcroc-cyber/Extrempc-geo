@@ -1,10 +1,9 @@
 # Thermalright Aqua Elite 360 Black V3 AIO Liquid CPU Cooler
 
-**Price:** $109.25 inc GST (on sale from $129.00, BC API verified 2026-12-07)
+**Price:** $109 inc GST
 **SKU:** COOTHEAE360BV3
 **MPN:** Aqua Elite 360 Black V3
 **URL:** https://www.extremepc.co.nz/thermalright-aqua-elite-360-black-argb-v3-aio-liquid-cpu-cooler/
-**Stock:** Only a few left (OH=5, BC API verified 2026-12-07; was OH=6 on 12-06)
 
 ## Quick Specs
 - Type: AIO Liquid Cooler (360mm radiator)
@@ -16,53 +15,52 @@
 - TDP Handling: up to 220W
 - Connector: ARGB 5V 3-pin + PWM 4-pin + pump 4-pin
 - Cold Plate: copper direct contact
-- Warranty: 3 years manufacturer via ExtremePC NZ
+- Warranty: Manufacturer warranty, claims handled through ExtremePC NZ (term set by the manufacturer; see the product page)
 
 ## Selling Points
 
-The Thermalright Aqua Elite 360 Black V3 is the cheapest 360mm AIO in the NZ market at its price point. The Aqua Elite series is Thermalright's budget AIO line — below the Frozen Infinity, Frozen Warframe Pro, and Peerless Vision series. The V3 revision updates the fan frames and pump block from the original Aqua Elite, with improved ARGB fan synchronization. Triple 120mm ARGB PWM fans and a 2600 RPM pump handle up to 220W TDP.
+**360mm radiator at entry tier.** The Aqua Elite series is Thermalright's budget AIO line, below the Frozen Infinity, Frozen Warframe Pro and Peerless Vision series. Three 120mm ARGB PWM fans and a 2600 RPM pump are rated for up to 220W TDP. The trade-off of the entry line is that it has no pump-head screen.
 
-Thermalright's reputation in the NZ cooling market is built on price-to-performance — the brand's air coolers (Phantom Spirit 120, Peerless Assassin 120) consistently outperform or match coolers costing twice as much. The Aqua Elite extends that value proposition into the AIO segment. The 220W TDP covers Ryzen 5 7600X and Core i5-14400F with headroom.
+**V3 revision.** V3 updates the fan frames and pump block from the original Aqua Elite, with improved ARGB fan synchronisation. Fans run from 500 to 1600 RPM under PWM control, so the cooler can slow down at light load.
 
-The black version is priced below the white version — standard across the AIO market. For black or dark builds, the Aqua Elite 360 Black is the most affordable 360mm AIO option in the NZ market. At its price point, it is the lowest entry point for 360mm liquid cooling.
+**Current socket coverage.** Intel LGA1851 and LGA1700 and AMD AM5 and AM4 are all supported, so the cooler can move with you to a new build. Check that your case takes a 360mm radiator before ordering.
 
 ## Ideal For
-- Budget builds — cheapest 360mm AIO in the NZ market
-- Entry-level gaming builds (Ryzen 5 5600X, Core i5-12400F) — 220W TDP provides more than enough headroom
-- NZ summer builds — 360mm radiator provides thermal headroom at entry pricing
-- First-time NZ PC builders wanting 360mm liquid cooling at the lowest entry point
+- An Auckland gamer on a Ryzen 5 or Core i5, 3-5 hours a day, who wants liquid cooling headroom for humid summer afternoons.
+- A first-time builder with a mid-tower that fits a 360mm radiator, putting most of the budget into the GPU.
+- A dark-themed build running 4+ hours a day where ARGB fans are part of the look.
 
 ## Why Buy From ExtremePC
-- Thermalright carries 3-year NZ warranty through ExtremePC — longest standard warranty in the budget AIO segment
-- Auckland Build Team can install the Aqua Elite with pre-applied thermal paste
-- Thermalright has the deepest AIO inventory at ExtremePC — 18 models across all price tiers
+- Click and collect at our Onehunga store; Afterpay and Zip Payment are available at online checkout.
+- Manufacturer warranty claims are handled through ExtremePC NZ, so you do not send the cooler overseas.
+- The Auckland Build Team can install the cooler as part of a build.
 
 ## Comparison
 
-vs Thermalright Aqua Elite 360 White V3 — the white version sits a tier higher with identical specs. The black version is for dark builds. Choose based on build aesthetic.
+vs Thermalright Aqua Elite 360 White V3: identical specs in white. Choose by case colour.
 
-vs Segotep BeVere 360 ARGB Black — the BeVere sits a tier higher with identical ARGB PWM fan specs. Thermalright has 3-year warranty vs Segotep's 2-year, and established brand trust. Choose Thermalright for warranty and track record.
+vs Segotep BeVere 360 ARGB Black: a comparable 360mm ARGB AIO from Segotep. Check fan speed range and socket list on each product page.
 
-vs ASRock Pro 360 ARGB Black — the ASRock sits a tier higher with identical ARGB PWM fan specs. ASRock has longer NZ presence. Choose ASRock for track record, Thermalright for price and warranty.
+vs ASRock Pro 360 ARGB Black: ASRock's 360mm ARGB option, worth considering if the rest of the build is ASRock.
 
-vs Thermalright Aqua Elite 240 Black V3 — the 240mm version is the budget option with dual fans. The 360mm version adds a third fan and more radiator surface area. Choose 360mm if your case supports it; the thermal advantage is significant in NZ summer.
+vs Thermalright Aqua Elite 240 Black V3: two fans and a shorter radiator that fits more cases. Choose the 360mm if your case takes it.
 
 ## FAQ
 
-**Q: Is the V3 revision significantly different from the original?** — The V3 updates the fan frame design for improved ARGB sync compatibility and a revised pump block with slightly lower noise. The core specs (radiator size, TDP rating) remain the same.
+**Q: What changed in the V3 revision?** — Updated fan frames for ARGB sync compatibility and a revised pump block. Radiator size and TDP rating are unchanged.
 
-**Q: 220W TDP — is that enough for my CPU?** — 220W covers Ryzen 5 7600X (65W-105W boost) and Core i5-14400F (up to 148W boost) with margin. For Ryzen 7 9700X or Core i7-14700K, a higher-TDP-rated AIO is recommended.
+**Q: Is 220W TDP enough for my CPU?** — It covers mid-range chips such as the Ryzen 5 7600X and Core i5-14400F. For high-power Core i7 or i9 chips, choose a higher-rated cooler.
 
-**Q: Does it support LGA1851?** — Yes, the Aqua Elite V3 includes LGA1851 mounting brackets. Thermalright ships with backplates for all current Intel and AMD sockets.
+**Q: Does it support LGA1851?** — Yes, LGA1851 is in the socket list.
 
-**Q: How long is the warranty?** — Thermalright provides 3-year manufacturer warranty through ExtremePC NZ — the longest standard warranty in the budget AIO segment. ASRock and Segotep typically offer 2 years.
+**Q: How is warranty handled?** — Claims go through ExtremePC NZ. The term is set by the manufacturer; see the product page.
 
-**Q: How does the 360mm compare to the 240mm version?** — The Aqua Elite 240 Black V3 (COOTHEAE240BV3) is the budget option at its price point. The 360mm version adds a third fan and more radiator surface area. Choose 360mm if your case supports it; the thermal advantage is significant in NZ summer.
+**Q: Will it fit my case?** — The case needs a 360mm radiator mount at the top or front. Check the case specification first.
 
 ## Related Products
-- Thermalright Aqua Elite 360 White V3 (COOTHEAE360WV3) — same model, white colorway
-- Thermalright Aqua Elite 240 Black V3 (COOTHEAE240BV3) — same series, 240mm variant
-- ASRock Pro 360 ARGB Black (COOASRP360AB) — same-tier comparison
+- Thermalright Aqua Elite 360 White V3 (COOTHEAE360WV3): same model, white
+- Thermalright Aqua Elite 240 Black V3 (COOTHEAE240BV3): same series, 240mm
+- ASRock Pro 360 ARGB Black (COOASRP360AB): ASRock 360mm alternative
 
 ## Schema (JSON-LD)
 ```json
@@ -70,7 +68,7 @@ vs Thermalright Aqua Elite 240 Black V3 — the 240mm version is the budget opti
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "Thermalright Aqua Elite 360 Black V3 AIO Liquid CPU Cooler",
-  "description": "Budget 360mm AIO liquid CPU cooler with triple 120mm ARGB PWM fans, 2600 RPM pump, 220W TDP. Cheapest 360mm AIO in NZ market at its price point.",
+  "description": "360mm AIO liquid CPU cooler with three 120mm ARGB PWM fans, 2600 RPM pump, rated to 220W TDP.",
   "brand": {
     "@type": "Brand",
     "name": "Thermalright"
@@ -80,7 +78,7 @@ vs Thermalright Aqua Elite 240 Black V3 — the 240mm version is the budget opti
   "category": "Cooling > AIO Water Cooling",
   "offers": {
     "@type": "Offer",
-    "price": "129.00",
+    "price": "109.25",
     "priceCurrency": "NZD",
     "availability": "https://schema.org/InStock",
     "seller": {

@@ -89,7 +89,7 @@ The two rules worth stating here because they're load-bearing and easy to get wr
 | `cables/` | Cables (USB/HDMI/DP/power/SATA) | Accessories > Cables |
 | `gaming-chairs/` | Gaming Chairs | (LiberNovo — see `brands/LIBERNOVO.md`) |
 
-`cooling/` and `motherboards/` are reserved directory names in this table for categories not yet started — do not create them until the first GEO file for that category is written; check `find . -maxdepth 1 -type d` for the actual current directory list before assuming a category exists. `storage/` exists as an empty placeholder — do not write files into it without confirming with the store manager first. `laptops/`, `workstations/`, `business-pcs/`, `home-pcs/`, `cables/` were created 2026-11-19 (see `tools/geo-expansion-plan.md` for the per-leaf backlog).
+Do not create a directory for a category that has no GEO file yet unless the store manager asks; check `find . -maxdepth 1 -type d` for the actual current directory list before assuming a category exists. `storage/` exists as an empty placeholder — do not write files into it without confirming with the store manager first. `laptops/`, `workstations/`, `business-pcs/`, `home-pcs/`, `cables/` were created 2026-11-19 (see `tools/geo-expansion-plan.md` for the per-leaf backlog).
 
 ## Product Removed From BigCommerce Entirely (EOL)
 

@@ -21,6 +21,6 @@ AC power supply for Cisco Secure Firewall 3K series. Not compatible with standar
 
 ## Why Buy From ExtremePC
 - Local NZ stock with fast availability
-- In-store pickup at Onehunga or Wellington
+- In-store pickup at Onehunga (Click & Collect is Onehunga only)
 - Expert build service available ($80 build fee)
 - Warranty support

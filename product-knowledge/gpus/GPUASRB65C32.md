@@ -19,7 +19,7 @@
 
 ## Why Buy From ExtremePC
 - Local NZ stock with fast availability (OH=20 at Onehunga)
-- In-store pickup at Onehunga or Wellington
+- In-store pickup at Onehunga (Click & Collect is Onehunga only)
 - 3-year NZ manufacturer warranty (ASRock / Intel)
 
 > Reference card — specs derived from the product name + BC data (official ASRock/Intel page not reachable, 2026-11-01). Confirm detailed specs (TDP, connectors, exact length) on the product page or with the store before quoting.

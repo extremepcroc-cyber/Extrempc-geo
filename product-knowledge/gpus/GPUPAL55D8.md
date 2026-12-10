@@ -26,6 +26,6 @@
 
 ## Why Buy From ExtremePC
 - Local NZ stock, fast availability
-- In-store pickup at Onehunga or Wellington
+- In-store pickup at Onehunga (Click & Collect is Onehunga only)
 - Build service available ($80 build fee)
 - 3-year NZ manufacturer warranty

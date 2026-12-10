@@ -27,6 +27,6 @@ Compact Mini Tower ideal for small form factor builds. Supports GPUs up to 330mm
 
 ## Why Buy From ExtremePC
 - Local NZ stock with fast availability
-- In-store pickup at Onehunga or Wellington
+- In-store pickup at Onehunga (Click & Collect is Onehunga only)
 - Expert build service available ($80 build fee)
 - 1-year NZ warranty support

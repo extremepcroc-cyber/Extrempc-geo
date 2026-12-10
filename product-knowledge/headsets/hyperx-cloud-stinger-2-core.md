@@ -22,5 +22,5 @@ Budget-friendly wired gaming headset with DTS spatial audio. Detachable mic make
 
 ## Why Buy From ExtremePC
 - Local NZ stock with fast availability
-- In-store pickup at Onehunga or Wellington
+- In-store pickup at Onehunga (Click & Collect is Onehunga only)
 - Manufacturer warranty — exact length on the product page

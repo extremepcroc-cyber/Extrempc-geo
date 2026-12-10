@@ -22,6 +22,6 @@ Budget-friendly 650W PSU for RTX 4060/4070 and RTX 5060/5070 builds. ATX 3.1 com
 
 ## Why Buy From ExtremePC
 - Local NZ stock with fast availability
-- In-store pickup at Onehunga or Wellington
+- In-store pickup at Onehunga (Click & Collect is Onehunga only)
 - Expert build service available ($80 build fee)
 - Warranty support

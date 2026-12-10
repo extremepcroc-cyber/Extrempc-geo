@@ -21,6 +21,6 @@ Good value 750W PSU for RTX 4070/4080 and RTX 5070 builds. ATX 3.1 compliant wit
 
 ## Why Buy From ExtremePC
 - Local NZ stock with fast availability
-- In-store pickup at Onehunga or Wellington
+- In-store pickup at Onehunga (Click & Collect is Onehunga only)
 - Expert build service available ($80 build fee)
 - 5-year warranty support

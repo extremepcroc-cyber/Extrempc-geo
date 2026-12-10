@@ -21,6 +21,6 @@ Extreme high-wattage 1600W PSU for workstation and enthusiast builds. 80 Plus Pl
 
 ## Why Buy From ExtremePC
 - Local NZ stock with fast availability
-- In-store pickup at Onehunga or Wellington
+- In-store pickup at Onehunga (Click & Collect is Onehunga only)
 - Expert build service available ($80 build fee)
 - Warranty support

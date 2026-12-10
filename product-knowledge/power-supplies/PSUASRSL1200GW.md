@@ -21,6 +21,6 @@ High-wattage 1200W PSU for RTX 4090/5090 enthusiast builds. 80 Plus Gold + Cyben
 
 ## Why Buy From ExtremePC
 - Local NZ stock with fast availability
-- In-store pickup at Onehunga or Wellington
+- In-store pickup at Onehunga (Click & Collect is Onehunga only)
 - Expert build service available ($80 build fee)
 - Warranty support

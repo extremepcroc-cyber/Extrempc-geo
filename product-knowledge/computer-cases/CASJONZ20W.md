@@ -17,6 +17,6 @@ This case is available at ExtremePC in Auckland, NZ. For detailed compatibility 
 
 ## Why Buy From ExtremePC
 - Local NZ stock with fast availability
-- In-store pickup at Onehunga or Wellington
+- In-store pickup at Onehunga (Click & Collect is Onehunga only)
 - Expert build service available ($80 build fee)
 - Manufacturer warranty — exact length on the product page

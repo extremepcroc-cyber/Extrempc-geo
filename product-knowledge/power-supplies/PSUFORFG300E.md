@@ -21,6 +21,6 @@ AC power supply for multiple Fortinet FortiGate firewall models (FG-300, 301E, 4
 
 ## Why Buy From ExtremePC
 - Local NZ stock with fast availability
-- In-store pickup at Onehunga or Wellington
+- In-store pickup at Onehunga (Click & Collect is Onehunga only)
 - Expert build service available ($80 build fee)
 - Warranty support
