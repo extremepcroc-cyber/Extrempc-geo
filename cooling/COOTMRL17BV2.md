@@ -4,7 +4,6 @@
 **SKU:** COOTMRL17BV2
 **MPN:** LGA1700-BCF BLACK V2
 **URL:** https://www.extremepc.co.nz/thermalright-cpu-contact-frame-anti-bending-buckle-for-lga-1700-retrofit-kit-lga-1700-black-lga-17xx-bcf-black-v2/
-**Stock:** We have plenty in stock (Onehunga OH=50)
 
 ## Quick Specs
 - Type: CPU Contact Frame Anti-Bending Buckle
@@ -24,8 +23,8 @@
 - **Dark/monochrome setups** — builders who run black cases, dark interiors, or want RGB sync with a clean aesthetic. The black finish matches most dark themes without requiring ARGB control software.
 
 ## Why Buy From ExtremePC
-- **Local NZ stock with fast availability** — Onehunga warehouse holds plenty of units; in-store pickup at Onehunga or Wellington available.
-- **3-year NZ manufacturer warranty** — claims handled through ExtremePC, no overseas RMA shipping.
+- **Click and collect at our Onehunga store** — Afterpay and Zip Payment are available at online checkout.
+- **Local warranty handling** — Manufacturer warranty, claims handled through ExtremePC NZ (term set by the manufacturer; see the product page).
 - **Expert build service available** — the Build Team can mount the buckle and verify RAM clearance before shipping.
 
 ## Comparison

@@ -4,12 +4,11 @@
 **SKU:** COODEEK500SB
 **MPN:** AK500S Digital Black
 **URL:** https://www.extremepc.co.nz/deepcool-ak500s-digital-cpu-air-cooler-black/
-**Stock:** Only a few left in stock (Onehunga OH=2)
 
 ## Quick Specs
 - Type: Air Cooler
 - Socket Support: AMD
-- Note: Full specs (height / TDP / Intel+AMD socket list) not in local system — contact store 09 849 4888 to confirm.
+- Further specs (height / TDP / Intel+AMD socket list): see the product page
 
 ## Selling Points
 
@@ -23,8 +22,8 @@
 - **Compact builds and M-ATX cases** — single-tower design avoids RAM slot conflicts that larger dual-tower coolers cause. This is ideal for compact cases where every millimetre of clearance matters.
 
 ## Why Buy From ExtremePC
-- **Local NZ stock with fast availability** — Onehunga warehouse holds a few units; in-store pickup at Onehunga or Wellington available.
-- **3-year NZ manufacturer warranty** — claims handled through ExtremePC, no overseas RMA shipping.
+- **Click and collect at our Onehunga store** — Afterpay and Zip Payment are available at online checkout.
+- **Local warranty handling** — Manufacturer warranty, claims handled through ExtremePC NZ (term set by the manufacturer; see the product page).
 - **Expert build service available** — the Build Team can mount the cooler and verify RAM clearance before shipping.
 
 ## Comparison
@@ -37,9 +36,9 @@
 
 **Q: Does this fit my case?** — Check your case's CPU cooler clearance spec before purchase. The AK500S is a single-tower design with a compact profile; most mid-tower cases support 155mm+ but verify the exact clearance in the case product page.
 
-**Q: Is this enough for a Ryzen 7 or Core i7?** — Verify TDP rating on the product page before purchase. The pk card lists AMD as the primary socket; check current BC pricing and compatibility notes.
+**Q: Is this enough for a Ryzen 7 or Core i7?** — Verify TDP rating on the product page before purchase.
 
-**Q: Does it come with mounting hardware for both Intel and AMD?** — Verify socket support on the product page before purchase. The pk card lists AMD as the primary socket; check current BC pricing and compatibility notes.
+**Q: Does it come with mounting hardware for both Intel and AMD?** — Verify socket support on the product page before purchase.
 
 ## Related Products
 - Thermalright Assassin Spirit 120 EVO DARK (COOTMRAS120ED) — similar price tier and single-tower form factor

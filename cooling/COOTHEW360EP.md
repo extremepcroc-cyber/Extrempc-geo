@@ -4,7 +4,6 @@
 **SKU:** COOTHEW360EP
 **MPN:** W360-EPYC-SP6
 **URL:** https://www.extremepc.co.nz/cooling-devices/thermalright-w360-epyc-sp6-360mm-aio-liquid-cpu-cooler-support-amd-epyc-sp3-sp6-threadripper-tr4-tr5-threadripper-pro-tr4-pro-tr5-pro/
-**Stock:** Only a few left in stock (Onehunga OH=3)
 
 ## Quick Specs
 - Type: AIO Liquid Cooler (360mm) — Workstation/Server grade
@@ -28,12 +27,12 @@
 
 ## Ideal For
 - **Workstation builders** — Threadripper and EPYC platforms that need high-performance cooling for sustained loads. The 360mm radiator and triple fan design deliver maximum airflow without requiring an AIO.
-- **High-TDP workstation builds** — CPUs drawing 200W+ boost that need cooling headroom without paying for an AIO. The ~280W TDP rating covers these chips with margin.
+- **High-TDP workstation builds** — CPUs drawing 200W+ boost that need cooling headroom without paying for an AIO.
 - **Dark/monochrome setups** — builders who run black cases, dark interiors, or want RGB sync with a clean aesthetic. The black finish matches most dark themes without requiring ARGB control software.
 
 ## Why Buy From ExtremePC
-- **Local NZ stock with fast availability** — Onehunga warehouse holds a few units; in-store pickup at Onehunga or Wellington available.
-- **3-year NZ manufacturer warranty** — claims handled through ExtremePC, no overseas RMA shipping.
+- **Click and collect at our Onehunga store** — Afterpay and Zip Payment are available at online checkout.
+- **Local warranty handling** — Manufacturer warranty, claims handled through ExtremePC NZ (term set by the manufacturer; see the product page).
 - **Expert build service available** — the Build Team can mount the cooler and verify RAM clearance before shipping.
 
 ## Comparison
@@ -46,7 +45,7 @@
 
 **Q: Does this fit my case?** — Check your case's 360mm radiator clearance spec before purchase. The W360-EPYC is a workstation-specific design with a taller profile; most mid-tower cases support it but verify the exact clearance in the case product page.
 
-**Q: Is this enough for a Threadripper or EPYC?** — Verify TDP rating on the product page before purchase. The pk card lists AMD as the primary socket; check current BC pricing and compatibility notes.
+**Q: Is this enough for a Threadripper or EPYC?** — Verify TDP rating on the product page before purchase.
 
 ## Related Products
 - Deepcool LE720 Black (COODEELE720B) — same 360mm radiator design, black finish at lower price point

@@ -4,7 +4,6 @@
 **SKU:** COOVALAQ125W
 **MPN:** AQ125 ARGB White
 **URL:** https://www.extremepc.co.nz/valkyrie-aq125-argb-cpu-air-cooler-white/
-**Stock:** Only a few left in stock (Onehunga OH=2)
 
 ## Quick Specs
 - Type: Air Cooler (Single Tower)
@@ -14,21 +13,21 @@
 
 ## Selling Points
 
-**Budget single-tower air cooler with ARGB at value pricing** — The Valkyrie AQ125 is a budget single-tower air cooler with a 152mm fan and white finish. At entry-tier pricing, it's one of the cheapest ARGB air coolers in the NZ market for entry-level builds.
+**Budget single-tower air cooler with ARGB at value pricing** — The Valkyrie AQ125 is a budget single-tower air cooler with a 152mm fan and white finish. It's an entry-tier choice among ARGB air coolers for entry-level builds.
 
 **White finish with RGB fans** — The white variant pairs a clean aesthetic with RGB lighting at value pricing. For builders who want RGB sync without paying for a dual-tower or AIO, this is the entry point.
 
 **Single-tower design with RAM clearance** — The single-tower form factor avoids the RAM slot conflicts that larger dual-tower coolers cause. This is ideal for M-ATX builds and compact cases where every millimetre of clearance matters.
 
 ## Ideal For
-- **Budget build enthusiasts** — entry-level builds on a tight budget where an AIO or dual-tower isn't needed. The ~200W TDP rating covers mid-range CPUs with margin.
+- **Budget build enthusiasts** — entry-level builds on a tight budget where an AIO or dual-tower isn't needed.
 - **Light/white themed builds** — builders who run white cases, light interiors, or want RGB sync with a clean aesthetic. The white finish matches most light-themed setups without requiring ARGB control software.
 - **Compact builds and M-ATX cases** — single-tower design avoids RAM slot conflicts that larger dual-tower coolers cause. This is ideal for compact cases where every millimetre of clearance matters.
 - **First-time ARGB builders** — the AQ125 is a low-risk entry point into RGB air cooling at value pricing, without committing to an AIO or dual-tower premium tier.
 
 ## Why Buy From ExtremePC
-- **Local NZ stock with fast availability** — Onehunga warehouse holds a few units; in-store pickup at Onehunga or Wellington available.
-- **3-year NZ manufacturer warranty** — claims handled through ExtremePC, no overseas RMA shipping.
+- **Click and collect at our Onehunga store** — Afterpay and Zip Payment are available at online checkout.
+- **Local warranty handling** — Manufacturer warranty, claims handled through ExtremePC NZ (term set by the manufacturer; see the product page).
 - **Expert build service available** — the Build Team can mount the cooler and verify RAM clearance before shipping.
 
 ## Comparison
@@ -41,9 +40,9 @@
 
 **Q: Does this fit my case?** — Check your case's CPU cooler clearance spec before purchase. The Valkyrie AQ125 is a single-tower design with a compact profile; most mid-tower cases support 155mm+ but verify the exact clearance in the case product page.
 
-**Q: Is this enough for a Ryzen 5 or Core i5?** — The ~200W TDP rating covers mid-range CPUs (Ryzen 5, Core i5) with margin. For high-TDP chips (Ryzen 7/9, Core i7/i9 at 200W+ boost), consider a dual-tower cooler like the Peerless Assassin 120 or an AIO instead.
+**Q: Is this enough for a Ryzen 5 or Core i5?** — The TDP rating is not in our data. Check the product page before pairing it with a high-power CPU.
 
-**Q: Does it come with mounting hardware for both Intel and AMD?** — Verify socket support on the product page before purchase. The pk card lists AMD as the primary socket; check current BC pricing and compatibility notes.
+**Q: Does it come with mounting hardware for both Intel and AMD?** — Verify socket support on the product page before purchase.
 
 ## Related Products
 - Valkyrie Surge SL125 White (COOVALSSL125W) — same price tier and single-tower form factor

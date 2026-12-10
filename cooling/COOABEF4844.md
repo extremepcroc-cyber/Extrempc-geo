@@ -4,7 +4,6 @@
 **SKU:** COOABEF4844
 **MPN:** FUNCTION 4844
 **URL:** https://www.extremepc.co.nz/abee-function-4844-workstation-tower-air-cooling-radiator/
-**Stock:** Only a few left in stock (Onehunga OH=1)
 
 ## Quick Specs
 - Type: Workstation Tower Air Cooling Radiator
@@ -23,11 +22,11 @@
 ## Ideal For
 - **Workstation builders** — Threadripper and EPYC platforms that need high-performance cooling for sustained loads. The passive radiator design eliminates fan noise and maintenance requirements.
 - **Quiet environments** — home offices, server rooms, or recording environments where fan noise during idle matters. The passive radiator design is completely silent when not under load.
-- **High-TDP workstation builds** — CPUs drawing 200W+ boost that need cooling headroom without paying for an AIO. The ~280W TDP rating covers these chips with margin.
+- **High-TDP workstation builds** — CPUs drawing 200W+ boost that need cooling headroom without paying for an AIO.
 
 ## Why Buy From ExtremePC
-- **Local NZ stock with fast availability** — Onehunga warehouse holds a few units; in-store pickup at Onehunga or Wellington available.
-- **3-year NZ manufacturer warranty** — claims handled through ExtremePC, no overseas RMA shipping.
+- **Click and collect at our Onehunga store** — Afterpay and Zip Payment are available at online checkout.
+- **Local warranty handling** — Manufacturer warranty, claims handled through ExtremePC NZ (term set by the manufacturer; see the product page).
 - **Expert build service available** — the Build Team can mount the cooler and verify RAM clearance before shipping.
 
 ## Comparison
@@ -38,7 +37,7 @@
 
 **Q: Does this fit my case?** — Check your case's CPU cooler clearance spec before purchase. The Abee FUNCTION 4844 is a workstation-specific design with a taller profile; most mid-tower cases support it but verify the exact clearance in the case product page.
 
-**Q: Is this enough for a Threadripper or EPYC?** — Verify TDP rating on the product page before purchase. The pk card lists AMD as the primary socket; check current BC pricing and compatibility notes.
+**Q: Is this enough for a Threadripper or EPYC?** — Verify TDP rating on the product page before purchase.
 
 ## Related Products
 - Thermalright Peerless Assassin 120 (COOTMRPA120B) — dual-tower upgrade for high-TDP builds

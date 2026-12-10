@@ -4,7 +4,6 @@
 **SKU:** COOSEGFI6B
 **MPN:** FI6 black
 **URL:** https://www.extremepc.co.nz/segotep-fi6-argb-120mm-cpu-cooler-black-with-screen-display/
-**Stock:** Only a few left in stock (Onehunga OH=5)
 
 ## Quick Specs
 - Type: Air Cooler (tower, 120mm ARGB fan with screen display) — NOT a liquid AIO
@@ -15,7 +14,7 @@
 
 **Screen display for real-time thermal feedback** — The FI6 features a built-in screen display that shows CPU temperature, fan speed, and other metrics in real time. For NZ builders who want at-a-glance thermal feedback without checking HWiNFO or RGB control software, the display removes the need to open third-party monitoring tools during stress tests.
 
-**Black finish with ARGB fans at value pricing** — The black variant pairs a clean aesthetic with RGB lighting and screen display at entry-tier pricing, making it one of the cheapest air coolers in this class. For builders who want RGB sync without paying for an AIO or dual-tower premium tier, this is the entry point.
+**Black finish with ARGB fans at value pricing** — The black variant pairs a clean aesthetic with RGB lighting and screen display making it an entry-tier option among air coolers. For builders who want RGB sync without paying for an AIO or dual-tower premium tier, this is the entry point.
 
 **Single-tower design with RAM clearance** — The single-tower form factor avoids the RAM slot conflicts that larger dual-tower coolers cause. This is ideal for M-ATX builds and compact cases where every millimetre of clearance matters.
 
@@ -26,8 +25,8 @@
 - **First-time screen display builders** — the FI6 is a low-risk entry point into air cooling with real-time thermal feedback at value pricing, without committing to an AIO or dual-tower premium tier.
 
 ## Why Buy From ExtremePC
-- **Local NZ stock with fast availability** — Onehunga warehouse holds a few units; in-store pickup at Onehunga or Wellington available.
-- **3-year NZ manufacturer warranty** — claims handled through ExtremePC, no overseas RMA shipping.
+- **Click and collect at our Onehunga store** — Afterpay and Zip Payment are available at online checkout.
+- **Local warranty handling** — Manufacturer warranty, claims handled through ExtremePC NZ (term set by the manufacturer; see the product page).
 - **Expert build service available** — the Build Team can mount the cooler and verify RAM clearance before shipping.
 
 ## Comparison
@@ -42,9 +41,9 @@
 
 **Q: Does this fit my case?** — Check your case's CPU cooler clearance spec before purchase. The FI6 is a single-tower design with a compact profile; most mid-tower cases support 155mm+ but verify the exact clearance in the case product page.
 
-**Q: Is this enough for a Ryzen 5 or Core i5?** — The ~200W TDP rating covers mid-range CPUs (Ryzen 5, Core i5) with margin. For high-TDP chips (Ryzen 7/9, Core i7/i9 at 200W+ boost), consider a dual-tower cooler like the Peerless Assassin 120 or an AIO instead.
+**Q: Is this enough for a Ryzen 5 or Core i5?** — The TDP rating is not in our data. Check the product page before pairing it with a high-power CPU.
 
-**Q: Does it come with mounting hardware for both Intel and AMD?** — Verify socket support on the product page before purchase. The pk card lists AMD as the primary socket; check current BC pricing and compatibility notes.
+**Q: Does it come with mounting hardware for both Intel and AMD?** — Verify socket support on the product page before purchase.
 
 ## Related Products
 - Segotep FI6 ARGB 120mm CPU AIR Cooler White (COOSEGFI6W) — same design, white finish at higher price point

@@ -88,6 +88,8 @@ def lint(path):
             add('R1', 'ERROR', f'missing **{key}:** header line')
     if sku and sku.group(1).upper() != stem:
         add('R1', 'ERROR', f'SKU header {sku.group(1)} != filename {stem}')
+    if re.search(r'^\*\*Status:\*\*[^\n]*(IN STOCK|OH\s?=)', text, flags=re.M) and not re.search(r'^\*\*Status:\*\*\s*OUT OF STOCK', text, flags=re.M):
+        add('R15', 'ERROR', 'Status line used for stock level (Status is only for OOS/EOL/TOMBSTONE)')
     # R2 price format
     pm = re.search(r'^\*\*Price:\*\*\s*(.*)$', text, flags=re.M)
     price_hdr = None
@@ -119,7 +121,7 @@ def lint(path):
         if pr:
             if not re.fullmatch(r'\d+\.\d{2}', pr.group(1)):
                 add('R10', 'ERROR', f'Schema price not decimal string: {pr.group(1)}')
-            elif price_hdr is not None and round(float(pr.group(1))) != price_hdr:
+            elif price_hdr is not None and int(float(pr.group(1)) + 0.5) != price_hdr and round(float(pr.group(1))) != price_hdr:
                 add('R10', 'ERROR', f'Schema price {pr.group(1)} != header ${price_hdr}')
         oos = re.search(r'^\*\*Status:\*\*\s*OUT OF STOCK', text, flags=re.M) is not None
         av = re.search(r'schema\.org/(\w+)', sch)

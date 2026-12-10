@@ -4,27 +4,26 @@
 **SKU:** COODEE400V5B
 **MPN:** AG400V5 ARGB Black
 **URL:** https://www.extremepc.co.nz/deepcool-ag400-v5-argb-cpu-air-cooler-black/
-**Stock:** Only a few left in stock (Onehunga OH=2)
 
 ## Quick Specs
 - Type: Air Cooler
 - Socket Support: AMD
-- Note: Full specs (height / TDP / Intel+AMD socket list) not in local system — contact store 09 849 4888 to confirm.
+- Further specs (height / TDP / Intel+AMD socket list): see the product page
 
 ## Selling Points
 
-**Budget single-tower air cooler with ARGB at value pricing** — The Deepcool AG400 V5 is a budget single-tower air cooler with static ARGB fans and a black finish. At entry-tier pricing, it's one of the cheapest ARGB air coolers in this class for entry-level builds.
+**Budget single-tower air cooler with ARGB at value pricing** — The Deepcool AG400 V5 is a budget single-tower air cooler with static ARGB fans and a black finish. It's an entry-tier choice among ARGB air coolers for entry-level builds.
 
 **Black finish with RGB fans** — The black variant pairs a clean aesthetic with RGB lighting at value pricing. For builders who want RGB sync without paying for an AIO or dual-tower premium tier, this is the entry point.
 
 ## Ideal For
-- **Budget build enthusiasts** — entry-level builds on a tight budget where an AIO or dual-tower isn't needed. The ~200W TDP rating covers mid-range CPUs with margin.
+- **Budget build enthusiasts** — entry-level builds on a tight budget where an AIO or dual-tower isn't needed.
 - **Dark/monochrome setups** — builders who run black cases, dark interiors, or want RGB sync with a clean aesthetic. The black finish matches most dark themes without requiring ARGB control software.
 - **Compact builds and M-ATX cases** — single-tower design avoids RAM slot conflicts that larger dual-tower coolers cause. This is ideal for compact cases where every millimetre of clearance matters.
 
 ## Why Buy From ExtremePC
-- **Local NZ stock with fast availability** — Onehunga warehouse holds a few units; in-store pickup at Onehunga or Wellington available.
-- **3-year NZ manufacturer warranty** — claims handled through ExtremePC, no overseas RMA shipping.
+- **Click and collect at our Onehunga store** — Afterpay and Zip Payment are available at online checkout.
+- **Local warranty handling** — Manufacturer warranty, claims handled through ExtremePC NZ (term set by the manufacturer; see the product page).
 - **Expert build service available** — the Build Team can mount the cooler and verify RAM clearance before shipping.
 
 ## Comparison
@@ -37,9 +36,9 @@
 
 **Q: Does this fit my case?** — Check your case's CPU cooler clearance spec before purchase. The AG400 V5 is a single-tower design with a compact profile; most mid-tower cases support 155mm+ but verify the exact clearance in the case product page.
 
-**Q: Is this enough for a Ryzen 5 or Core i5?** — Verify TDP rating on the product page before purchase. The pk card lists AMD as the primary socket; check current BC pricing and compatibility notes.
+**Q: Is this enough for a Ryzen 5 or Core i5?** — Verify TDP rating on the product page before purchase.
 
-**Q: Does it come with mounting hardware for both Intel and AMD?** — Verify socket support on the product page before purchase. The pk card lists AMD as the primary socket; check current BC pricing and compatibility notes.
+**Q: Does it come with mounting hardware for both Intel and AMD?** — Verify socket support on the product page before purchase.
 
 ## Related Products
 - Deepcool AG400 Plus (COODEEAG400P) — same price tier and single-tower form factor

@@ -4,20 +4,19 @@
 **SKU:** COOTMRPS12DW
 **MPN:** Phantom Spirit 120 Digital SNOW
 **URL:** https://www.extremepc.co.nz/thermalright-phantom-spirit-120-digital-snow-cpu-air-cooler/
-**Stock:** We have plenty in stock (Onehunga OH=7)
 
 ## Quick Specs
 - Type: Air Cooler (Single Tower)
 - Socket Support: AMD AM5/AM4, Intel LGA1851/LGA1700/LGA1200
 - Height: 148mm
-- TDP Rating: ~200W
+- TDP Rating: 200W
 - Fan Size: 120mm Digital ARGB
 
 ## Selling Points
 
 **White finish with digital ARGB fans at value pricing** — The Phantom Spirit 120 Digital SNOW pairs a white finish with motherboard-controlled digital ARGB lighting. At entry-tier pricing, it delivers single-tower cooling performance for light builds.
 
-**148mm height with ~200W TDP rating** — The compact 148mm profile fits mid-tower cases and handles high-TDP CPUs (Ryzen 5/Core i5) that need more cooling headroom than budget coolers provide. At ~200W TDP rating, it covers sustained loads from mid-range chips without thermal throttling.
+**148mm height with 200W TDP rating** — The compact 148mm profile fits mid-tower cases and handles high-TDP CPUs (Ryzen 5/Core i5) that need more cooling headroom than budget coolers provide. At 200W TDP rating, it covers sustained loads from mid-range chips without thermal throttling.
 
 **Digital ARGB fan with motherboard control** — The digital ARGB fan syncs via standard 5V 3-pin header and is fully controllable through motherboard RGB software (ASUS Aura, MSI Mystic Light, Gigabyte RGB Fusion). Unlike static ARGB fans, this one supports per-LED control for custom lighting effects.
 
@@ -25,11 +24,11 @@
 - **RGB enthusiasts** — builders who want motherboard-controlled digital ARGB lighting without paying for an AIO or premium air cooler. The 5V 3-pin header is standard on most modern AM5 and LGA1700 boards.
 - **Light/white themed builds** — builders who run white cases, light interiors, or want RGB sync with a clean aesthetic. The white finish matches most light-themed setups without requiring ARGB control software.
 - **Compact builds and M-ATX cases** — 148mm height fits most compact cases where dual-tower coolers don't fit. Single-tower design avoids RAM clearance issues.
-- **Ryzen 5 / Core i5 builders on a budget** — at entry-tier pricing, this is one of the cheapest digital ARGB air coolers in the NZ market. The ~200W TDP rating covers mid-range CPUs with margin.
+- **Ryzen 5 / Core i5 builders on a budget** — This is an entry-tier choice among digital ARGB air coolers. The 200W TDP rating covers mid-range CPUs with margin.
 
 ## Why Buy From ExtremePC
-- **Local NZ stock with fast availability** — Onehunga warehouse holds plenty of units; in-store pickup at Onehunga or Wellington available.
-- **3-year NZ manufacturer warranty** — claims handled through ExtremePC, no overseas RMA shipping.
+- **Click and collect at our Onehunga store** — Afterpay and Zip Payment are available at online checkout.
+- **Local warranty handling** — Manufacturer warranty, claims handled through ExtremePC NZ (term set by the manufacturer; see the product page).
 - **Expert build service available** — the Build Team can mount the cooler and verify RAM clearance before shipping.
 
 ## Comparison
@@ -44,7 +43,7 @@
 
 **Q: Does this fit my case?** — 148mm height fits most mid-tower cases (most support 155mm+). Check your case's CPU cooler clearance spec before purchase. M-ATX and compact builds should verify the exact clearance in the case product page.
 
-**Q: Is this enough for a Ryzen 7 or Core i7?** — The ~200W TDP rating covers mid-range CPUs (Ryzen 5, Core i5) with margin. For high-TDP chips (Ryzen 7/9, Core i7/i9 at 200W+ boost), consider a dual-tower cooler like the Peerless Assassin 120 or an AIO instead.
+**Q: Is this enough for a Ryzen 7 or Core i7?** — The 200W TDP rating covers mid-range CPUs (Ryzen 5, Core i5) with margin. For high-TDP chips (Ryzen 7/9, Core i7/i9 at 200W+ boost), consider a dual-tower cooler like the Peerless Assassin 120 or an AIO instead.
 
 **Q: Does it come with mounting hardware for both Intel and AMD?** — Yes, Thermalright includes brackets and backplates for AM5/AM4 and LGA1851/LGA1700/LGA1200 in the box.
 
@@ -62,7 +61,7 @@
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "Thermalright Phantom Spirit 120 Digital SNOW CPU Air Cooler",
-  "description": "Single-tower air cooler with white finish and digital ARGB fan, ~200W TDP rating, 148mm height. Supports AMD AM5/AM4 and Intel LGA1851/LGA1700/LGA1200.",
+  "description": "Single-tower air cooler with white finish and digital ARGB fan, 200W TDP rating, 148mm height. Supports AMD AM5/AM4 and Intel LGA1851/LGA1700/LGA1200.",
   "brand": {
     "@type": "Brand",
     "name": "Thermalright"

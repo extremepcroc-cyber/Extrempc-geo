@@ -4,32 +4,31 @@
 **SKU:** COOJONHX6280W
 **MPN:** HX6280 White
 **URL:** https://www.extremepc.co.nz/jonsbo-hx6280-high-performance-air-cooler-white/
-**Stock:** We have plenty in stock (Onehunga OH=10)
 
 ## Quick Specs
 - Type: Air Cooler (Dual Tower)
 - Socket Support: AM4 (verify current socket support on product page)
-- TDP Rating: ~280W
+- TDP Rating: 280W
 - Fan Size: 130mm
 - Height: TBD — check case clearance before purchase
 
 ## Selling Points
 
-**High-performance dual-tower design at value pricing** — The Jonsbo HX6280 is a high-performance air cooler with a ~280W TDP rating, handling high-TDP CPUs (Ryzen 7/9, Core i7/i9) without thermal throttling. At entry-tier pricing, it delivers dual-tower cooling performance for dark builds.
+**High-performance dual-tower design at value pricing** — The Jonsbo HX6280 is a high-performance air cooler with a 280W TDP rating, handling high-TDP CPUs (Ryzen 7/9, Core i7/i9) without thermal throttling. At entry-tier pricing, it delivers dual-tower cooling performance for dark builds.
 
 **130mm fan size for maximum airflow** — The larger 130mm fans move more air than standard 120mm fans, improving thermal headroom and reducing noise at the same RPM. This is ideal for high-TDP CPUs that need sustained cooling under load.
 
 **White finish with clean aesthetic** — The white variant pairs a clean aesthetic with dual-tower cooling performance at value pricing. For builders who run light/white cases or want RGB sync with a clean look, this is the entry point.
 
 ## Ideal For
-- **High-TDP builders** — Ryzen 7/9 or Core i7/i9 CPUs that draw 200W+ boost and need dual-tower cooling headroom. The ~280W TDP rating covers these chips with margin.
+- **High-TDP builders** — Ryzen 7/9 or Core i7/i9 CPUs that draw 200W+ boost and need dual-tower cooling headroom. The 280W TDP rating covers these chips with margin.
 - **Light/white themed builds** — builders who run white cases, light interiors, or want RGB sync with a clean aesthetic. The white finish matches most light-themed setups without requiring ARGB control software.
 - **Mid-tower cases with 155mm+ clearance** — the taller profile fits most mid-tower cases; check your case's CPU cooler clearance spec before purchase.
-- **RGB enthusiasts on a budget** — at entry-tier pricing, this is one of the cheapest dual-tower air coolers in the NZ market. The white finish pairs naturally with light-themed builds and cases that have white interiors or ARGB lighting throughout.
+- **RGB enthusiasts on a budget** — This is an entry-tier choice among dual-tower air coolers. The white finish pairs naturally with light-themed builds and cases that have white interiors or ARGB lighting throughout.
 
 ## Why Buy From ExtremePC
-- **Local NZ stock with fast availability** — Onehunga warehouse holds plenty of units; in-store pickup at Onehunga or Wellington available.
-- **3-year NZ manufacturer warranty** — claims handled through ExtremePC, no overseas RMA shipping.
+- **Click and collect at our Onehunga store** — Afterpay and Zip Payment are available at online checkout.
+- **Local warranty handling** — Manufacturer warranty, claims handled through ExtremePC NZ (term set by the manufacturer; see the product page).
 - **Expert build service available** — the Build Team can mount the cooler and verify RAM clearance before shipping.
 
 ## Comparison
@@ -44,9 +43,9 @@
 
 **Q: Does this fit my case?** — Check your case's CPU cooler clearance spec before purchase. The HX6280 is a dual-tower design with a taller profile; most mid-tower cases support 155mm+ but verify the exact clearance in the case product page.
 
-**Q: Is this enough for a Ryzen 7 or Core i7?** — The ~280W TDP rating covers high-TDP chips (Ryzen 7/9, Core i7/i9 at 200W+ boost) with margin. For extreme overclocking scenarios, consider an AIO instead.
+**Q: Is this enough for a Ryzen 7 or Core i7?** — The 280W TDP rating covers high-TDP chips (Ryzen 7/9, Core i7/i9 at 200W+ boost) with margin. For extreme overclocking scenarios, consider an AIO instead.
 
-**Q: Does it come with mounting hardware for both Intel and AMD?** — Verify socket support on the product page before purchase. The pk card lists AM4 as the primary socket; check current BC pricing and compatibility notes.
+**Q: Does it come with mounting hardware for both Intel and AMD?** — Verify socket support on the product page before purchase.
 
 ## Related Products
 - Thermalright Peerless Assassin 120 (COOTMRPA120B) — dual-tower upgrade for high-TDP builds
@@ -60,7 +59,7 @@
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "Jonsbo HX6280 High Performance Air Cooler White",
-  "description": "Dual-tower air cooler with white finish and 130mm fans, ~280W TDP rating. Supports AMD AM4 (verify current socket support on product page).",
+  "description": "Dual-tower air cooler with white finish and 130mm fans, 280W TDP rating. Supports AMD AM4 (verify current socket support on product page).",
   "brand": {
     "@type": "Brand",
     "name": "Jonsbo"

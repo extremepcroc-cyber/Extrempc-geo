@@ -4,7 +4,6 @@
 **SKU:** COOTMRHR10DW
 **MPN:** TR-M.2 HR-10 PRO Digital White
 **URL:** https://www.extremepc.co.nz/thermalright-hr-10-2280-pro-digital-display-m-2-ssd-heat-sink-white/
-**Stock:** We have plenty in stock (Onehunga OH=8)
 
 ## Quick Specs
 - Type: M.2 SSD Heat Sink
@@ -24,8 +23,8 @@
 - **Compact builds and M-ATX cases** — single-tower design avoids RAM slot conflicts that larger dual-tower coolers cause. This is ideal for compact cases where every millimetre of clearance matters.
 
 ## Why Buy From ExtremePC
-- **Local NZ stock with fast availability** — Onehunga warehouse holds plenty of units; in-store pickup at Onehunga or Wellington available.
-- **3-year NZ manufacturer warranty** — claims handled through ExtremePC, no overseas RMA shipping.
+- **Click and collect at our Onehunga store** — Afterpay and Zip Payment are available at online checkout.
+- **Local warranty handling** — Manufacturer warranty, claims handled through ExtremePC NZ (term set by the manufacturer; see the product page).
 - **Expert build service available** — the Build Team can mount the cooler and verify RAM clearance before shipping.
 
 ## Comparison
@@ -36,7 +35,7 @@
 
 **Q: Does this fit my case?** — Check your case's M.2 heat sink clearance spec before purchase. The HR-10 2280 PRO is a compact design with a low profile; most mid-tower cases support it but verify the exact clearance in the case product page.
 
-**Q: Is this enough for a high-performance SSD?** — Verify TDP rating on the product page before purchase. The pk card lists AMD as the primary socket; check current BC pricing and compatibility notes.
+**Q: Is this enough for a high-performance SSD?** — Verify TDP rating on the product page before purchase.
 
 ## Related Products
 - Thermalright HR-10 2280 PRO Digital Display M.2 SSD Heat Sink Black (COOTMRHR10PDB) — same design, black finish at similar price point

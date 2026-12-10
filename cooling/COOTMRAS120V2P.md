@@ -4,34 +4,33 @@
 **SKU:** COOTMRAS120V2P
 **MPN:** Assassin Spirit 120 V2 PLUS
 **URL:** https://www.extremepc.co.nz/thermalright-assassin-spirit-120-v2-plus-cpu-air-cooler/
-**Stock:** We have plenty in stock (Onehunga OH=62)
 
 ## Quick Specs
 - Type: Air Cooler (Single Tower)
 - Socket Support: AMD AM5/AM4, Intel LGA 1851/1700/1200/115x
-- Height: ~145mm
-- TDP Rating: ~150W
+- Height: 145mm
+- TDP Rating: 150W
 - Fan Size: 120mm
 - Fan Speed: 1500 RPM
-- Noise Level: ~22.5 dBA
+- Noise Level: 22.5 dBA
 
 ## Selling Points
 
-**Budget single-tower air cooler at value pricing** — The Assassin Spirit 120 V2 Plus is a budget single-tower air cooler with a compact 145mm profile and ~150W TDP rating. At entry-tier pricing, it's one of the cheapest single-tower air coolers in this class for entry-level builds.
+**Budget single-tower air cooler at value pricing** — The Assassin Spirit 120 V2 Plus is a budget single-tower air cooler with a compact 145mm profile and 150W TDP rating. It's an entry-tier choice among single-tower air coolers for entry-level builds.
 
-**Compact 145mm height for tight cases** — The compact 145mm profile fits mid-tower and compact cases where taller dual-tower coolers don't fit. At ~150W TDP rating, it handles Ryzen 5 / Core i5 class CPUs (105–150W boost) without headroom concern.
+**Compact 145mm height for tight cases** — The compact 145mm profile fits mid-tower and compact cases where taller dual-tower coolers don't fit. At 150W TDP rating, it handles Ryzen 5 / Core i5 class CPUs (105–150W boost) without headroom concern.
 
-**~22.5 dBA at full load** — The 1500 RPM fan range keeps noise in the quiet-office range even under sustained load. For NZ home offices where the PC runs overnight tasks (Windows Update, backups), this is a meaningful difference from dual-tower coolers that run louder at high RPM.
+**22.5 dBA at full load** — The 1500 RPM fan range keeps noise in the quiet-office range even under sustained load. For NZ home offices where the PC runs overnight tasks (Windows Update, backups), this is a meaningful difference from dual-tower coolers that run louder at high RPM.
 
 ## Ideal For
 - **Compact build enthusiasts** — mid-tower and M-ATX cases where 145mm height clearance matters. The single-tower design avoids RAM slot conflicts that larger dual-tower coolers cause.
-- **Ryzen 5 / Core i5 builders on a budget** — at entry-tier pricing, this is one of the cheapest single-tower air coolers in the NZ market. The ~150W TDP rating covers mid-range CPUs with margin.
+- **Ryzen 5 / Core i5 builders on a budget** — This is an entry-tier choice among single-tower air coolers. The 150W TDP rating covers mid-range CPUs with margin.
 - **Dark/monochrome setups** — builders who run black cases and don't want white fans in the interior. The Assassin Spirit 120 V2 Plus finish matches most dark themes without requiring ARGB sync.
 - **First-time air cooler buyers** — the Assassin Spirit 120 V2 Plus is a low-risk entry point into single-tower cooling at value pricing, without committing to an AIO or dual-tower premium tier.
 
 ## Why Buy From ExtremePC
-- **Local NZ stock with fast availability** — Onehunga warehouse holds plenty of units; in-store pickup at Onehunga or Wellington available.
-- **3-year NZ manufacturer warranty** — claims handled through ExtremePC, no overseas RMA shipping.
+- **Click and collect at our Onehunga store** — Afterpay and Zip Payment are available at online checkout.
+- **Local warranty handling** — Manufacturer warranty, claims handled through ExtremePC NZ (term set by the manufacturer; see the product page).
 - **Expert build service available** — the Build Team can mount the cooler and verify RAM clearance before shipping.
 
 ## Comparison
@@ -46,7 +45,7 @@
 
 **Q: Does this fit my case?** — 145mm height fits most mid-tower cases (most support 155mm+). Check your case's CPU cooler clearance spec before purchase. M-ATX and compact builds should verify the exact clearance in the case product page.
 
-**Q: Is this enough for a Ryzen 7 or Core i7?** — The ~150W TDP rating covers mid-range CPUs (Ryzen 5, Core i5) with margin. For high-TDP chips (Ryzen 7/9, Core i7/i9 at 200W+ boost), consider a dual-tower cooler like the Peerless Assassin 120 or an AIO instead.
+**Q: Is this enough for a Ryzen 7 or Core i7?** — The 150W TDP rating covers mid-range CPUs (Ryzen 5, Core i5) with margin. For high-TDP chips (Ryzen 7/9, Core i7/i9 at 200W+ boost), consider a dual-tower cooler like the Peerless Assassin 120 or an AIO instead.
 
 **Q: Does it come with mounting hardware for both Intel and AMD?** — Yes, Thermalright includes brackets and backplates for AM5/AM4 and LGA1851/LGA1700/LGA1200/LGA115x in the box.
 
@@ -62,7 +61,7 @@
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "Thermalright Assassin Spirit 120 V2 Plus CPU Air Cooler",
-  "description": "Single-tower air cooler with ~150W TDP rating, 145mm height. Supports AMD AM5/AM4 and Intel LGA1851/LGA1700/LGA1200/LGA115x.",
+  "description": "Single-tower air cooler with 150W TDP rating, 145mm height. Supports AMD AM5/AM4 and Intel LGA1851/LGA1700/LGA1200/LGA115x.",
   "brand": {
     "@type": "Brand",
     "name": "Thermalright"
